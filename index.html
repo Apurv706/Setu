@@ -1,0 +1,1505 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta charset="utf-8">
+<title>Setu Scholarships</title>
+<meta name="description" content="Setu: scholarships for Class 9 to 12 students in Bihar and Maharashtra, checked by their own schools.">
+<meta property="og:title" content="Setu Scholarships">
+<meta property="og:description" content="Scholarships for Class 9 to 12 students, checked by their own schools.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Rozha+One&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a school register — ruled paper ground, one working column, violet "verified" rubber stamp as the single bold mark */
+:root{
+  --paper:#f4f6f9; --surface:#ffffff; --line:#d9dfe8; --rule:#e8edf5;
+  --ink:#1b2540; --muted:#5a6580; --accent:#2342b8; --accent-soft:#e6ebfb;
+  --stamp:#6a3fb0; --good:#1f7a4a; --good-soft:#e3f3ea; --warn:#9a5b00; --warn-soft:#fbf0dc; --bad:#b0302b; --bad-soft:#fbe6e4;
+  --f-display:"Rozha One","Tiro Devanagari Hindi",Georgia,serif;
+  --f-body:"Hind","Noto Sans Devanagari","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#11151f; --surface:#191f2c; --line:#2c3446; --rule:#1d2433;
+  --ink:#e7ebf5; --muted:#9aa4bd; --accent:#93a6ff; --accent-soft:#232c4a;
+  --stamp:#b79cf2; --good:#6fd39c; --good-soft:#18342a; --warn:#f0bd6a; --warn-soft:#3a2d16; --bad:#f39a93; --bad-soft:#3d1f1e; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#11151f; --surface:#191f2c; --line:#2c3446; --rule:#1d2433;
+  --ink:#e7ebf5; --muted:#9aa4bd; --accent:#93a6ff; --accent-soft:#232c4a;
+  --stamp:#b79cf2; --good:#6fd39c; --good-soft:#18342a; --warn:#f0bd6a; --warn-soft:#3a2d16; --bad:#f39a93; --bad-soft:#3d1f1e; color-scheme:dark}
+html{font-size:100%}
+html.t2{font-size:112.5%} html.t3{font-size:125%}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:1.0625rem;line-height:1.6}
+:root{accent-color:var(--accent);caret-color:var(--accent)}
+::selection{background:var(--accent-soft);color:var(--ink)}
+p,dd,.essay{text-wrap:pretty}
+.ck{width:.95em;height:.95em;flex:none;vertical-align:-.1em;display:inline-block}
+.wrap{max-width:68rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;line-height:1.25;margin:0}
+h2{font-size:1.3rem;font-weight:700}
+h3{font-size:1.2rem;font-weight:600}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* header */
+.top{background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{padding-block:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.brand .bn{display:flex;align-items:baseline;gap:6px}
+.brand .bn b{font-size:1.6rem}
+.brand .bn span{font-size:1.1rem}
+.brand small{font-size:.8rem;line-height:1.25;color:var(--muted);font-family:var(--f-body);text-align:left;max-width:8.5rem}
+.tools{display:flex;gap:6px;align-items:center}
+.tool{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:6px 10px;min-height:44px;cursor:pointer;font-weight:500;white-space:nowrap;color:var(--ink)}
+.tool svg{width:1.1em;height:1.1em;flex:none}
+.tool .aa{font-weight:700;color:var(--accent)}
+.langwrap{position:relative}
+.menu[hidden]{display:none}
+.menu{position:absolute;left:0;top:calc(100% + 6px);background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 28px rgba(15,25,60,.16);display:flex;flex-direction:column;min-width:10rem;z-index:30;overflow:hidden}
+.menu button{border:0;background:none;text-align:left;padding:10px 16px;min-height:48px;cursor:pointer;font-size:1.05rem}
+.menu button+button{border-top:1px solid var(--line)}
+.menu button[aria-current="true"]{font-weight:700;color:var(--accent)}
+@media (max-width:370px){#sizeName{display:none}}
+.brandrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}
+.brand{display:flex;flex-direction:column;align-items:flex-start;gap:2px;border:0;background:none;padding:0;cursor:pointer}
+.brand b{font-family:var(--f-display);font-weight:400;font-size:1.9rem;line-height:1;color:var(--accent)}
+.brand span{font-family:var(--f-display);font-size:1.3rem;color:var(--muted)}
+.tag{font-size:.8rem;color:var(--warn);background:var(--warn-soft);padding:2px 10px;border-radius:999px}
+.prefs{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper)}
+.seg button{border:0;background:none;padding:6px 12px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--surface);font-weight:600}
+.preflabel{font-size:.8rem;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-right:4px}
+.roles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.role{border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:10px 12px;text-align:left;cursor:pointer;min-height:56px;display:flex;flex-direction:column;gap:0}
+.role small{color:var(--muted);font-size:.82rem;line-height:1.3}
+.role b{font-weight:600}
+.role[aria-current="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 -3px 0 var(--accent)}
+@media (max-width:640px){.roles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* flow strip */
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 4px;font-size:.88rem;color:var(--muted)}
+.flow li{display:flex;align-items:center;gap:6px}
+.flow li+li::before{content:"";width:12px;height:1px;background:var(--muted);opacity:.5;margin-right:2px}
+.flow .n{display:inline-grid;place-items:center;width:1.4rem;height:1.4rem;border-radius:50%;border:1px solid var(--line);font-size:.75rem;font-family:var(--f-mono)}
+.flow li.on{color:var(--ink);font-weight:600}
+.flow li.on .n{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+
+main .wrap{padding-block:22px 60px;display:flex;flex-direction:column;gap:20px}
+.help{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:12px 14px}
+.help .i{flex:none;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:700}
+.help p{font-size:1rem}
+.help .tip{color:var(--muted);font-size:.92rem;margin-top:2px}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stack{display:flex;flex-direction:column;gap:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.between{justify-content:space-between}
+.muted{color:var(--muted)}
+.small{font-size:.94rem}
+.mono{font-family:var(--f-mono);font-size:.85rem;font-variant-numeric:tabular-nums}
+.num{font-variant-numeric:tabular-nums}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.side{display:grid;grid-template-columns:18rem minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:800px){.grid2,.side{grid-template-columns:minmax(0,1fr)}}
+
+.btn{border:1px solid var(--accent);background:var(--accent);color:var(--surface);border-radius:10px;padding:9px 16px;min-height:44px;cursor:pointer;font-weight:600}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.quiet{border-color:var(--line);background:var(--surface);color:var(--ink);font-weight:500}
+.btn.danger{border-color:var(--bad);background:transparent;color:var(--bad)}
+.btn.good{border-color:var(--good);background:var(--good);color:var(--surface)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.link{border:0;background:none;color:var(--accent);cursor:pointer;padding:6px 0;font-weight:600}
+
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:.9rem;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:normal;max-width:100%}
+.pill.good{background:var(--good-soft);color:var(--good)}
+.pill.warn{background:var(--warn-soft);color:var(--warn)}
+.pill.bad{background:var(--bad-soft);color:var(--bad)}
+.pill.plain{background:var(--paper);color:var(--muted);border:1px solid var(--line)}
+
+.stamp{display:inline-block;font-family:var(--f-display);color:var(--stamp);border:2px solid var(--stamp);border-radius:6px;padding:0 8px;transform:rotate(-4deg);font-size:.95rem;letter-spacing:.03em;opacity:.9;white-space:nowrap}
+
+/* programme list */
+.plist{display:flex;flex-direction:column;gap:8px}
+.pbtn{text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.pbtn[aria-current="true"]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.pbtn small{color:var(--muted)}
+
+/* funnel */
+.funnel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.fstep{border-top:3px solid var(--accent);padding-top:8px}
+.fstep b{font-size:1.6rem;font-variant-numeric:tabular-nums;display:block;line-height:1.1}
+.fstep span{font-size:.9rem;color:var(--muted)}
+@media (max-width:520px){.funnel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:42rem}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.82rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em;background:var(--paper)}
+tr:last-child td{border-bottom:0}
+td .sub{font-size:.85rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:6px}
+td .actions .btn{min-height:40px;padding:6px 12px;font-size:.92rem}
+
+/* forms */
+.field{display:flex;flex-direction:column;gap:6px}
+.field>label,.legend{font-weight:600}
+.field .hint{font-size:.88rem;color:var(--muted)}
+input[type=text],input[type=number],input[type=date],input[type=time],input[type=search],input[type=email],input[type=tel],select,textarea{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px;min-height:46px;width:100%;max-width:100%}
+textarea{min-height:8rem;resize:vertical;line-height:1.6}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.choices{display:flex;flex-wrap:wrap;gap:8px}
+.choice{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:44px;cursor:pointer;background:var(--surface)}
+.choice input{width:1.15rem;height:1.15rem;accent-color:var(--accent)}
+.err{color:var(--bad);font-weight:600;font-size:.95rem}
+
+/* timeline */
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.steps li{font-size:.85rem;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.steps li.done{background:var(--good-soft);color:var(--good);border-color:transparent}
+.steps li.now{background:var(--accent-soft);color:var(--accent);border-color:var(--accent);font-weight:600}
+.steps li.stop{background:var(--bad-soft);color:var(--bad);border-color:transparent;font-weight:600}
+
+/* compare */
+.compare{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.compare>div{padding:8px 12px;border-bottom:1px solid var(--line)}
+.compare>div:nth-last-child(-n+3){border-bottom:0}
+.compare .h{font-size:.82rem;color:var(--muted);background:var(--paper);font-weight:600}
+.compare .x{background:var(--bad-soft);color:var(--bad);font-weight:600}
+
+/* rating */
+.rate{display:flex;flex-wrap:wrap;gap:6px}
+.rate label{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:3rem;min-height:3rem;border:1px solid var(--line);border-radius:10px;cursor:pointer;background:var(--surface);padding:4px 8px}
+.rate input{position:absolute;opacity:0;pointer-events:none}
+.rate label:has(input:checked){background:var(--accent);color:var(--surface);border-color:var(--accent)}
+.rate label:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:2px}
+.rate b{font-size:1.1rem;line-height:1}
+.rate small{font-size:.72rem}
+
+.essay{background:var(--paper);border:1px solid var(--line);padding:12px 14px;border-radius:8px;white-space:pre-wrap}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px}
+.kv dt{color:var(--muted)} .kv dd{margin:0;font-weight:500}
+hr{border:0;border-top:1px solid var(--line);margin:4px 0}
+
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:12px;max-width:calc(100% - 32px);font-weight:500;box-shadow:0 6px 24px rgba(0,0,0,.25);z-index:20}
+@media (prefers-reduced-motion:no-preference){#toast:not([hidden]){animation:up .25s ease-out}@keyframes up{from{transform:translate(-50%,10px);opacity:0}}}
+@media (max-width:640px){.preflabel{display:none}.top .wrap{padding-block:10px;gap:8px}.prefs{gap:8px}.seg button{padding:6px 10px}}
+.prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.prog span{height:6px;border-radius:3px;background:var(--line)}
+.prog span.on{background:var(--accent)}
+.btn.bad{border-color:var(--bad);background:var(--bad);color:var(--surface)}
+.rate.r5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:22rem}
+.rate.r5 label{min-width:0}
+.pcard{text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:16px;cursor:pointer;display:flex;align-items:center;gap:12px;width:100%;color:var(--ink)}
+.pcard:hover{border-color:var(--accent)}
+.pcard .pc{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.pcard b{font-size:1.1rem}
+.score{flex:none;text-align:right;line-height:1}
+.score b{font-size:1.7rem;font-variant-numeric:tabular-nums}
+.score span{font-size:.85rem;color:var(--muted)}
+.amtline b{font-size:1.25rem;font-variant-numeric:tabular-nums}
+.due{font-size:.95rem;font-weight:600}
+.due.soon{color:var(--warn)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.filebtn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 16px;border:1.5px dashed var(--accent);border-radius:12px;background:var(--accent-soft);color:var(--accent);font-weight:600;cursor:pointer;align-self:flex-start}
+.filebtn svg{width:1.4em;height:1.4em;flex:none}
+.vh:focus-visible+.filebtn{outline:3px solid var(--accent);outline-offset:2px}
+.msg{background:var(--surface);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:10px 14px;display:flex;flex-direction:column;gap:4px;max-width:34rem}
+.tpl{display:grid;gap:8px}
+.tpl .lg{font-size:.78rem;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;min-height:40px;cursor:pointer;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.asg{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.asg select{min-height:40px;width:auto;max-width:100%;padding:6px 10px}
+.cap{display:inline-block}.cap::first-letter{text-transform:uppercase}
+.okline{font-size:.9rem;color:var(--good);display:inline-flex;align-items:center;gap:4px}
+.foot{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.hero{display:flex;flex-direction:column;gap:8px;padding-top:12px;max-width:42rem}
+.hero h1{font-family:var(--f-display);font-weight:400;font-size:clamp(2.2rem,7vw,2.9rem);line-height:1.15}
+.hero p{font-size:1.15rem}
+.doors{display:flex;flex-direction:column;gap:12px;max-width:42rem}
+.door{display:flex;align-items:center;gap:16px;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:18px;cursor:pointer;width:100%;min-height:5.5rem;transition:border-color .15s,box-shadow .15s}
+.door:hover{border-color:var(--accent);box-shadow:0 4px 18px rgba(20,40,120,.08)}
+.dicon{flex:none;width:3.4rem;height:3.4rem;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center}
+.dicon svg{width:1.8rem;height:1.8rem}
+.dtext{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.dtext b{font-size:1.3rem;font-weight:600;line-height:1.3}
+.dtext span{color:var(--muted)}
+.darrow{flex:none;color:var(--accent)}
+.darrow svg{width:1.4rem;height:1.4rem}
+.rolehead{display:flex;flex-direction:column;gap:6px}
+.rolehead h1{font-family:var(--f-display);font-weight:400;font-size:clamp(2.1rem,6.5vw,2.7rem);line-height:1.18}
+.rolehead p{font-size:1.05rem;color:var(--muted);max-width:42rem}
+details.more,details.how{border-top:1px solid var(--line);padding-top:6px;max-width:42rem}
+details>summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;gap:10px;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);margin-left:2px}
+details[open]>summary::before{transform:rotate(45deg)}
+.how .flow{flex-direction:column;flex-wrap:nowrap;overflow:visible;gap:10px;padding:6px 0 12px;font-size:1rem;color:var(--ink)}
+.how .flow li+li::before{display:none}
+@media (max-width:640px){
+ .flow{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}
+ .flow li{white-space:nowrap}
+ .tablewrap{border:0;background:none;overflow:visible}
+ table{min-width:0}
+ thead{display:none}
+ tbody,tr,td{display:block}
+ tr{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px 0;margin-bottom:10px}
+ td,tr:last-child td{border:0;padding:6px 14px}
+ td[data-label]::before{content:attr(data-label);display:block;font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+}
+</style>
+
+<header class="top"><div class="wrap bar">
+  <button class="brand" data-act="home" aria-label="Setu home"><span class="bn"><b>Setu</b><span>सेतु</span></span><small id="tagline" hidden></small></button>
+  <div class="tools">
+    <div class="langwrap">
+      <button class="tool" id="langBtn" data-act="langmenu" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg><span id="langName">English</span></button>
+      <div class="menu" id="langMenu" hidden><button data-lang="en" lang="en">English</button><button data-lang="hi" lang="hi">हिन्दी</button><button data-lang="mr" lang="mr">मराठी</button></div>
+    </div>
+    <button class="tool" id="sizeBtn" data-act="size"><span class="aa" id="sizeAa" aria-hidden="true">A+</span><span id="sizeName">Larger text</span></button>
+  </div>
+</div></header>
+<main><div class="wrap" id="app"></div></main>
+<div id="toast" role="status" hidden></div>
+
+<script>
+/* ---------- words (English, Hindi, Marathi) ---------- */
+const T={
+proto:["Prototype · sample data · resets on reload","नमूना संस्करण · उदाहरण डेटा · रीलोड पर रीसेट","नमुना आवृत्ती · उदाहरण माहिती · रीलोड केल्यावर रीसेट"],
+language:["Language","भाषा","भाषा"], textsize:["Text size","अक्षर आकार","अक्षर आकार"],
+role_funder:["Funder","दानदाता","देणगीदार"], role_student:["Student & parent","छात्र व अभिभावक","विद्यार्थी व पालक"],
+role_teacher:["Teacher","शिक्षक","शिक्षक"], role_reviewer:["Reviewer","समीक्षक","परीक्षक"],
+help_funder:["Create a scholarship, see who applied, choose winners and record payments.","छात्रवृत्ति बनाइए, आवेदन देखिए, विजेता चुनिए और भुगतान दर्ज कीजिए।","शिष्यवृत्ती तयार करा, अर्ज पाहा, विजेते निवडा आणि पैसे दिल्याची नोंद करा."],
+help_student:["See scholarships that fit you, apply, and track your application.","अपने लायक छात्रवृत्तियाँ देखें, आवेदन करें और स्थिति जानें।","तुमच्यासाठी योग्य शिष्यवृत्ती पाहा, अर्ज करा आणि अर्जाची स्थिती पाहा."],
+help_teacher:["Check that each student's details match the school register, add a short recommendation, and nominate students.","जाँचें कि हर छात्र की जानकारी स्कूल रजिस्टर से मेल खाती है, छोटी सिफ़ारिश लिखें और छात्रों को नामांकित करें।","प्रत्येक विद्यार्थ्याची माहिती शाळेच्या रजिस्टरशी जुळते का ते तपासा, छोटी शिफारस लिहा आणि विद्यार्थ्यांचे नामांकन करा."],
+help_reviewer:["Read each application and give marks from 1 to 5 for each point.","हर आवेदन पढ़ें और हर बिंदु पर 1 से 5 तक अंक दें।","प्रत्येक अर्ज वाचा आणि प्रत्येक मुद्द्याला 1 ते 5 गुण द्या."],
+tip:["Try it: apply as the student, then check it as the teacher, give marks as the reviewer, and award it as the funder.","आज़माएँ: छात्र बनकर आवेदन करें, फिर शिक्षक बनकर जाँचें, समीक्षक बनकर अंक दें और दानदाता बनकर छात्रवृत्ति दें।","करून पाहा: विद्यार्थी म्हणून अर्ज करा, मग शिक्षक म्हणून तपासा, परीक्षक म्हणून गुण द्या आणि देणगीदार म्हणून शिष्यवृत्ती द्या."],
+home:["Home","मुख्य पृष्ठ","मुख्य पान"],
+w_s1:["Basics","बुनियादी जानकारी","मूलभूत माहिती"], w_s2:["Who can apply","कौन आवेदन कर सकता है","कोण अर्ज करू शकतो"], w_s3:["Question and payment","प्रश्न और भुगतान","प्रश्न आणि पैसे"], w_s4:["Check and publish","जाँचें और प्रकाशित करें","तपासा आणि प्रकाशित करा"],
+w_preview:["This is how students will see it.","छात्रों को यह ऐसा दिखेगा।","विद्यार्थ्यांना हे असे दिसेल."],
+w_payee:["Who receives the money?","राशि किसे मिलेगी?","पैसे कोणाला मिळतील?"], w_payee_family:["The parent's or student's bank account","अभिभावक या छात्र का बैंक खाता","पालक किंवा विद्यार्थ्याचे बँक खाते"], w_payee_school:["The school, as fees","स्कूल को, फ़ीस के रूप में","शाळेला, फी म्हणून"],
+w_kc_note:["KindCircle gives you an 80G tax receipt and pays the family for you.","KindCircle आपको 80G कर रसीद देता है और आपकी ओर से भुगतान करता है।","KindCircle तुम्हाला 80G कर पावती देते आणि तुमच्या वतीने पैसे देते."],
+w_direct_note:["You pay yourself and type the bank reference into Setu.","आप स्वयं भुगतान करते हैं और बैंक संदर्भ सेतु में लिखते हैं।","तुम्ही स्वतः पैसे देता आणि बँक संदर्भ सेतूमध्ये लिहिता."],
+w_renew:["Scholars can renew it next year if they keep studying","पढ़ाई जारी रखने पर छात्र अगले वर्ष इसका नवीनीकरण कर सकते हैं","शिक्षण सुरू ठेवल्यास विद्यार्थी पुढील वर्षी नूतनीकरण करू शकतात"],
+w_payline:["Payment","भुगतान","पैसे"],
+iv_invite:["Invite to interview","साक्षात्कार के लिए बुलाएँ","मुलाखतीसाठी बोलवा"], iv_date:["Date","तारीख","तारीख"], iv_time:["Time","समय","वेळ"], iv_mode:["How","कैसे","कसे"],
+iv_phone:["phone call","फ़ोन कॉल","फोन कॉल"], iv_video:["video call","वीडियो कॉल","व्हिडिओ कॉल"], iv_person:["in person","आमने-सामने","प्रत्यक्ष"],
+iv_send:["Send invitation","निमंत्रण भेजें","निमंत्रण पाठवा"], iv_sched:["Interview on {d} at {tm}, {m}","साक्षात्कार {d} को {tm} बजे, {m}","मुलाखत {d} रोजी {tm} वाजता, {m}"],
+iv_record:["Record interview marks","साक्षात्कार के अंक दर्ज करें","मुलाखतीचे गुण नोंदवा"], iv_score:["Interview marks (1 = low, 5 = high)","साक्षात्कार अंक (1 = कम, 5 = अधिक)","मुलाखतीचे गुण (1 = कमी, 5 = जास्त)"],
+iv_note:["Notes (optional)","नोट (वैकल्पिक)","टीप (ऐच्छिक)"], iv_saved:["Interview marks saved.","साक्षात्कार के अंक सहेजे गए।","मुलाखतीचे गुण जतन झाले."],
+iv_sent:["Invitation sent to the family by SMS and WhatsApp.","परिवार को SMS और WhatsApp से निमंत्रण भेजा गया।","कुटुंबाला SMS आणि WhatsApp ने निमंत्रण पाठवले."], iv_done:["interview {s}/5","साक्षात्कार {s}/5","मुलाखत {s}/5"],
+iv_err:["Choose a date, a time and how the interview will happen.","तारीख, समय और साक्षात्कार का तरीका चुनें।","तारीख, वेळ आणि मुलाखत कशी होईल ते निवडा."], iv_err2:["Choose interview marks.","साक्षात्कार अंक चुनें।","मुलाखतीचे गुण निवडा."],
+bk_title:["Add the bank account for the scholarship","छात्रवृत्ति के लिए बैंक खाता जोड़ें","शिष्यवृत्तीसाठी बँक खाते जोडा"],
+bk_why:["It should be in the parent's or student's name. Setu checks the name with the bank before any money is sent.","खाता अभिभावक या छात्र के नाम पर होना चाहिए। राशि भेजने से पहले सेतु बैंक से नाम जाँचता है।","खाते पालक किंवा विद्यार्थ्याच्या नावावर असावे. पैसे पाठवण्यापूर्वी सेतू बँकेकडून नाव तपासते."],
+bk_holder:["Account holder's name","खाताधारक का नाम","खातेदाराचे नाव"], bk_acct:["Account number","खाता संख्या","खाते क्रमांक"], bk_ifsc:["IFSC code","IFSC कोड","IFSC कोड"],
+bk_ifsc_hint:["11 characters, printed in the passbook.","11 अक्षर, पासबुक में छपे होते हैं।","11 अक्षरे, पासबुकमध्ये छापलेली असतात."],
+bk_check:["Check with the bank","बैंक से जाँचें","बँकेकडून तपासा"], bk_demo:["Demo: the bank returns the name you typed.","डेमो: बैंक वही नाम लौटाता है जो आपने लिखा।","डेमो: बँक तुम्ही लिहिलेलेच नाव परत देते."],
+bk_ok:["Bank account checked: the name matches {h}.","बैंक खाता जाँचा गया: नाम {h} से मेल खाता है।","बँक खाते तपासले: नाव {h} शी जुळते."],
+bk_bad:["The bank says this account is in the name of {h}, which doesn't match {p} or {s}. Check the details, or call the Setu team.","बैंक के अनुसार यह खाता {h} के नाम पर है, जो {p} या {s} से मेल नहीं खाता। जानकारी जाँचें या सेतु टीम को फ़ोन करें।","बँकेनुसार हे खाते {h} यांच्या नावावर आहे, जे {p} किंवा {s} शी जुळत नाही. माहिती तपासा किंवा सेतू टीमला फोन करा."],
+bk_err:["Enter the name, an account number of 9 to 18 digits, and the 11-character IFSC code.","नाम, 9 से 18 अंकों की खाता संख्या और 11 अक्षरों का IFSC कोड डालें।","नाव, 9 ते 18 अंकी खाते क्रमांक आणि 11 अक्षरी IFSC कोड टाका."],
+bk_wait:["Waiting for the family's bank details","परिवार की बैंक जानकारी की प्रतीक्षा","कुटुंबाच्या बँक माहितीची प्रतीक्षा"], bk_mis:["Bank name does not match","बैंक का नाम मेल नहीं खाता","बँकेतील नाव जुळत नाही"],
+bk_match:["Bank name matches: {h} · {m}","बैंक का नाम मेल खाता है: {h} · {m}","बँकेतील नाव जुळते: {h} · {m}"],
+bk_waitfunder:["Next, the funder sends the money. You'll get an SMS when it's sent.","अब दानदाता राशि भेजेंगे। भेजने पर आपको SMS मिलेगा।","आता देणगीदार पैसे पाठवतील. पाठवल्यावर तुम्हाला SMS मिळेल."],
+bk_ok_t:["Bank account checked. The name matches.","बैंक खाता जाँचा गया। नाम मेल खाता है।","बँक खाते तपासले. नाव जुळते."], bk_bad_t:["The name on the bank account doesn't match.","बैंक खाते का नाम मेल नहीं खाता।","बँक खात्यावरील नाव जुळत नाही."],
+pay_paid_s:["Sent, waiting for the school to confirm","भेजा गया, स्कूल की पुष्टि बाकी","पाठवले, शाळेची पुष्टी बाकी"], pay_confirmed_s:["School confirmed receipt","स्कूल ने प्राप्ति की पुष्टि की","शाळेने मिळाल्याची पुष्टी केली"], pay_disputed_s:["School says not received","स्कूल के अनुसार नहीं मिला","शाळेच्या मते मिळाले नाही"],
+f_payschool:["Record payment to school","स्कूल को भुगतान दर्ज करें","शाळेला दिलेले पैसे नोंदवा"],
+sc_willpay:["This scholarship is paid to {s} as fees. You don't need to add a bank account.","यह छात्रवृत्ति {s} को फ़ीस के रूप में दी जाती है। आपको बैंक खाता जोड़ने की ज़रूरत नहीं।","ही शिष्यवृत्ती {s} ला फी म्हणून दिली जाते. तुम्हाला बँक खाते जोडावे लागणार नाही."],
+t_feesQ:["Did the school receive {a} for {n}'s fees?","क्या स्कूल को {n} की फ़ीस के लिए {a} मिले?","{n} च्या फीसाठी शाळेला {a} मिळाले का?"], t_feesYes:["Yes, received","हाँ, मिल गए","हो, मिळाले"], t_feesNo:["Not received","नहीं मिले","मिळाले नाहीत"],
+t_fees_ok:["Thank you. The funder can see that the fees were received.","धन्यवाद। दानदाता देख सकते हैं कि फ़ीस मिल गई।","धन्यवाद. फी मिळाल्याचे देणगीदाराला दिसेल."],
+rn_title:["Renew for next year","अगले वर्ष के लिए नवीनीकरण","पुढील वर्षासाठी नूतनीकरण"], rn_why:["Add this year's marksheet and the fee receipt. Your school will check them again.","इस वर्ष का अंकपत्र और फ़ीस रसीद जोड़ें। आपका स्कूल इन्हें फिर से जाँचेगा।","या वर्षाची गुणपत्रिका आणि फी पावती जोडा. तुमची शाळा ती पुन्हा तपासेल."],
+rn_marks:["Get this year's marksheet from DigiLocker","इस वर्ष का अंकपत्र डिजीलॉकर से लें","या वर्षाची गुणपत्रिका डिजीलॉकरमधून घ्या"], rn_fee:["Fee receipt","फ़ीस रसीद","फी पावती"], rn_send:["Send renewal","नवीनीकरण भेजें","नूतनीकरण पाठवा"],
+rn_sent:["Renewal sent to your school for checking.","नवीनीकरण जाँच के लिए आपके स्कूल को भेजा गया।","नूतनीकरण तपासणीसाठी तुमच्या शाळेकडे पाठवले."], rn_tag:["Renewal","नवीनीकरण","नूतनीकरण"], rn_err:["Add the new marksheet and the fee receipt.","नया अंकपत्र और फ़ीस रसीद जोड़ें।","नवीन गुणपत्रिका आणि फी पावती जोडा."],
+rp_btn:["See report","रिपोर्ट देखें","अहवाल पाहा"], rp_title:["Report","रिपोर्ट","अहवाल"], rp_awarded:["Awarded","दी गई","दिलेली"], rp_sent:["Sent","भेजी गई","पाठवलेली"], rp_conf:["Families confirmed","परिवारों ने पुष्टि की","कुटुंबांनी पुष्टी केली"],
+rp_by:["Scholars by district","ज़िले के अनुसार छात्र","जिल्ह्यानुसार विद्यार्थी"], rp_girls:["Girls","बालिकाएँ","मुली"], rp_boys:["Boys","बालक","मुले"], rp_scholars:["Scholars","छात्र","विद्यार्थी"],
+rp_copy:["Copy as a table","तालिका के रूप में कॉपी करें","तक्ता म्हणून कॉपी करा"], rp_copied:["Copied. Paste it into Excel or Google Sheets.","कॉपी हो गया। Excel या Google Sheets में पेस्ट करें।","कॉपी झाले. Excel किंवा Google Sheets मध्ये पेस्ट करा."],
+rp_copyfail:["Couldn't copy on this device. Select the text and copy it instead.","इस डिवाइस पर कॉपी नहीं हुआ। टेक्स्ट चुनकर कॉपी करें।","या डिव्हाइसवर कॉपी झाले नाही. मजकूर निवडून कॉपी करा."], rp_none:["No scholarships awarded yet.","अभी कोई छात्रवृत्ति नहीं दी गई।","अजून कोणतीही शिष्यवृत्ती दिलेली नाही."],
+nt_q:["Write a short note to the funder (optional)","दानदाता को छोटा संदेश लिखें (वैकल्पिक)","देणगीदाराला छोटा संदेश लिहा (ऐच्छिक)"], nt_send:["Send note","संदेश भेजें","संदेश पाठवा"], nt_skip:["Not now","अभी नहीं","आता नाही"], nt_sent:["Note sent to the funder.","दानदाता को संदेश भेजा गया।","देणगीदाराला संदेश पाठवला."],
+rvs_title:["Reviewers","समीक्षक","परीक्षक"], rvs_help:["Reviewers see applications only after the school check.","समीक्षक केवल स्कूल जाँच के बाद आवेदन देखते हैं।","परीक्षक फक्त शाळेच्या तपासणीनंतर अर्ज पाहतात."],
+rvs_invite:["Invite a reviewer","समीक्षक को आमंत्रित करें","परीक्षकाला आमंत्रित करा"], rvs_code:["code {c}","कोड {c}","कोड {c}"], rvs_none:["No reviewers yet.","अभी कोई समीक्षक नहीं।","अजून कोणी परीक्षक नाहीत."],
+rvi_sent:["Invite code for {n}: {c}. Share it by phone or WhatsApp.","{n} के लिए आमंत्रण कोड: {c}। इसे फ़ोन या WhatsApp पर भेजें।","{n} साठी आमंत्रण कोड: {c}. तो फोन किंवा WhatsApp वर पाठवा."],
+rv_code_hint:["6 characters, from the funder who invited you. Demo: any 6 characters work.","6 अक्षर, आपको आमंत्रित करने वाले दानदाता से। डेमो: कोई भी 6 अक्षर चलेंगे।","6 अक्षरे, तुम्हाला आमंत्रित करणाऱ्या देणगीदाराकडून. डेमो: कोणतीही 6 अक्षरे चालतील."],
+ac_title_reviewer:["Set up your reviewer profile","अपनी समीक्षक प्रोफ़ाइल बनाएँ","तुमची परीक्षक प्रोफाइल तयार करा"], ac_why_reviewer:["You need the invite code the funder sent you.","आपको दानदाता का भेजा आमंत्रण कोड चाहिए।","तुम्हाला देणगीदाराने पाठवलेला आमंत्रण कोड लागेल."],
+ck_title:["Checks","जाँच","तपासण्या"], ck_help:["These are not proof of fraud. Call to confirm, then mark each one as looked into.","ये धोखाधड़ी का सबूत नहीं हैं। फ़ोन करके पुष्टि करें, फिर हर एक को देख लिया चिह्नित करें।","हे फसवणुकीचे पुरावे नाहीत. फोन करून खात्री करा, मग प्रत्येक पाहिले म्हणून नोंदवा."],
+ck_phone:["The same phone number, {m}, is on {k} profiles from different families: {n}","एक ही फ़ोन नंबर {m} अलग-अलग परिवारों की {k} प्रोफ़ाइल पर है: {n}","एकच फोन नंबर {m} वेगवेगळ्या कुटुंबांच्या {k} प्रोफाइलवर आहे: {n}"],
+ck_school:["{s} has {k} of the {t} awards so far","{s} को अब तक {t} में से {k} छात्रवृत्तियाँ मिलीं","{s} ला आतापर्यंत {t} पैकी {k} शिष्यवृत्त्या मिळाल्या"],
+ck_bank:["Bank name does not match for {n} ({p})","{n} ({p}) के लिए बैंक का नाम मेल नहीं खाता","{n} ({p}) साठी बँकेतील नाव जुळत नाही"],
+ck_call:["Random check: call {t} to confirm they checked {n}'s marks against the register","नमूना जाँच: {t} को फ़ोन करके पुष्टि करें कि उन्होंने {n} के अंक रजिस्टर से मिलाए","नमुना तपासणी: {t} यांना फोन करून त्यांनी {n} चे गुण रजिस्टरशी जुळवले याची खात्री करा"],
+ck_done:["Looked into it","देख लिया","पाहिले"], ck_none:["Nothing unusual right now.","अभी कुछ असामान्य नहीं।","सध्या काही असामान्य नाही."],
+sr_label:["Find a family, teacher or funder","परिवार, शिक्षक या दानदाता खोजें","कुटुंब, शिक्षक किंवा देणगीदार शोधा"], sr_hint:["Name or mobile number","नाम या मोबाइल नंबर","नाव किंवा मोबाईल नंबर"], sr_none:["No one found.","कोई नहीं मिला।","कोणी सापडले नाही."],
+sr_student:["Student","छात्र","विद्यार्थी"], sr_teacher:["Teacher","शिक्षक","शिक्षक"], sr_funder:["Funder","दानदाता","देणगीदार"],
+nt_add:["Add call note","कॉल नोट जोड़ें","कॉल टीप जोडा"], nt_ph:["What did you talk about?","आपने क्या बात की?","तुम्ही काय बोललात?"], nt_saved:["Note saved.","नोट सहेजा गया।","टीप जतन झाली."],
+asg_label:["Assigned to","किसे सौंपा","कोणाकडे"], asg_none:["No one","कोई नहीं","कोणी नाही"], asg_all:["All","सभी","सर्व"], asg_mine:["Mine","मेरे","माझे"], asg_un:["Not assigned","किसी को नहीं सौंपा","कोणाकडे नाही"], asg_saved:["Assigned.","सौंप दिया।","सोपवले."], asg_show:["Show","दिखाएँ","दाखवा"],
+rv_scholarship:["Scholarship","छात्रवृत्ति","शिष्यवृत्ती"],
+ms_none:["No messages yet.","अभी कोई संदेश नहीं।","अजून कोणताही संदेश नाही."],
+si_q:["Made a profile on another phone?","किसी दूसरे फ़ोन पर प्रोफ़ाइल बनाई थी?","दुसऱ्या फोनवर प्रोफाइल तयार केली होती?"],
+si_btn:["Sign in","साइन इन करें","साइन इन करा"],
+si_mob:["Mobile number you signed up with","जिस मोबाइल नंबर से प्रोफ़ाइल बनाई थी","ज्या मोबाईल नंबरने प्रोफाइल तयार केली"],
+si_mob_s:["Parent's mobile number","अभिभावक का मोबाइल नंबर","पालकांचा मोबाईल नंबर"],
+si_send:["Send OTP","OTP भेजें","OTP पाठवा"],
+si_none:["No profile found for {m}. Check the number, or make a new profile below.","{m} के लिए कोई प्रोफ़ाइल नहीं मिली। नंबर जाँचें, या नीचे नई प्रोफ़ाइल बनाएँ।","{m} साठी प्रोफाइल सापडली नाही. नंबर तपासा, किंवा खाली नवीन प्रोफाइल तयार करा."],
+si_ok:["Signed in. Welcome back.","साइन इन हो गया। फिर से स्वागत है।","साइन इन झाले. पुन्हा स्वागत."],
+si_again:["You can sign in again on any phone with the same mobile number.","आप उसी मोबाइल नंबर से किसी भी फ़ोन पर फिर साइन इन कर सकते हैं।","तुम्ही त्याच मोबाईल नंबरने कोणत्याही फोनवर पुन्हा साइन इन करू शकता."],
+as_title:["Help a student apply","छात्र को आवेदन में मदद करें","विद्यार्थ्याला अर्जासाठी मदत करा"],
+as_why:["Fill in the profile and application together, with the student and a parent present. The parent confirms with an OTP on their own phone. This is free.","छात्र और अभिभावक के साथ बैठकर प्रोफ़ाइल और आवेदन भरें। अभिभावक अपने फ़ोन पर OTP से पुष्टि करते हैं। यह मुफ़्त है।","विद्यार्थी आणि पालक सोबत असताना प्रोफाइल आणि अर्ज भरा. पालक स्वतःच्या फोनवर OTP ने पुष्टी करतात. हे मोफत आहे."],
+as_cardtxt:["For students without a phone, or who find the form hard. Free, and the parent stays in control.","जिन छात्रों के पास फ़ोन नहीं है या जिन्हें फ़ॉर्म कठिन लगता है। मुफ़्त, और फ़ैसला अभिभावक के हाथ में रहता है।","ज्यांच्याकडे फोन नाही किंवा ज्यांना अर्ज अवघड वाटतो अशा विद्यार्थ्यांसाठी. मोफत, आणि निर्णय पालकांच्या हातात राहतो."],
+as_start:["Start","शुरू करें","सुरू करा"],
+as_created:["{n}'s profile is ready. Now choose a scholarship.","{n} की प्रोफ़ाइल तैयार है। अब छात्रवृत्ति चुनें।","{n} ची प्रोफाइल तयार आहे. आता शिष्यवृत्ती निवडा."],
+as_applied:["Applications sent","भेजे गए आवेदन","पाठवलेले अर्ज"],
+as_canapply:["Scholarships they can apply for","जिनके लिए वे आवेदन कर सकते हैं","ज्यासाठी ते अर्ज करू शकतात"],
+as_applyfor:["Apply for {n}","{n} के लिए आवेदन करें","{n} साठी अर्ज करा"],
+as_done:["Finish","पूरा करें","पूर्ण करा"], as_another:["Help another student","दूसरे छात्र की मदद करें","दुसऱ्या विद्यार्थ्याला मदत करा"],
+as_by:["Filled in with help from {n}","{n} की मदद से भरा गया","{n} यांच्या मदतीने भरले"],
+ms_title:["Messages sent to parents","अभिभावकों को भेजे जाने वाले संदेश","पालकांना पाठवले जाणारे संदेश"],
+ms_help:["Each message goes by SMS and WhatsApp in the family's language. Read every version and suggest changes before launch.","हर संदेश परिवार की भाषा में SMS और WhatsApp से जाता है। शुरू होने से पहले हर रूप पढ़ें और बदलाव सुझाएँ।","प्रत्येक संदेश कुटुंबाच्या भाषेत SMS आणि WhatsApp ने जातो. सुरू होण्यापूर्वी प्रत्येक आवृत्ती वाचा आणि बदल सुचवा."],
+ms_inbox:["Messages sent to {p}'s phone","{p} के फ़ोन पर भेजे गए संदेश","{p} यांच्या फोनवर पाठवलेले संदेश"],
+ms_via:["SMS and WhatsApp","SMS और WhatsApp","SMS आणि WhatsApp"],
+mk_consent:["After the parent gives consent","अभिभावक की सहमति के बाद","पालकांच्या संमतीनंतर"], mk_applied:["After an application is sent","आवेदन भेजने के बाद","अर्ज पाठवल्यानंतर"],
+mk_checked:["After the school check","स्कूल की जाँच के बाद","शाळेच्या तपासणीनंतर"], mk_mismatch:["When the school finds a mistake","जब स्कूल को गलती मिले","शाळेला चूक आढळल्यावर"],
+mk_notelig:["When a student is not eligible","जब छात्र पात्र न हो","विद्यार्थी पात्र नसल्यास"], mk_interview:["When invited to an interview","साक्षात्कार के निमंत्रण पर","मुलाखतीच्या निमंत्रणावर"],
+mk_awarded:["When a scholarship is awarded","छात्रवृत्ति मिलने पर","शिष्यवृत्ती मिळाल्यावर"], mk_bank:["Asking for bank details","बैंक जानकारी माँगना","बँक माहिती मागणे"],
+mk_paid:["When the money is sent","राशि भेजने पर","पैसे पाठवल्यावर"], mk_paidschool:["When fees are paid to the school","स्कूल को फ़ीस देने पर","शाळेला फी भरल्यावर"], mk_deadline:["7 days before a deadline","अंतिम तिथि से 7 दिन पहले","शेवटच्या तारखेच्या 7 दिवस आधी"],
+m_consent:["Setu: {n}'s scholarship profile is saved with your consent. To delete it, open Setu or call the Setu team.","सेतु: आपकी सहमति से {n} की छात्रवृत्ति प्रोफ़ाइल सहेजी गई। इसे हटाने के लिए सेतु खोलें या सेतु टीम को फ़ोन करें।","सेतू: तुमच्या संमतीने {n} ची शिष्यवृत्ती प्रोफाइल जतन झाली. ती हटवण्यासाठी सेतू उघडा किंवा सेतू टीमला फोन करा."],
+m_applied:["Setu: {n} has applied for {p}. Their school will check the details next.","सेतु: {n} ने {p} के लिए आवेदन किया। अब उनका स्कूल जानकारी जाँचेगा।","सेतू: {n} ने {p} साठी अर्ज केला. आता त्यांची शाळा माहिती तपासेल."],
+m_checked:["Setu: {s} has checked {n}'s application for {p}. It now goes to the reviewers.","सेतु: {s} ने {p} के लिए {n} का आवेदन जाँच लिया। अब यह समीक्षकों के पास जाएगा।","सेतू: {s} ने {p} साठी {n} चा अर्ज तपासला. आता तो परीक्षकांकडे जाईल."],
+m_mismatch:["Setu: {s} found a mistake in {n}'s application for {p}. Open Setu to correct it.","सेतु: {s} को {p} के लिए {n} के आवेदन में गलती मिली। इसे ठीक करने के लिए सेतु खोलें।","सेतू: {s} ला {p} साठी {n} च्या अर्जात चूक आढळली. ती दुरुस्त करण्यासाठी सेतू उघडा."],
+m_notelig:["Setu: {n} cannot get {p}. Reason: {r}.","सेतु: {n} को {p} नहीं मिल सकती। कारण: {r}।","सेतू: {n} ला {p} मिळू शकत नाही. कारण: {r}."],
+m_interview:["Setu: {n} is invited to an interview for {p} on {d} at {tm} ({m}).","सेतु: {n} को {p} के लिए {d} को {tm} बजे साक्षात्कार ({m}) के लिए बुलाया गया है।","सेतू: {n} ला {p} साठी {d} रोजी {tm} वाजता मुलाखतीसाठी ({m}) बोलावले आहे."],
+m_awarded:["Setu: Congratulations, {n} has won {p}: {a} a year.","सेतु: बधाई हो, {n} को {p} मिली है: {a} प्रति वर्ष।","सेतू: अभिनंदन, {n} ला {p} मिळाली आहे: दरवर्षी {a}."],
+m_bank:["Setu: To receive the money, add the bank account in Setu. It should be in the parent's or student's name.","सेतु: राशि पाने के लिए सेतु में बैंक खाता जोड़ें। खाता अभिभावक या छात्र के नाम पर होना चाहिए।","सेतू: पैसे मिळवण्यासाठी सेतूमध्ये बँक खाते जोडा. खाते पालक किंवा विद्यार्थ्याच्या नावावर असावे."],
+m_paid:["Setu: {a} for {n} has been sent (bank ref {r}). Open Setu and tell us if it reached you.","सेतु: {n} के लिए {a} भेजे गए (बैंक संदर्भ {r})। सेतु खोलकर बताएँ कि राशि मिली या नहीं।","सेतू: {n} साठी {a} पाठवले (बँक संदर्भ {r}). सेतू उघडून पैसे मिळाले का ते कळवा."],
+m_paidschool:["Setu: {a} for {n}'s fees has been paid to {s}.","सेतु: {n} की फ़ीस के लिए {a} {s} को भेजे गए।","सेतू: {n} च्या फीसाठी {a} {s} ला भरले."],
+m_deadline:["Setu: {p} closes in {k} days. {n} can apply on Setu.","सेतु: {p} के आवेदन {k} दिन में बंद होंगे। {n} सेतु पर आवेदन कर सकते हैं।","सेतू: {p} चे अर्ज {k} दिवसांत बंद होतील. {n} सेतूवर अर्ज करू शकतात."],
+fb_take:["Take a photo or choose a file","फ़ोटो लें या फ़ाइल चुनें","फोटो घ्या किंवा फाइल निवडा"], fb_video:["Record or choose a video","वीडियो बनाएँ या चुनें","व्हिडिओ तयार करा किंवा निवडा"], fb_added:["Added: {f}","जोड़ा गया: {f}","जोडले: {f}"],
+ra_btn:["Read aloud","पढ़कर सुनाएँ","वाचून दाखवा"], ra_stop:["Stop reading","पढ़ना रोकें","वाचन थांबवा"],
+ra_none:["Reading aloud isn't available on this phone.","इस फ़ोन पर पढ़कर सुनाने की सुविधा नहीं है।","या फोनवर वाचून दाखवण्याची सुविधा नाही."],
+ra_novoice:["This phone has no voice for this language yet. You can add one in the phone's text-to-speech settings.","इस फ़ोन में इस भाषा की आवाज़ नहीं है। फ़ोन की टेक्स्ट-टू-स्पीच सेटिंग में इसे जोड़ सकते हैं।","या फोनमध्ये या भाषेचा आवाज नाही. फोनच्या टेक्स्ट-टू-स्पीच सेटिंगमध्ये तो जोडू शकता."],
+doc_title:["Your documents","आपके दस्तावेज़","तुमची कागदपत्रे"], doc_income:["Income certificate","आय प्रमाण पत्र","उत्पन्नाचा दाखला"],
+doc_none:["Not added yet","अभी नहीं जोड़ा","अजून जोडले नाही"], doc_use:["Income certificate: from your documents ({f})","आय प्रमाण पत्र: आपके दस्तावेज़ों से ({f})","उत्पन्नाचा दाखला: तुमच्या कागदपत्रांतून ({f})"],
+doc_other:["Use a different one (optional)","दूसरा इस्तेमाल करें (वैकल्पिक)","दुसरा वापरा (ऐच्छिक)"], doc_saved:["Saved to your documents. You won't need to add it again.","आपके दस्तावेज़ों में सहेजा गया। दोबारा जोड़ने की ज़रूरत नहीं।","तुमच्या कागदपत्रांत जतन झाले. पुन्हा जोडावे लागणार नाही."],
+ac_title_teacher:["Set up your teacher profile","अपनी शिक्षक प्रोफ़ाइल बनाएँ","तुमची शिक्षक प्रोफाइल तयार करा"],
+ac_title_funder:["Set up your funder profile","अपनी दानदाता प्रोफ़ाइल बनाएँ","तुमची देणगीदार प्रोफाइल तयार करा"],
+ac_title_team:["Set up your Setu team profile","अपनी सेतु टीम प्रोफ़ाइल बनाएँ","तुमची सेतू टीम प्रोफाइल तयार करा"],
+ac_why_teacher:["Takes 2 minutes. The Setu team confirms every teacher before they can check students.","2 मिनट लगेंगे। छात्रों की जाँच से पहले सेतु टीम हर शिक्षक की पुष्टि करती है।","2 मिनिटे लागतील. विद्यार्थ्यांची तपासणी करण्यापूर्वी सेतू टीम प्रत्येक शिक्षकाची खात्री करते."],
+ac_why_funder:["Takes 3 minutes. The Setu team checks your documents before your first scholarship goes live.","3 मिनट लगेंगे। आपकी पहली छात्रवृत्ति शुरू होने से पहले सेतु टीम आपके दस्तावेज़ जाँचती है।","3 मिनिटे लागतील. तुमची पहिली शिष्यवृत्ती सुरू होण्यापूर्वी सेतू टीम तुमची कागदपत्रे तपासते."],
+ac_why_team:["Team profiles need an invite code from a Setu admin.","टीम प्रोफ़ाइल के लिए सेतु एडमिन से मिला आमंत्रण कोड चाहिए।","टीम प्रोफाइलसाठी सेतू ॲडमिनकडून मिळालेला आमंत्रण कोड लागतो."],
+ac_step:["Step {n} of {m}","चरण {n} / {m}","पायरी {n} / {m}"],
+ac_name:["Your full name","आपका पूरा नाम","तुमचे पूर्ण नाव"], ac_mobile:["Mobile number","मोबाइल नंबर","मोबाईल नंबर"],
+ac_mobile_hint:["You will sign in with this number.","आप इसी नंबर से साइन इन करेंगे।","तुम्ही याच नंबरने साइन इन कराल."],
+ac_trole:["Your role at the school","स्कूल में आपकी भूमिका","शाळेतील तुमची भूमिका"],
+ac_tr_incharge:["Scholarship in-charge","छात्रवृत्ति प्रभारी","शिष्यवृत्ती प्रभारी"], ac_tr_class:["Class teacher","कक्षा शिक्षक","वर्गशिक्षक"], ac_tr_principal:["Principal","प्रधानाचार्य","मुख्याध्यापक"],
+ac_school_new:["Your school will be added to Setu when the team confirms you.","टीम की पुष्टि के बाद आपका स्कूल सेतु पर जुड़ जाएगा।","टीमची पुष्टी झाल्यावर तुमची शाळा सेतूवर जोडली जाईल."],
+ac_confirm:["Confirm your mobile number","अपना मोबाइल नंबर पक्का करें","तुमचा मोबाईल नंबर निश्चित करा"],
+ac_verified:["Number confirmed","नंबर पक्का हुआ","नंबर निश्चित झाला"], ac_finish:["Create profile","प्रोफ़ाइल बनाएँ","प्रोफाइल तयार करा"], ac_saveEdit:["Save changes","बदलाव सहेजें","बदल जतन करा"],
+ac_sample:["Use the sample account (demo)","नमूना खाता इस्तेमाल करें (डेमो)","नमुना खाते वापरा (डेमो)"],
+ac_ftype:["You are giving as","आप किस रूप में दे रहे हैं","तुम्ही कोणत्या स्वरूपात देत आहात"],
+ac_ft_ind:["An individual or family","व्यक्ति या परिवार","व्यक्ती किंवा कुटुंब"], ac_ft_trust:["A trust or NGO","ट्रस्ट या एनजीओ","ट्रस्ट किंवा एनजीओ"],
+ac_ft_company:["A company (CSR)","कंपनी (CSR)","कंपनी (CSR)"], ac_ft_group:["An alumni group or club","पूर्व छात्र समूह या क्लब","माजी विद्यार्थी गट किंवा क्लब"],
+ac_org:["Name of the organisation","संस्था का नाम","संस्थेचे नाव"], ac_city:["City or town","शहर या कस्बा","शहर किंवा गाव"],
+ac_email:["Email (optional)","ईमेल (वैकल्पिक)","ईमेल (ऐच्छिक)"],
+ac_budget:["About how much will you give in a year? (₹, optional)","साल में लगभग कितनी राशि देंगे? (₹, वैकल्पिक)","वर्षाला साधारण किती रक्कम द्याल? (₹, ऐच्छिक)"],
+ac_docs:["Documents","दस्तावेज़","कागदपत्रे"], ac_pan:["PAN card","पैन कार्ड","पॅन कार्ड"], ac_reg:["Registration certificate","पंजीकरण प्रमाण पत्र","नोंदणी प्रमाणपत्र"],
+ac_80g:["80G certificate (optional)","80G प्रमाण पत्र (वैकल्पिक)","80G प्रमाणपत्र (ऐच्छिक)"],
+ac_80g_hint:["Not needed if you give through KindCircle.","KindCircle के ज़रिए देने पर ज़रूरी नहीं।","KindCircle मार्फत दिल्यास गरज नाही."],
+ac_added:["Added: {f}","जोड़ा गया: {f}","जोडले: {f}"],
+ac_arole:["Your role","आपकी भूमिका","तुमची भूमिका"],
+ac_ar_admin:["Admin: approves funders, teachers and schools","एडमिन: दानदाताओं, शिक्षकों और स्कूलों को स्वीकृत करते हैं","ॲडमिन: देणगीदार, शिक्षक आणि शाळा मंजूर करतात"],
+ac_ar_helper:["Helper: calls families and teachers","सहायक: परिवारों और शिक्षकों को फ़ोन करते हैं","मदतनीस: कुटुंबे आणि शिक्षकांना फोन करतात"],
+ac_ar_admin_s:["Admin","एडमिन","ॲडमिन"], ac_ar_helper_s:["Helper","सहायक","मदतनीस"],
+ac_states:["States you cover","आप किन राज्यों को देखते हैं","तुम्ही कोणती राज्ये पाहता"],
+ac_code:["Invite code","आमंत्रण कोड","आमंत्रण कोड"],
+ac_code_hint:["6 characters, from the admin who invited you. Demo: any 6 characters work.","6 अक्षर, आपको आमंत्रित करने वाले एडमिन से। डेमो: कोई भी 6 अक्षर चलेंगे।","6 अक्षरे, तुम्हाला आमंत्रित करणाऱ्या ॲडमिनकडून. डेमो: कोणतीही 6 अक्षरे चालतील."],
+ac_err_code:["Enter the 6-character invite code.","6 अक्षरों का आमंत्रण कोड डालें।","6 अक्षरी आमंत्रण कोड टाका."],
+ac_err_otp:["Confirm your mobile number with the OTP first.","पहले OTP से अपना मोबाइल नंबर पक्का करें।","आधी OTP ने तुमचा मोबाईल नंबर निश्चित करा."],
+ac_pending_t:["Waiting for the Setu team to confirm you","सेतु टीम की पुष्टि की प्रतीक्षा","सेतू टीमच्या पुष्टीची प्रतीक्षा"],
+ac_pending_teacher:["The Setu team will call you to confirm. After that, you can check your students here.","सेतु टीम पुष्टि के लिए आपको फ़ोन करेगी। उसके बाद आप यहाँ अपने छात्रों की जाँच कर सकेंगे।","सेतू टीम खात्रीसाठी तुम्हाला फोन करेल. त्यानंतर तुम्ही इथे तुमच्या विद्यार्थ्यांची तपासणी करू शकाल."],
+ac_pending_funder:["You can prepare a scholarship now. Students will see it once the Setu team has checked your documents.","आप अभी छात्रवृत्ति तैयार कर सकते हैं। सेतु टीम के दस्तावेज़ जाँचने के बाद यह छात्रों को दिखेगी।","तुम्ही आताच शिष्यवृत्ती तयार करू शकता. सेतू टीमने कागदपत्रे तपासल्यावर ती विद्यार्थ्यांना दिसेल."],
+ac_approve_demo:["Approve now (demo)","अभी स्वीकृत करें (डेमो)","आता मंजूर करा (डेमो)"],
+ac_created:["Profile created.","प्रोफ़ाइल बन गई।","प्रोफाइल तयार झाली."], ac_saved:["Changes saved.","बदलाव सहेजे गए।","बदल जतन झाले."],
+ac_approved_t:["Approved. You can now use Setu fully.","स्वीकृत। अब आप सेतु का पूरा उपयोग कर सकते हैं।","मंजूर. आता तुम्ही सेतू पूर्णपणे वापरू शकता."],
+ac_signout:["Sign out of this phone","इस फ़ोन से साइन आउट करें","या फोनवरून साइन आउट करा"],
+ac_signout_q:["Sign out and remove your details from this phone?","साइन आउट करके इस फ़ोन से अपनी जानकारी हटाएँ?","साइन आउट करून या फोनवरून तुमची माहिती हटवायची?"],
+ac_signout_yes:["Yes, sign out","हाँ, साइन आउट करें","हो, साइन आउट करा"], ac_signedout:["Signed out.","साइन आउट हो गया।","साइन आउट झाले."],
+ac_golive:["Goes live after approval","स्वीकृति के बाद शुरू होगी","मंजुरीनंतर सुरू होईल"],
+ac_st_pending:["Waiting for approval","स्वीकृति की प्रतीक्षा","मंजुरीची प्रतीक्षा"], ac_st_active:["Approved","स्वीकृत","मंजूर"],
+f_none:["You have not started a scholarship yet.","आपने अभी कोई छात्रवृत्ति शुरू नहीं की है।","तुम्ही अजून शिष्यवृत्ती सुरू केलेली नाही."],
+a_teachers:["New teachers waiting for approval","स्वीकृति की प्रतीक्षा में नए शिक्षक","मंजुरीच्या प्रतीक्षेत नवीन शिक्षक"],
+a_teachers_help:["Call the teacher and the principal to confirm the teacher works at the school.","शिक्षक और प्रधानाचार्य को फ़ोन करके पुष्टि करें कि शिक्षक उस स्कूल में काम करते हैं।","शिक्षक आणि मुख्याध्यापकांना फोन करून शिक्षक त्या शाळेत काम करतात याची खात्री करा."],
+a_t_approved:["{n} can now check students.","{n} अब छात्रों की जाँच कर सकते हैं।","{n} आता विद्यार्थ्यांची तपासणी करू शकतात."],
+a_newtag:["New school","नया स्कूल","नवीन शाळा"], iv_name:["Name","नाम","नाव"], iv_role:["Role","भूमिका","भूमिका"],
+a_members:["Team members","टीम सदस्य","टीम सदस्य"], a_invite:["Invite a team member","टीम सदस्य को आमंत्रित करें","टीम सदस्याला आमंत्रित करा"],
+a_send_invite:["Create invite code","आमंत्रण कोड बनाएँ","आमंत्रण कोड तयार करा"],
+a_invited:["Invite code for {n}: {c}. Tell them by phone.","{n} के लिए आमंत्रण कोड: {c}। इसे फ़ोन पर बताएँ।","{n} साठी आमंत्रण कोड: {c}. तो त्यांना फोनवर सांगा."],
+a_inv_pending:["Invited · code {c}","आमंत्रित · कोड {c}","आमंत्रित · कोड {c}"], a_you:["You","आप","तुम्ही"],
+a_admin_only:["Only an admin can approve this.","इसे केवल एडमिन स्वीकृत कर सकते हैं।","हे फक्त ॲडमिन मंजूर करू शकतात."],
+ac_err_invite:["Enter a name and a 10-digit mobile number.","नाम और 10 अंकों का मोबाइल नंबर डालें।","नाव आणि 10 अंकी मोबाईल नंबर टाका."],
+who:["Who are you?","आप कौन हैं?","तुम्ही कोण आहात?"],
+tagline:["Scholarships for Class 9 to 12","कक्षा 9 से 12 के लिए छात्रवृत्ति","इयत्ता 9 ते 12 साठी शिष्यवृत्ती"],
+who_student:["Student or parent","छात्र या अभिभावक","विद्यार्थी किंवा पालक"], who_funder:["Funder","दानदाता","देणगीदार"], who_teacher:["Teacher","शिक्षक","शिक्षक"],
+sd_student:["Find and apply for scholarships","छात्रवृत्ति खोजें और आवेदन करें","शिष्यवृत्ती शोधा आणि अर्ज करा"],
+sd_funder:["Start and track a scholarship","छात्रवृत्ति शुरू करें और देखें","शिष्यवृत्ती सुरू करा आणि पाहा"],
+sd_teacher:["Check and recommend students","छात्रों की जाँच और सिफ़ारिश करें","विद्यार्थी तपासा आणि शिफारस करा"],
+lang_pick:["Choose your language","अपनी भाषा चुनें","तुमची भाषा निवडा"],
+size_bigger:["Larger text","बड़े अक्षर","मोठी अक्षरे"], size_normal:["Normal text","सामान्य अक्षर","सामान्य अक्षरे"],
+ft_reviewer:["Reviewer screen","समीक्षक स्क्रीन","परीक्षक स्क्रीन"], ft_team:["Setu team screen","सेतु टीम स्क्रीन","सेतू टीम स्क्रीन"],
+pf_autosave:["Saved automatically on this phone.","इस फ़ोन पर अपने-आप सहेजा जाता है।","या फोनवर आपोआप जतन होते."],
+pf_pick_state:["Choose the state first","पहले राज्य चुनें","आधी राज्य निवडा"],
+nav_sch:["Scholarships","छात्रवृत्तियाँ","शिष्यवृत्त्या"],
+s_nomTitle:["Your teacher can nominate you","आपके शिक्षक आपको नामांकित कर सकते हैं","तुमचे शिक्षक तुमचे नामांकन करू शकतात"],
+s_nomAsk:["Only teachers can put students forward for these. Ask your teacher.","इनके लिए केवल शिक्षक छात्रों के नाम भेज सकते हैं। अपने शिक्षक से पूछें।","यांसाठी फक्त शिक्षक विद्यार्थ्यांची नावे पाठवू शकतात. तुमच्या शिक्षकांना विचारा."],
+s_by:["Apply by {d}","{d} तक आवेदन करें","{d} पर्यंत अर्ज करा"], s_left:["{n} days left","{n} दिन बाकी","{n} दिवस बाकी"], s_closed:["Closed","बंद","बंद"],
+f_summary:["{a} applied · {r} ready for your decision","{a} आवेदन · {r} आपके निर्णय के लिए तैयार","{a} अर्ज · {r} तुमच्या निर्णयासाठी तयार"],
+f_readyN:["{n} ready for your decision","{n} आपके निर्णय के लिए तैयार","{n} तुमच्या निर्णयासाठी तयार"],
+f_appliedN:["{n} applied","{n} आवेदन","{n} अर्ज"],
+f_ready:["Ready for your decision","आपके निर्णय के लिए तैयार","तुमच्या निर्णयासाठी तयार"],
+f_others:["Other applications","अन्य आवेदन","इतर अर्ज"],
+f_checkedBy:["Checked by {p}","{p} द्वारा जाँचा गया","{p} यांनी तपासले"],
+t_mismatchFound:["What the student wrote does not match the school register.","छात्र ने जो लिखा वह स्कूल रजिस्टर से मेल नहीं खाता।","विद्यार्थ्याने लिहिलेले शाळेच्या रजिस्टरशी जुळत नाही."],
+land_title:["Scholarships for Class 9 to 12 students, checked by their own schools","कक्षा 9 से 12 के छात्रों के लिए छात्रवृत्तियाँ, उनके अपने स्कूल द्वारा जाँची हुई","इयत्ता 9 ते 12 च्या विद्यार्थ्यांसाठी शिष्यवृत्ती, त्यांच्याच शाळेने तपासलेल्या"],
+land_sub:["Choose who you are to begin.","शुरू करने के लिए चुनें कि आप कौन हैं।","सुरुवात करण्यासाठी तुम्ही कोण आहात ते निवडा."],
+door_student:["For students and parents","छात्रों और अभिभावकों के लिए","विद्यार्थी आणि पालकांसाठी"],
+door_funder:["For funders","दानदाताओं के लिए","देणगीदारांसाठी"],
+door_teacher:["For teachers","शिक्षकों के लिए","शिक्षकांसाठी"],
+door_reviewer:["For reviewers","समीक्षकों के लिए","परीक्षकांसाठी"],
+ddesc_student:["Find scholarships you qualify for and apply from your phone.","अपने लायक छात्रवृत्तियाँ खोजें और फ़ोन से आवेदन करें।","तुम्ही पात्र असलेल्या शिष्यवृत्ती शोधा आणि फोनवरून अर्ज करा."],
+ddesc_funder:["Start a scholarship, choose students, and see the money arrive.","छात्रवृत्ति शुरू करें, छात्र चुनें और देखें कि राशि पहुँची।","शिष्यवृत्ती सुरू करा, विद्यार्थी निवडा आणि पैसे पोहोचल्याचे पाहा."],
+ddesc_teacher:["Check your students' details and recommend them.","अपने छात्रों की जानकारी जाँचें और उनकी सिफ़ारिश करें।","तुमच्या विद्यार्थ्यांची माहिती तपासा आणि त्यांची शिफारस करा."],
+rev_link:["Reviewing applications for a funder? Open the reviewer screen","किसी दानदाता के लिए आवेदन जाँच रहे हैं? समीक्षक स्क्रीन खोलें","देणगीदारासाठी अर्ज तपासत आहात? परीक्षक स्क्रीन उघडा"],
+how:["How Setu works","सेतु कैसे काम करता है","सेतु कसे चालते"],
+s_noneOpen:["No new scholarships for you right now.","अभी आपके लिए कोई नई छात्रवृत्ति नहीं।","सध्या तुमच्यासाठी नवीन शिष्यवृत्ती नाही."],
+choose:["Choose","चुनें","निवडा"], next:["Next","आगे","पुढे"],
+pf_title:["Let's build your profile","आइए आपकी प्रोफ़ाइल बनाएँ","चला, तुमची प्रोफाइल तयार करूया"],
+pf_why:["Takes about 3 minutes. We use it to show only the scholarships you can apply for, and to fill in your forms for you.","लगभग 3 मिनट लगेंगे। इससे हम आपको केवल वही छात्रवृत्तियाँ दिखाएँगे जिनके लिए आप आवेदन कर सकते हैं, और आपके फ़ॉर्म अपने-आप भर देंगे।","सुमारे 3 मिनिटे लागतील. यामुळे तुम्ही अर्ज करू शकता त्याच शिष्यवृत्ती आम्ही दाखवू आणि तुमचे अर्ज आपोआप भरू."],
+pf_step:["Step {n} of 3","चरण {n} / 3","पायरी {n} / 3"],
+pf_s1:["About you","आपके बारे में","तुमच्याबद्दल"], pf_s2:["Studies and family","पढ़ाई और परिवार","शिक्षण आणि कुटुंब"], pf_s3:["Parent consent and marksheet","अभिभावक की सहमति और अंकपत्र","पालकांची संमती आणि गुणपत्रिका"],
+pf_name:["Student's full name","छात्र का पूरा नाम","विद्यार्थ्याचे पूर्ण नाव"], pf_class:["Which class are you in now?","आप अभी किस कक्षा में हैं?","तुम्ही सध्या कोणत्या इयत्तेत आहात?"],
+pf_gender:["Gender","लिंग","लिंग"], g_F:["Girl","लड़की","मुलगी"], g_M:["Boy","लड़का","मुलगा"], g_O:["Other","अन्य","इतर"],
+pf_state:["State","राज्य","राज्य"], pf_district:["District","ज़िला","जिल्हा"], pf_school:["School","स्कूल","शाळा"],
+pf_school_other:["My school is not on this list","मेरा स्कूल इस सूची में नहीं है","माझी शाळा या यादीत नाही"], pf_school_name:["School name","स्कूल का नाम","शाळेचे नाव"],
+pf_school_note:["We will invite your school to join Setu. Until a teacher joins, your applications will wait for the school check.","हम आपके स्कूल को सेतु से जुड़ने का निमंत्रण भेजेंगे। जब तक कोई शिक्षक नहीं जुड़ते, आपके आवेदन स्कूल जाँच के लिए रुके रहेंगे।","आम्ही तुमच्या शाळेला सेतूमध्ये सामील होण्याचे आमंत्रण पाठवू. शिक्षक सामील होईपर्यंत तुमचे अर्ज शाळेच्या तपासणीसाठी थांबतील."],
+pf_marks:["Marks in your last exam (%)","पिछली परीक्षा में अंक (%)","मागील परीक्षेतील गुण (%)"], pf_marks_hint:["Your school will check this against its register.","आपका स्कूल इसे अपने रजिस्टर से मिलाएगा।","तुमची शाळा हे तिच्या रजिस्टरशी जुळवून पाहील."],
+pf_income:["Family income in a year (all members together)","परिवार की सालाना आय (सभी सदस्यों की मिलाकर)","कुटुंबाचे वार्षिक उत्पन्न (सर्व सदस्यांचे मिळून)"],
+inc_upto:["Up to {a}","{a} तक","{a} पर्यंत"], inc_more:["More than {a}","{a} से अधिक","{a} पेक्षा जास्त"],
+pf_parent:["Parent or guardian's name","अभिभावक का नाम","पालकांचे नाव"], pf_mobile:["Parent's mobile number","अभिभावक का मोबाइल नंबर","पालकांचा मोबाईल नंबर"],
+pf_mobile_hint:["We send the OTP and updates to this number.","OTP और सूचनाएँ इसी नंबर पर भेजेंगे।","OTP आणि सूचना याच नंबरवर पाठवू."],
+pf_consent_why:["Students under 18 need a parent's permission before we save their details. Ask your parent to read this:","18 वर्ष से कम आयु के छात्रों की जानकारी सहेजने से पहले अभिभावक की अनुमति ज़रूरी है। अपने अभिभावक से इसे पढ़ने को कहें:","18 वर्षांखालील विद्यार्थ्यांची माहिती जतन करण्यापूर्वी पालकांची परवानगी आवश्यक आहे. तुमच्या पालकांना हे वाचायला सांगा:"],
+pf_consent_text:["I allow Setu to keep my child's details and share them only with their school and with the funders of scholarships we apply to. I can ask for them to be deleted at any time.","मैं सेतु को अपने बच्चे की जानकारी रखने और उसे केवल उसके स्कूल व उन छात्रवृत्ति दानदाताओं से साझा करने की अनुमति देता/देती हूँ जिनके लिए हम आवेदन करते हैं। मैं कभी भी इसे हटाने के लिए कह सकता/सकती हूँ।","मी सेतूला माझ्या मुलाची माहिती ठेवण्याची आणि ती फक्त त्याच्या शाळेला व आम्ही अर्ज करू त्या शिष्यवृत्ती देणगीदारांना देण्याची परवानगी देतो/देते. मी कधीही ती हटवण्यास सांगू शकतो/शकते."],
+pf_sendotp:["Send OTP to {m}","{m} पर OTP भेजें","{m} वर OTP पाठवा"], pf_otp:["Enter the 6-digit OTP","6 अंकों का OTP डालें","6 अंकी OTP टाका"],
+pf_otp_demo:["Demo: any 6 digits work.","डेमो: कोई भी 6 अंक चलेंगे।","डेमो: कोणतेही 6 अंक चालतील."], pf_confirm:["Confirm consent","सहमति पक्की करें","संमती निश्चित करा"],
+pf_consented:["Consent given by {p}","{p} ने सहमति दी","{p} यांनी संमती दिली"],
+pf_marksheet:["Marksheet","अंकपत्र","गुणपत्रिका"], pf_digi:["Get it from DigiLocker","डिजीलॉकर से लें","डिजीलॉकरमधून घ्या"], pf_upload:["Or upload a photo of it","या उसकी फ़ोटो अपलोड करें","किंवा तिचा फोटो अपलोड करा"],
+pf_got:["Marksheet added","अंकपत्र जुड़ गया","गुणपत्रिका जोडली"], pf_finish:["Show my scholarships","मेरी छात्रवृत्तियाँ दिखाएँ","माझ्या शिष्यवृत्ती दाखवा"],
+pf_example:["Fill with example details (demo)","उदाहरण जानकारी भरें (डेमो)","उदाहरण माहिती भरा (डेमो)"],
+pf_err_mobile:["Enter a 10-digit mobile number.","10 अंकों का मोबाइल नंबर डालें।","10 अंकी मोबाईल नंबर टाका."], pf_err_otp:["Enter the 6-digit OTP.","6 अंकों का OTP डालें।","6 अंकी OTP टाका."],
+pf_err_consent:["A parent must give consent with the OTP first.","पहले अभिभावक को OTP से सहमति देनी होगी।","आधी पालकांनी OTP ने संमती द्यायला हवी."], pf_err_marksheet:["Add the marksheet.","अंकपत्र जोड़ें।","गुणपत्रिका जोडा."],
+pf_err_marks:["Enter marks between 0 and 100.","0 से 100 के बीच अंक डालें।","0 ते 100 दरम्यान गुण टाका."],
+pf_done:["Profile saved. Here are the scholarships that match you.","प्रोफ़ाइल सहेजी गई। ये छात्रवृत्तियाँ आपसे मेल खाती हैं।","प्रोफाइल जतन झाली. या शिष्यवृत्ती तुमच्याशी जुळतात."],
+pf_school_hint:["Write it the way it appears on your marksheet.","जैसा अंकपत्र पर लिखा है वैसा लिखें।","गुणपत्रिकेवर लिहिले आहे तसे लिहा."],
+pf_udise:["School UDISE code (optional)","स्कूल का UDISE कोड (वैकल्पिक)","शाळेचा UDISE कोड (ऐच्छिक)"],
+pf_udise_hint:["11 digits. Your school office will have it.","11 अंक। यह आपके स्कूल कार्यालय से मिलेगा।","11 अंक. तो शाळेच्या कार्यालयात मिळेल."],
+pf_found:["Your school is on Setu: {s}","आपका स्कूल सेतु पर है: {s}","तुमची शाळा सेतूवर आहे: {s}"],
+pf_saveLater:["Save and finish later","सहेजें और बाद में पूरा करें","जतन करा आणि नंतर पूर्ण करा"],
+pf_savedLater:["Saved on this phone. Open Setu again to continue from step {n}.","इस फ़ोन पर सहेजा गया। चरण {n} से आगे बढ़ने के लिए सेतु फिर खोलें।","या फोनवर जतन झाले. पायरी {n} पासून पुढे जाण्यासाठी सेतू पुन्हा उघडा."],
+pf_welcome:["Welcome back. Your answers were saved, so you can continue from step {n}.","फिर से स्वागत है। आपके उत्तर सहेजे गए थे, आप चरण {n} से आगे बढ़ सकते हैं।","पुन्हा स्वागत. तुमची उत्तरे जतन होती, तुम्ही पायरी {n} पासून पुढे जाऊ शकता."],
+pf_kept:["Your profile is saved on this phone, so you won't need to fill it in again.","आपकी प्रोफ़ाइल इस फ़ोन पर सहेजी है, इसे दोबारा भरने की ज़रूरत नहीं।","तुमची प्रोफाइल या फोनवर जतन आहे, ती पुन्हा भरावी लागणार नाही."],
+pf_forget:["Delete my details from this phone","इस फ़ोन से मेरी जानकारी हटाएँ","या फोनवरून माझी माहिती हटवा"],
+pf_forget_hint:["Use this on a shared phone.","साझा फ़ोन पर इसका उपयोग करें।","शेअर केलेल्या फोनवर हे वापरा."],
+pf_forget_q:["Delete the saved details of every child from this phone?","इस फ़ोन से सभी बच्चों की सहेजी जानकारी हटाएँ?","या फोनवरून सर्व मुलांची जतन माहिती हटवायची?"],
+yes_delete:["Yes, delete","हाँ, हटाएँ","हो, हटवा"],
+pf_forgot:["Your details were deleted from this phone.","आपकी जानकारी इस फ़ोन से हटा दी गई।","तुमची माहिती या फोनवरून हटवली."],
+k_add:["+ Add another child","+ दूसरा बच्चा जोड़ें","+ दुसरे मूल जोडा"],
+k_title:["Add another child","दूसरा बच्चा जोड़ें","दुसरे मूल जोडा"],
+k_why:["Use the same parent's phone. The family details are already filled in, so only the child's details are needed.","उसी अभिभावक का फ़ोन इस्तेमाल करें। परिवार की जानकारी पहले से भरी है, केवल बच्चे की जानकारी चाहिए।","त्याच पालकांचा फोन वापरा. कुटुंबाची माहिती आधीच भरली आहे, फक्त मुलाची माहिती हवी."],
+k_viewing:["Children on this phone","इस फ़ोन पर बच्चे","या फोनवरील मुले"],
+k_consent_note:["This number was already confirmed with an OTP.","यह नंबर OTP से पहले ही पक्का हो चुका है।","हा नंबर आधीच OTP ने निश्चित झाला आहे."],
+k_consent_btn:["{p} gives consent for this child","{p} इस बच्चे के लिए सहमति देते हैं","{p} या मुलासाठी संमती देतात"],
+k_added:["{n} added. Switch between children at the top.","{n} जोड़ा गया। ऊपर से बच्चों के बीच बदलें।","{n} जोडले. वरून मुलांमध्ये बदला."],
+door_team:["For the Setu team","सेतु टीम के लिए","सेतू टीमसाठी"],
+team_link:["Setu team? Open the team screen","सेतु टीम से हैं? टीम स्क्रीन खोलें","सेतू टीममधून आहात? टीम स्क्रीन उघडा"],
+help_team:["Work through each list from the top. Everything here needs a person to act.","हर सूची को ऊपर से निपटाएँ। यहाँ हर काम पर किसी को कार्रवाई करनी है।","प्रत्येक यादी वरून पूर्ण करा. इथल्या प्रत्येक कामावर कोणीतरी कृती करायची आहे."],
+a_overview:["At a glance","एक नज़र में","एका दृष्टिक्षेपात"],
+a_schools:["Schools on Setu","सेतु पर स्कूल","सेतूवरील शाळा"], a_students:["Students with a profile","प्रोफ़ाइल वाले छात्र","प्रोफाइल असलेले विद्यार्थी"],
+a_awarded_amt:["Awarded","दी गई राशि","दिलेली रक्कम"], a_confirmed_amt:["Families confirmed","परिवारों ने पुष्टि की","कुटुंबांनी पुष्टी केली"],
+a_money:["Families say money has not arrived","परिवार कहते हैं राशि नहीं पहुँची","कुटुंब म्हणतात पैसे पोहोचले नाहीत"],
+a_money_help:["Call the family first, then the funder. Ask the funder to check the bank reference against their bank statement.","पहले परिवार को फ़ोन करें, फिर दानदाता को। दानदाता से बैंक संदर्भ को उनके बैंक विवरण से मिलाने को कहें।","आधी कुटुंबाला फोन करा, मग देणगीदाराला. देणगीदाराला बँक संदर्भ त्यांच्या बँक स्टेटमेंटशी जुळवायला सांगा."],
+a_resolved:["Family has now received it","परिवार को अब मिल गया","कुटुंबाला आता मिळाले"], a_repay:["Funder will pay again","दानदाता फिर से भुगतान करेगा","देणगीदार पुन्हा पैसे देईल"],
+a_resolved_t:["Marked as received. The funder can see it.","प्राप्त दर्ज हुआ। दानदाता इसे देख सकते हैं।","मिळाल्याची नोंद झाली. देणगीदाराला दिसेल."],
+a_repay_t:["Sent back to the funder to pay again.","फिर से भुगतान के लिए दानदाता को भेजा।","पुन्हा पैसे देण्यासाठी देणगीदाराकडे पाठवले."],
+a_checks:["School checks waiting too long","बहुत देर से रुकी स्कूल जाँच","खूप वेळ थांबलेल्या शाळा तपासण्या"],
+a_checks_help:["Remind the teacher after 3 days. After 7 days, call the principal.","3 दिन बाद शिक्षक को याद दिलाएँ। 7 दिन बाद प्रधानाचार्य को फ़ोन करें।","3 दिवसांनी शिक्षकांना आठवण करून द्या. 7 दिवसांनी मुख्याध्यापकांना फोन करा."],
+a_days:["Waiting {n} days","{n} दिन से रुका","{n} दिवसांपासून थांबले"],
+a_remind:["Send reminder to {p}","{p} को याद दिलाएँ","{p} यांना आठवण पाठवा"], a_reminded:["Reminder sent by SMS to {p}.","{p} को SMS से याद दिलाया गया।","{p} यांना SMS ने आठवण पाठवली."],
+a_escalate:["I called the principal","मैंने प्रधानाचार्य को फ़ोन किया","मी मुख्याध्यापकांना फोन केला"], a_escalated:["Noted: principal called.","दर्ज हुआ: प्रधानाचार्य को फ़ोन किया।","नोंद झाली: मुख्याध्यापकांना फोन केला."],
+a_callprincipal:["Call the principal","प्रधानाचार्य को फ़ोन करें","मुख्याध्यापकांना फोन करा"], a_remindsent:["Reminder sent","याद दिलाया गया","आठवण पाठवली"], a_principalcalled:["Principal called","प्रधानाचार्य को फ़ोन हुआ","मुख्याध्यापकांना फोन झाला"],
+a_newschools:["Schools that students named but are not on Setu yet","छात्रों के बताए स्कूल जो अभी सेतु पर नहीं हैं","विद्यार्थ्यांनी सांगितलेल्या, अजून सेतूवर नसलेल्या शाळा"],
+a_newschools_help:["Visit or call the school and find a teacher to be scholarship in-charge. Then switch the school on.","स्कूल जाएँ या फ़ोन करें और छात्रवृत्ति प्रभारी शिक्षक तय करें। फिर स्कूल को चालू करें।","शाळेत जा किंवा फोन करा आणि शिष्यवृत्ती प्रभारी शिक्षक ठरवा. मग शाळा सुरू करा."],
+a_asked:["{n} students waiting","{n} छात्र प्रतीक्षा में","{n} विद्यार्थी प्रतीक्षेत"],
+a_teacher_name:["Teacher's name","शिक्षक का नाम","शिक्षकांचे नाव"], a_teacher_mobile:["Teacher's mobile","शिक्षक का मोबाइल","शिक्षकांचा मोबाईल"],
+a_switchon:["Switch school on","स्कूल चालू करें","शाळा सुरू करा"],
+a_switched:["{s} is now on Setu. Its applications go to {p}.","{s} अब सेतु पर है। इसके आवेदन {p} के पास जाएँगे।","{s} आता सेतूवर आहे. तिचे अर्ज {p} यांच्याकडे जातील."],
+a_err_teacher:["Enter the teacher's name and a 10-digit mobile number.","शिक्षक का नाम और 10 अंकों का मोबाइल नंबर डालें।","शिक्षकांचे नाव आणि 10 अंकी मोबाईल नंबर टाका."],
+a_funders:["New funders waiting for approval","स्वीकृति की प्रतीक्षा में नए दानदाता","मंजुरीच्या प्रतीक्षेत नवीन देणगीदार"],
+a_funders_help:["Check their documents before their scholarship goes live.","उनकी छात्रवृत्ति शुरू होने से पहले दस्तावेज़ जाँचें।","त्यांची शिष्यवृत्ती सुरू होण्यापूर्वी कागदपत्रे तपासा."],
+a_has:["Received","मिले","मिळाले"], a_missing:["Missing","बाकी","बाकी"], a_plans:["Plans to give {a}","{a} देने की योजना","{a} देण्याची योजना"],
+a_approve:["Approve","स्वीकृत करें","मंजूर करा"], a_askdocs:["Ask for missing documents","बाकी दस्तावेज़ माँगें","बाकी कागदपत्रे मागवा"],
+a_approved:["Approved. They can now publish scholarships.","स्वीकृत। अब वे छात्रवृत्ति प्रकाशित कर सकते हैं।","मंजूर. आता ते शिष्यवृत्ती प्रकाशित करू शकतात."],
+a_asked_docs:["Message sent asking for: {d}","इनके लिए संदेश भेजा: {d}","यासाठी संदेश पाठवला: {d}"], a_docs_asked:["Documents requested","दस्तावेज़ माँगे गए","कागदपत्रे मागवली"],
+a_alldone:["Nothing waiting here.","यहाँ कुछ बाकी नहीं।","इथे काही बाकी नाही."],
+a_parent:["Parent","अभिभावक","पालक"], a_teacher:["Teacher","शिक्षक","शिक्षक"], a_contact:["Contact","संपर्क","संपर्क"],
+pf_edit:["Edit profile","प्रोफ़ाइल बदलें","प्रोफाइल बदला"],
+s_profile:["Your profile","आपकी प्रोफ़ाइल","तुमची प्रोफाइल"],
+reset:["Reset demo","डेमो रीसेट करें","डेमो रीसेट करा"],
+st_verify:["Waiting for school check","स्कूल जाँच बाकी","शाळेची तपासणी बाकी"], st_flagged:["School found a mismatch","स्कूल को अंतर मिला","शाळेला तफावत आढळली"],
+st_screened_out:["Not eligible","पात्र नहीं","पात्र नाही"], st_review:["Being reviewed","समीक्षा जारी","परीक्षण सुरू"],
+st_waitlist:["Waiting list","प्रतीक्षा सूची","प्रतीक्षा यादी"], st_awarded:["Scholarship awarded","छात्रवृत्ति मिली","शिष्यवृत्ती मंजूर"],
+pay_due:["Payment not sent yet","भुगतान अभी नहीं भेजा","पैसे अजून पाठवले नाहीत"], pay_paid:["Sent, waiting for family to confirm","भेजा गया, परिवार की पुष्टि बाकी","पाठवले, कुटुंबाची पुष्टी बाकी"],
+pay_confirmed:["Family confirmed receipt","परिवार ने प्राप्ति की पुष्टि की","कुटुंबाने मिळाल्याची पुष्टी केली"], pay_disputed:["Family says not received","परिवार के अनुसार नहीं मिला","कुटुंबाच्या मते मिळाले नाही"],
+f_programmes:["Your scholarships","आपकी छात्रवृत्तियाँ","तुमच्या शिष्यवृत्त्या"], f_new:["+ New scholarship","+ नई छात्रवृत्ति","+ नवीन शिष्यवृत्ती"],
+f_applied:["Applied","आवेदन","अर्ज"], f_checked:["School checked","स्कूल जाँच हुई","शाळा तपासणी झाली"], f_inreview:["In review","समीक्षा में","परीक्षणात"], f_awarded:["Awarded","चयनित","निवडलेले"],
+c_student:["Student","छात्र","विद्यार्थी"], c_class:["Class","कक्षा","इयत्ता"], c_district:["District","ज़िला","जिल्हा"], c_score:["Score","अंक","गुण"], c_status:["Status","स्थिति","स्थिती"], c_next:["Next step","अगला कदम","पुढील पायरी"],
+f_award:["Award","छात्रवृत्ति दें","शिष्यवृत्ती द्या"], f_waitlist:["Waiting list","प्रतीक्षा सूची में","प्रतीक्षा यादीत"],
+f_recordpay:["Record payment","भुगतान दर्ज करें","पैसे दिल्याची नोंद करा"], f_utr:["Bank reference (UTR)","बैंक संदर्भ (UTR)","बँक संदर्भ (UTR)"],
+f_kcref:["KindCircle payout reference","KindCircle भुगतान संदर्भ","KindCircle पेमेंट संदर्भ"], f_full:["All seats are filled","सभी सीटें भर चुकी हैं","सर्व जागा भरल्या आहेत"], f_disputed:["The Setu team will call the family and the funder.","सेतु टीम परिवार और दानदाता को फ़ोन करेगी।","सेतु टीम कुटुंबाला आणि देणगीदाराला फोन करेल."], f_date:["Date sent","भेजने की तारीख","पाठवल्याची तारीख"], save:["Save","सहेजें","जतन करा"], cancel:["Cancel","रद्द करें","रद्द करा"],
+f_noscore:["Waiting for reviewers","समीक्षकों का इंतज़ार","परीक्षकांची प्रतीक्षा"], f_seats:["{n} of {m} seats filled","{m} में से {n} सीटें भरीं","{m} पैकी {n} जागा भरल्या"],
+f_mode_direct:["You pay the family directly","आप सीधे परिवार को भुगतान करते हैं","तुम्ही थेट कुटुंबाला पैसे देता"], f_mode_kc:["Paid through KindCircle (80G receipt)","KindCircle के ज़रिए भुगतान (80G रसीद)","KindCircle मार्फत पैसे (80G पावती)"],
+f_empty:["No applications yet.","अभी कोई आवेदन नहीं।","अजून कोणताही अर्ज नाही."], f_awarded_t:["Awarded. Now record the payment when you send it.","चयन हो गया। पैसे भेजने पर भुगतान दर्ज करें।","निवड झाली. पैसे पाठवल्यावर नोंद करा."],
+f_paid_t:["Payment recorded. The family will be asked to confirm.","भुगतान दर्ज हुआ। परिवार से पुष्टि माँगी जाएगी।","पैसे दिल्याची नोंद झाली. कुटुंबाला पुष्टी विचारली जाईल."],
+f_utr_err:["Enter the bank reference so the payment can be checked.","बैंक संदर्भ लिखें ताकि भुगतान की जाँच हो सके।","पैशांची तपासणी करता यावी म्हणून बँक संदर्भ लिहा."],
+f_reasons:["Reason","कारण","कारण"], f_rules:["Rules","नियम","नियम"], f_nomonly:["Teacher nomination only","केवल शिक्षक नामांकन","फक्त शिक्षक नामांकन"],
+w_title:["New scholarship","नई छात्रवृत्ति","नवीन शिष्यवृत्ती"], w_name:["Scholarship name","छात्रवृत्ति का नाम","शिष्यवृत्तीचे नाव"], w_funder:["Given by","किसकी ओर से","कोणाकडून"],
+w_amount:["Amount per student per year (₹)","प्रति छात्र प्रति वर्ष राशि (₹)","प्रति विद्यार्थी प्रति वर्ष रक्कम (₹)"], w_seats:["Number of students","छात्रों की संख्या","विद्यार्थ्यांची संख्या"],
+w_classes:["Which classes?","कौन-सी कक्षाएँ?","कोणत्या इयत्ता?"], w_states:["Which states?","कौन-से राज्य?","कोणती राज्ये?"],
+w_income:["Highest family income allowed per year (₹)","अधिकतम पारिवारिक वार्षिक आय (₹)","कमाल कौटुंबिक वार्षिक उत्पन्न (₹)"], w_marks:["Lowest marks allowed (%)","न्यूनतम अंक (%)","किमान गुण (%)"],
+w_girls:["Only for girls","केवल बालिकाओं के लिए","फक्त मुलींसाठी"], w_reach:["Who can apply?","कौन आवेदन कर सकता है?","कोण अर्ज करू शकतो?"],
+w_open:["Any student who meets the rules","नियमों पर खरा कोई भी छात्र","नियमांत बसणारा कोणताही विद्यार्थी"], w_nom:["Only students nominated by teachers","केवल शिक्षकों द्वारा नामांकित छात्र","फक्त शिक्षकांनी नामांकित केलेले विद्यार्थी"],
+w_pay:["How will the money reach the family?","राशि परिवार तक कैसे पहुँचेगी?","पैसे कुटुंबापर्यंत कसे पोहोचतील?"], w_deadline:["Last date to apply","आवेदन की अंतिम तिथि","अर्जाची शेवटची तारीख"],
+w_question:["Question for students","छात्रों के लिए प्रश्न","विद्यार्थ्यांसाठी प्रश्न"], w_publish:["Publish scholarship","छात्रवृत्ति प्रकाशित करें","शिष्यवृत्ती प्रकाशित करा"],
+w_err:["Please fill in:","कृपया भरें:","कृपया भरा:"], w_done:["Published. Eligible students can now see it.","प्रकाशित हुई। पात्र छात्र अब इसे देख सकते हैं।","प्रकाशित झाली. पात्र विद्यार्थी आता ती पाहू शकतात."],
+w_qhint:["Students can answer in any language.","छात्र किसी भी भाषा में उत्तर दे सकते हैं।","विद्यार्थी कोणत्याही भाषेत उत्तर देऊ शकतात."],
+s_hello:["Namaste, {n}","नमस्ते, {n}","नमस्कार, {n}"], s_consent:["Parent consent given by {p} (OTP)","अभिभावक {p} ने सहमति दी (OTP)","पालक {p} यांनी संमती दिली (OTP)"],
+s_digi:["Marksheet from DigiLocker","डिजीलॉकर से अंकपत्र","डिजीलॉकरमधून गुणपत्रिका"], s_forYou:["Scholarships you can apply for","आप इनके लिए आवेदन कर सकते हैं","तुम्ही यांसाठी अर्ज करू शकता"],
+s_notOpen:["Not open to you","आपके लिए नहीं","तुमच्यासाठी नाही"], s_myApps:["Your applications","आपके आवेदन","तुमचे अर्ज"],
+s_apply:["Apply","आवेदन करें","अर्ज करा"], s_applied:["Applied","आवेदन किया","अर्ज केला"],
+s_nomOnly:["Only through teacher nomination. Ask your teacher.","केवल शिक्षक के नामांकन से। अपने शिक्षक से पूछें।","फक्त शिक्षकांच्या नामांकनाने. तुमच्या शिक्षकांना विचारा."],
+s_perYear:["per year","प्रति वर्ष","दरवर्षी"], s_lastDate:["Last date","अंतिम तिथि","शेवटची तारीख"], back:["Back","वापस","मागे"],
+s_details:["Your details (from your profile)","आपकी जानकारी (प्रोफ़ाइल से)","तुमची माहिती (प्रोफाइलमधून)"], s_answer:["Your answer","आपका उत्तर","तुमचे उत्तर"],
+s_anyLang:["Write in Hindi, Marathi or English.","हिन्दी, मराठी या अंग्रेज़ी में लिखें।","हिंदी, मराठी किंवा इंग्रजीत लिहा."],
+s_words:["{n} / 150 words","{n} / 150 शब्द","{n} / 150 शब्द"], s_video:["Short video (optional, up to 2 minutes)","छोटा वीडियो (वैकल्पिक, 2 मिनट तक)","छोटा व्हिडिओ (ऐच्छिक, 2 मिनिटांपर्यंत)"],
+s_incomeCert:["Income certificate","आय प्रमाण पत्र","उत्पन्नाचा दाखला"], s_declare:["I confirm these details are true.","मैं पुष्टि करता/करती हूँ कि यह जानकारी सही है।","ही माहिती खरी असल्याची मी पुष्टी करतो/करते."],
+s_submit:["Submit application","आवेदन जमा करें","अर्ज जमा करा"], s_errAnswer:["Write your answer (at least 20 words).","अपना उत्तर लिखें (कम से कम 20 शब्द)।","तुमचे उत्तर लिहा (किमान 20 शब्द)."],
+s_errLong:["Keep your answer to 150 words.","उत्तर 150 शब्दों तक रखें।","उत्तर 150 शब्दांपर्यंत ठेवा."],
+s_errIncome:["Add your income certificate.","आय प्रमाण पत्र जोड़ें।","उत्पन्नाचा दाखला जोडा."], s_errDeclare:["Tick the confirmation box.","पुष्टि वाले बॉक्स पर टिक करें।","पुष्टीच्या चौकटीत टिक करा."],
+s_submitted:["Application submitted. Your school will check it next.","आवेदन जमा हुआ। अब आपका स्कूल इसकी जाँच करेगा।","अर्ज जमा झाला. आता तुमची शाळा तो तपासेल."],
+s_confirmQ:["Did your family receive {a}?","क्या आपके परिवार को {a} मिले?","तुमच्या कुटुंबाला {a} मिळाले का?"], s_yes:["Yes, received","हाँ, मिल गए","हो, मिळाले"], s_no:["Not received","नहीं मिले","मिळाले नाहीत"],
+s_thanks:["Thank you. The funder can see that the money arrived.","धन्यवाद। दानदाता देख सकते हैं कि राशि पहुँच गई।","धन्यवाद. पैसे पोहोचल्याचे देणगीदाराला दिसेल."],
+s_reported:["Reported. The Setu team will call your family.","सूचना दर्ज हुई। सेतु टीम आपके परिवार को फ़ोन करेगी।","तक्रार नोंदवली. सेतु टीम तुमच्या कुटुंबाला फोन करेल."],
+s_fixNote:["Your school says:","आपके स्कूल ने कहा:","तुमची शाळा म्हणते:"], s_fixBtn:["I have corrected it","मैंने ठीक कर दिया","मी दुरुस्त केले"],
+s_fixed:["Sent back to your school to check again.","दोबारा जाँच के लिए स्कूल को भेजा।","पुन्हा तपासणीसाठी शाळेकडे पाठवले."], s_none:["You have not applied yet.","आपने अभी आवेदन नहीं किया है।","तुम्ही अजून अर्ज केलेला नाही."],
+s_paidOn:["Sent on {d}, ref {r}","{d} को भेजा, संदर्भ {r}","{d} रोजी पाठवले, संदर्भ {r}"],
+steps:[["Submitted","School checked","Rules checked","Review","Decision","Money received"],["जमा किया","स्कूल ने जाँचा","नियम जाँचे","समीक्षा","निर्णय","राशि मिली"],["जमा केला","शाळेने तपासला","नियम तपासले","परीक्षण","निर्णय","पैसे मिळाले"]],
+r_class:["Open to Class {c}","कक्षा {c} के लिए","इयत्ता {c} साठी"], r_income:["Family income must be up to {a}","पारिवारिक आय {a} तक होनी चाहिए","कौटुंबिक उत्पन्न {a} पर्यंत असावे"],
+r_state:["Only for {s}","केवल {s} के लिए","फक्त {s} साठी"], r_girls:["Only for girls","केवल बालिकाओं के लिए","फक्त मुलींसाठी"], r_marks:["Needs at least {m}% marks","कम से कम {m}% अंक चाहिए","किमान {m}% गुण हवेत"],
+t_queue:["Students waiting for your check","आपकी जाँच की प्रतीक्षा में छात्र","तुमच्या तपासणीच्या प्रतीक्षेत विद्यार्थी"], t_none:["Nothing to check right now.","अभी जाँचने के लिए कुछ नहीं।","सध्या तपासण्यासाठी काही नाही."],
+t_said:["Student wrote","छात्र ने लिखा","विद्यार्थ्याने लिहिले"], t_register:["School register","स्कूल रजिस्टर","शाळेचे रजिस्टर"], t_marks:["Marks","अंक","गुण"],
+t_mismatch:["Does not match","मेल नहीं खाता","जुळत नाही"], t_rec:["How strongly do you recommend this student?","आप इस छात्र की कितनी सिफ़ारिश करते हैं?","तुम्ही या विद्यार्थ्याची किती शिफारस करता?"],
+t_note:["Short note (optional)","छोटा नोट (वैकल्पिक)","छोटी टीप (ऐच्छिक)"], t_verify:["Details are correct","जानकारी सही है","माहिती बरोबर आहे"], t_flag:["Report a mismatch","अंतर बताएँ","तफावत कळवा"],
+t_flagNote:["What is wrong? The student will see this.","क्या गलत है? छात्र यह देखेगा।","काय चुकीचे आहे? विद्यार्थ्याला हे दिसेल."], t_sendBack:["Send back to student","छात्र को वापस भेजें","विद्यार्थ्याकडे परत पाठवा"],
+t_verified:["Checked. Sent for review.","जाँच हो गई। समीक्षा के लिए भेजा।","तपासणी झाली. परीक्षणासाठी पाठवले."], t_screened:["Checked. Not eligible:","जाँच हो गई। पात्र नहीं:","तपासणी झाली. पात्र नाही:"],
+t_flagged:["Sent back to the student to correct.","सुधार के लिए छात्र को वापस भेजा।","दुरुस्तीसाठी विद्यार्थ्याकडे परत पाठवले."], t_recErr:["Choose a recommendation level.","सिफ़ारिश का स्तर चुनें।","शिफारशीचा स्तर निवडा."],
+t_flagErr:["Write what is wrong.","लिखें कि क्या गलत है।","काय चुकीचे आहे ते लिहा."],
+t_nominate:["Nominate students","छात्रों को नामांकित करें","विद्यार्थ्यांचे नामांकन करा"], t_nomBtn:["Nominate","नामांकित करें","नामांकन करा"], t_nominated:["Nominated","नामांकित","नामांकित"],
+t_nomHelp:["These students in your school meet the rules for {p}.","आपके स्कूल के ये छात्र {p} के नियमों पर खरे उतरते हैं।","तुमच्या शाळेतील हे विद्यार्थी {p} च्या नियमांत बसतात."],
+t_nomDone:["Nominated. Sent straight to review.","नामांकित। सीधे समीक्षा के लिए भेजा।","नामांकन झाले. थेट परीक्षणासाठी पाठवले."],
+t_winners:["Scholarship winners from your school","आपके स्कूल के छात्रवृत्ति विजेता","तुमच्या शाळेतील शिष्यवृत्ती विजेते"], t_nowin:["No winners yet.","अभी कोई विजेता नहीं।","अजून कोणी विजेते नाहीत."],
+t_nodal:["Scholarship in-charge","छात्रवृत्ति प्रभारी","शिष्यवृत्ती प्रभारी"],
+rec:[["Weak","Fair","Good","Strong","Outstanding"],["कमज़ोर","ठीक","अच्छा","मज़बूत","उत्कृष्ट"],["कमकुवत","ठीक","चांगला","भक्कम","उत्कृष्ट"]],
+rv_assigned:["Applications to review","समीक्षा के लिए आवेदन","परीक्षणासाठी अर्ज"], rv_hide:["Hide names for a fair review","निष्पक्ष समीक्षा के लिए नाम छिपाएँ","निःपक्ष परीक्षणासाठी नावे लपवा"],
+rv_answer:["Student's answer","छात्र का उत्तर","विद्यार्थ्याचे उत्तर"], rv_teacher:["Teacher's recommendation","शिक्षक की सिफ़ारिश","शिक्षकांची शिफारस"],
+rv_facts:["Checked by school","स्कूल द्वारा जाँचा गया","शाळेने तपासलेले"], rv_income:["Family income","पारिवारिक आय","कौटुंबिक उत्पन्न"],
+rv_give:["Give marks (1 = low, 5 = high)","अंक दें (1 = कम, 5 = अधिक)","गुण द्या (1 = कमी, 5 = जास्त)"], rv_total:["Total","कुल","एकूण"],
+rv_save:["Save marks","अंक सहेजें","गुण जतन करा"], rv_done:["Marks saved.","अंक सहेजे गए।","गुण जतन झाले."], rv_scored:["Marked","अंक दिए","गुण दिले"],
+rv_none:["No applications waiting.","कोई आवेदन बाकी नहीं।","कोणताही अर्ज बाकी नाही."], rv_errAll:["Give marks for every point.","हर बिंदु के अंक दें।","प्रत्येक मुद्द्याला गुण द्या."],
+rv_applicant:["Applicant {n}","आवेदक {n}","अर्जदार {n}"], rv_others:["Other reviewers","अन्य समीक्षक","इतर परीक्षक"],
+rub:[["Academic merit","Financial need","Answer","Teacher recommendation"],["शैक्षणिक योग्यता","आर्थिक ज़रूरत","उत्तर","शिक्षक की सिफ़ारिश"],["शैक्षणिक गुणवत्ता","आर्थिक गरज","उत्तर","शिक्षकांची शिफारस"]],
+flow:[["Funder publishes","Student applies","Teacher checks","Reviewer gives marks","Funder awards and pays","Family confirms"],["दानदाता प्रकाशित करता है","छात्र आवेदन करता है","शिक्षक जाँचते हैं","समीक्षक अंक देते हैं","दानदाता चुनकर भुगतान करता है","परिवार पुष्टि करता है"],["देणगीदार प्रकाशित करतो","विद्यार्थी अर्ज करतो","शिक्षक तपासतात","परीक्षक गुण देतात","देणगीदार निवडून पैसे देतो","कुटुंब पुष्टी करते"]],
+Bihar:["Bihar","बिहार","बिहार"], Maharashtra:["Maharashtra","महाराष्ट्र","महाराष्ट्र"],
+Gaya:["Gaya","गया","गया"], Muzaffarpur:["Muzaffarpur","मुज़फ़्फ़रपुर","मुझफ्फरपूर"], Wardha:["Wardha","वर्धा","वर्धा"],
+};
+const LI={en:0,hi:1,mr:2};
+const S={si:{},acct:{},ab:{},kids:[],adding:false,me:null,pfEdit:false,pf:{step:1,data:{}},lang:"en",role:"home",size:1,fprog:"p1",wizard:false,sview:"home",payOpen:null,rvSel:null,blind:true,flagOpen:null};
+const t=(k,v)=>{const e=T[k];let s=e?e[LI[S.lang]]:k;if(v)for(const x in v)s=s.split("{"+x+"}").join(v[x]);return s};
+const CK='<svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> ';
+const IC=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const ICONS={student:IC('<path d="M2 9.5l10-5 10 5-10 5z"/><path d="M6 11.5v4.5c3.5 2.4 8.5 2.4 12 0v-4.5"/><path d="M22 9.5v5"/>'),
+ funder:IC('<circle cx="12" cy="12" r="9"/><path d="M8.5 7.5h7M8.5 10.5h7"/><path d="M10.5 7.5c3.4 0 3.4 6 0 6H8.5l5.5 4"/>'),
+ teacher:IC('<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M8.5 13l2.5 2.5 4.5-5"/>')};
+const ARROW=IC('<path d="M9 5l7 7-7 7"/>'), BACKI=IC('<path d="M15 5l-7 7 7 7"/>').replace('<svg ','<svg class="ck" ');
+const fmt=n=>"₹"+Number(n).toLocaleString("en-IN");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const wc=s=>(s.trim().match(/\S+/g)||[]).length;
+
+/* ---------- sample data ---------- */
+let D;
+function seed(){
+D={
+schools:{
+ s1:{name:"Govt. High School, Bodh Gaya",district:"Gaya",state:"Bihar",udise:"10230104502",teacher:"Sunita Devi"},
+ s2:{name:"Govt. Inter School, Muzaffarpur",district:"Muzaffarpur",state:"Bihar",udise:"10120702108",teacher:"Md. Arif"},
+ s3:{name:"Zilla Parishad High School, Wardha",district:"Wardha",state:"Maharashtra",udise:"27080511203",teacher:"Vaishali Kale"},
+ pend1:{name:"Govt. Girls High School, Sherghati",district:"Gaya",state:"Bihar",udise:"10230207805",teacher:null,pending:true,asked:3}},
+students:{
+ st1:{name:"Kajal Kumari",g:"F",cls:10,school:"s1",income:96000,marks:88,reg:{cls:10,marks:88},parent:"Ram Prasad"},
+ st2:{name:"Rahul Paswan",g:"M",cls:9,school:"s1",income:72000,marks:82,reg:{cls:9,marks:79},parent:"Ramesh Paswan",mobile:"9572301198"},
+ st3:{name:"Aarti Kumari",g:"F",cls:12,school:"s1",income:60000,marks:84,reg:{cls:12,marks:84},parent:"Geeta Devi"},
+ st4:{name:"Shabnam Khatoon",g:"F",cls:11,school:"s2",income:85000,marks:93,reg:{cls:11,marks:93},parent:"Md. Salim"},
+ st5:{name:"Vikas Yadav",g:"M",cls:12,school:"s2",income:310000,marks:81,reg:{cls:12,marks:81},parent:"Suresh Yadav",mobile:"9431205566"},
+ st6:{name:"Sneha Jadhav",g:"F",cls:11,school:"s3",income:140000,marks:91,reg:{cls:11,marks:91},parent:"Anil Jadhav"},
+ st9:{name:"Ravi Kumar",g:"M",cls:10,school:"s1",income:90000,marks:81,reg:{cls:10,marks:81},parent:"Shankar Ram"},
+ st10:{name:"Nisha Kumari",g:"F",cls:10,school:"s1",income:70000,marks:92,reg:{cls:10,marks:92},parent:"Kanti Devi"},
+ st11:{name:"Amit Kumar",g:"M",cls:10,school:"s1",income:240000,marks:85,reg:{cls:10,marks:85},parent:"Rajesh Kumar"},
+ st12:{name:"Sonu Kumar",g:"M",cls:11,school:"s2",income:120000,marks:80,reg:{cls:11,marks:80},parent:"Bhola Ram",mobile:"9431205566"},
+ st13:{name:"Komal Shinde",g:"F",cls:12,school:"s3",income:90000,marks:88,reg:{cls:12,marks:88},parent:"Sunil Shinde",mobile:"9822104471"}},
+programmes:[
+ {id:"p1",payee:"family",renew:true,name:"Gaya Alumni Circle Scholarship",funder:"Gaya Alumni Circle",amount:12000,seats:5,classes:[9,10,11,12],states:["Bihar"],maxIncome:250000,minMarks:75,girls:false,reach:"open",mode:"kc",deadline:"30 Apr 2027",question:"What do you want to study after Class 12, and why? (up to 150 words)"},
+ {id:"p2",payee:"family",renew:true,name:"Girls in Science Scholarship",funder:"Rotary Club of Wardha",amount:15000,seats:3,classes:[11,12],states:["Bihar","Maharashtra"],maxIncome:300000,minMarks:80,girls:true,reach:"open",mode:"direct",deadline:"15 May 2027",question:"Tell us about a science topic that excites you. (up to 150 words)"},
+ {id:"p3",payee:"school",name:"Class 10 Board Support",funder:"Patna Traders' Trust",amount:8000,seats:10,classes:[10],states:["Bihar"],maxIncome:150000,minMarks:70,girls:false,reach:"nom",mode:"direct",deadline:"31 May 2027",question:"How will this help you prepare for your board exams?"}],
+apps:[
+ {id:"a1",p:"p1",s:"st3",stage:"review",essay:"मैं नर्स बनना चाहती हूँ। हमारे गाँव में कोई अस्पताल नहीं है और माँ को इलाज के लिए 20 किलोमीटर जाना पड़ता है। मैं विज्ञान पढ़कर बी.एससी. नर्सिंग करूँगी और गाँव लौटकर स्वास्थ्य केंद्र में काम करूँगी।",ver:{by:"Sunita Devi",rec:5,note:"Topper of her section. Walks 6 km to school every day."},scores:[{by:"Rajiv Menon",s:[4,5,4,5]}]},
+ {id:"a2",p:"p1",s:"st2",stage:"verify",waiting:9,essay:"I want to become a civil engineer and build roads in my district. In the rainy season our village is cut off for weeks. I am good at maths and I help my father with measurements on construction sites.",ver:null,scores:[]},
+ {id:"a3",p:"p1",s:"st4",stage:"review",essay:"I want to study computer science. I learnt basic coding on my brother's phone and made a small quiz app for my class. I want to teach girls in my area to code.",ver:{by:"Md. Arif",rec:4,note:"Very curious; helps classmates after school."},scores:[]},
+ {id:"a4",p:"p1",s:"st5",stage:"screened_out",reason:["r_income",{a:fmt(250000)}],essay:"I want to join the army after graduation.",ver:{by:"Md. Arif",rec:3,note:""},scores:[]},
+ {id:"a5",p:"p2",s:"st6",stage:"review",essay:"मला खगोलशास्त्र खूप आवडते. रात्री गच्चीवरून मी ग्रह पाहते. मला इस्रोमध्ये शास्त्रज्ञ व्हायचे आहे.",ver:{by:"Vaishali Kale",rec:4,note:"Won the district science fair."},scores:[{by:"Rajiv Menon",s:[5,3,4,4]}]},
+ {id:"a6",p:"p2",s:"st4",stage:"awarded",bank:{holder:"Md. Salim",acct:"••••4521",ifsc:"SBIN0004102",ok:true},note:"Thank you. I bought my chemistry books and paid the coaching fees for this term.",essay:"Chemistry explains why my mother's turmeric stains never wash out. I want to research natural dyes.",ver:{by:"Md. Arif",rec:5,note:""},scores:[{by:"Rajiv Menon",s:[5,4,5,5]}],pay:{status:"confirmed",ref:"SBIN526301884721",date:"02 Nov 2026"}},
+ {id:"a7",p:"p2",s:"st3",stage:"awarded",bank:{holder:"Geeta Devi",acct:"••••3318",ifsc:"SBIN0003456",ok:true},essay:"Biology, because of how vaccines protect a whole village.",ver:{by:"Sunita Devi",rec:5,note:""},scores:[{by:"Rajiv Menon",s:[4,5,4,5]}],pay:{status:"due"}},
+ {id:"a8",p:"p3",s:"st9",stage:"review",nominated:true,essay:"(Nominated by teacher)",ver:{by:"Sunita Devi",rec:4,note:"Lost his father last year; studies at the tea stall in the evening."},scores:[]},
+ {id:"a10",p:"p1",s:"st12",stage:"verify",waiting:4,essay:"I want to become a teacher in my own village school.",ver:null,scores:[]},
+ {id:"a11",p:"p2",s:"st13",stage:"awarded",bank:{holder:"Sunil Shinde",acct:"••••7702",ifsc:"MAHB0000318",ok:true},essay:"Physics, because my father repairs motors and I want to design them.",ver:{by:"Vaishali Kale",rec:5,note:""},scores:[{by:"Rajiv Menon",s:[5,5,4,5]}],pay:{status:"disputed",ref:"HDFC781204556",date:"28 Oct 2026"}}],
+teacherReqs:[{id:"t1",name:"Md. Imran",mobile:"9709823344",school:"s2",trole:"class",status:"pending"}],
+invites:[],
+funderReqs:[
+ {id:"f1",name:"Shri Ram Memorial Trust",type:"Family trust",place:"Patna",contact:"Anil Verma",mobile:"9835012345",amount:300000,has:["PAN card","Trust deed"],missing:["80G certificate"],status:"pending"},
+ {id:"f2",name:"Wardha Doctors' Association",type:"Association",place:"Wardha",contact:"Dr. Meena Deshmukh",mobile:"9765032211",amount:150000,has:["PAN card","Registration certificate","80G certificate"],missing:[],status:"pending"}],
+draft:{},msgs:{},notes:{},assign:{},checksDone:{},
+revs:{p1:[{name:"Rajiv Menon",code:"RJ7K2M"},{name:"Dr. Anjali Sinha",code:"AS4P9Q"}],p2:[{name:"Rajiv Menon",code:"RJ7K2M"}],p3:[{name:"Dr. Anjali Sinha",code:"AS4P9Q"}]}};
+}
+seed();
+const prog=id=>D.programmes.find(p=>p.id===id);
+const stu=id=>D.students[id];
+let ME_SCHOOL="s1",ME_REVIEWER="Dr. Anjali Sinha";
+function meTeacher(){const a=S.acct.teacher;return a&&a.name?a.name:D.schools[ME_SCHOOL].teacher}
+
+function rangeLabel(c){return c.length>1&&c[c.length-1]-c[0]===c.length-1?c[0]+"–"+c[c.length-1]:c.join(", ")}
+function reasons(p,s,useReg){
+ const cls=useReg?s.reg.cls:s.cls, marks=useReg?s.reg.marks:s.marks, st=s.state||D.schools[s.school].state, r=[];
+ if(!p.classes.includes(cls))r.push(["r_class",{c:rangeLabel(p.classes)}]);
+ if(!p.states.includes(st))r.push(["r_state",{s:p.states.map(x=>t(x)).join(", ")}]);
+ if(p.girls&&s.g!=="F")r.push(["r_girls"]);
+ if(s.income>p.maxIncome)r.push(["r_income",{a:fmt(p.maxIncome)}]);
+ if(marks<p.minMarks)r.push(["r_marks",{m:p.minMarks}]);
+ return r;}
+const rtext=r=>t(r[0],r[1]);
+function total(p,s){const w=[30,30,25,15];return Math.round(s.reduce((a,v,i)=>a+w[i]*v/5,0))}
+function avg(a){if(!a.scores.length)return null;return Math.round(a.scores.reduce((x,s)=>x+total(prog(a.p),s.s),0)/a.scores.length)}
+function stagePill(a){const m={verify:"warn",flagged:"bad",screened_out:"plain",review:"",waitlist:"plain",awarded:"good"};return `<span class="pill ${m[a.stage]}">${t("st_"+a.stage)}</span>`}
+function payPill(a){if(!a.pay)return"";const m={due:"warn",paid:"",confirmed:"good",disputed:"bad"};const sch=prog(a.p).payee==="school"&&a.pay.status!=="due";return `<span class="pill ${m[a.pay.status]}">${t("pay_"+a.pay.status+(sch?"_s":""))}</span>`}
+function newAppId(){return "a"+Date.now().toString(36)+Math.floor(Math.random()*36).toString(36)}
+function genCode(){const A="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";let c="";for(let i=0;i<6;i++)c+=A[Math.floor(Math.random()*A.length)];return c}
+function showE(id,msg){const el=document.getElementById(id);if(el){el.textContent=msg;el.hidden=false;el.scrollIntoView({block:"nearest"})}}
+function nameMatch(h,names){const nz=x=>(x||"").toLowerCase().replace(/[^a-zऀ-ॿ ]/g," ").split(/\s+/).filter(w=>w.length>1);const hs=nz(h);return names.some(n=>{const ns=nz(n);return ns.length>0&&ns.every(w=>hs.includes(w))})}
+function dlFmt(x){const d=new Date((x||"")+"T00:00");return isNaN(d)?"":d.toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"})}
+
+/* ---------- shell ---------- */
+const app=document.getElementById("app");
+function toast(msg){const el=document.getElementById("toast");el.textContent=msg;el.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>el.hidden=true,3600)}
+const ROLE_PERSONA={funder:"Gaya Alumni Circle",student:"Priya Kumari",teacher:"Sunita Devi",reviewer:"Dr. Anjali Sinha"};
+const FLOW_ON={funder:[0,4],student:[1,5],teacher:[2],reviewer:[3]};
+function shell(){
+ document.documentElement.lang=S.lang;
+ document.getElementById("langName").textContent=["English","हिन्दी","मराठी"][LI[S.lang]];
+ const lb=document.getElementById("langBtn");lb.setAttribute("aria-expanded",S.langMenu?"true":"false");lb.setAttribute("aria-label",t("language"));
+ document.getElementById("langMenu").hidden=!S.langMenu;
+ document.querySelectorAll("#langMenu button").forEach(b=>b.setAttribute("aria-current",b.dataset.lang===S.lang));
+ const big=S.size<3;document.getElementById("sizeName").textContent=t(big?"size_bigger":"size_normal");document.getElementById("sizeAa").textContent=big?"A+":"A";
+ document.getElementById("sizeBtn").setAttribute("aria-label",t(big?"size_bigger":"size_normal"));
+ const tg=document.getElementById("tagline");tg.textContent=t("tagline");tg.hidden=true;
+ document.documentElement.classList.remove("t2","t3"); if(S.size>1)document.documentElement.classList.add("t"+S.size);
+}
+function helpBox(){return `<div class="help"><span class="i" aria-hidden="true"><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 11v6"/><path d="M12 7.2v.1"/></svg></span><div><p>${t("help_"+S.role)}</p><p class="tip">${t("tip")}</p></div></div>`}
+function foot(){return `<div class="row between foot"><span>${t("proto")}</span><button class="link" data-act="reset">${t("reset")}</button></div>`}
+function footHome(){return `<div class="foot stack" style="gap:6px"><div class="row" style="gap:4px 20px"><button class="link" data-role="reviewer">${t("ft_reviewer")}</button><button class="link" data-role="team">${t("ft_team")}</button></div><div class="row between"><span>${t("proto")}</span><button class="link" data-act="reset">${t("reset")}</button></div></div>`}
+function vLangPick(){
+ return `<section class="hero"><h1>${T.lang_pick[0]}</h1><p class="muted"><span lang="hi">${T.lang_pick[1]}</span> · <span lang="mr">${T.lang_pick[2]}</span></p></section>
+ <div class="doors">${[["en","English"],["hi","हिन्दी"],["mr","मराठी"]].map(([c,n])=>`<button class="door" data-lang="${c}" lang="${c}"><span class="dtext"><b style="font-size:1.5rem">${n}</b></span><span class="darrow">${ARROW}</span></button>`).join("")}</div>`;
+}
+function vLanding(){
+ return `<section class="hero"><p class="small muted" style="font-size:.95rem">${t("tagline")}</p><h1>${t("who")}</h1><div>${raBtn()}</div></section>
+ <div class="doors">${["student","funder","teacher"].map(r=>`<button class="door" data-role="${r}"><span class="dicon">${ICONS[r]}</span><span class="dtext"><b>${t("who_"+r)}</b><span>${t("sd_"+r)}</span></span><span class="darrow">${ARROW}</span></button>`).join("")}</div>
+ <details class="how"><summary>${t("how")}</summary><ol class="flow">${T.flow[LI[S.lang]].map((x,i)=>`<li><span class="n">${i+1}</span>${x}</li>`).join("")}</ol><p class="muted small">${t("tip")}</p></details>`;
+}
+function head(back,to,title,help,extra){return `<div class="rolehead"><div class="row between"><button class="link" data-act="back" data-to="${to}">${BACKI} ${back}</button>${raBtn()}</div><h1>${title}</h1>${extra||""}${help?`<p>${help}</p>`:""}</div>`}
+function render(){
+ shell();ME_REVIEWER=(S.acct.reviewer&&S.acct.reviewer.name)||"Dr. Anjali Sinha";
+ if(S.role==="home"){app.innerHTML=(S.langChosen?vLanding():vLangPick())+footHome();return}
+ let h="",v="";
+ const asHead=base=>{if(S.assistKid&&S.aview.startsWith("apply:")){const p=prog(S.aview.slice(6));return head(t("as_title"),base+"-assist",esc(p.name),`${esc(p.funder)} · ${fmt(p.amount)} ${t("s_perYear")}`)}return head(t(base==="teams"?"door_team":"door_teacher"),base,t("as_title"),S.assistKid?"":t("as_why"))};
+ if(["funder","teacher","team","reviewer"].includes(S.role)&&needsBuilder(S.role)){
+  const r=S.role;h=head(t("home"),"home",t("ac_title_"+r),S.ab[r]&&S.ab[r].edit?"":t("ac_why_"+r));v=acctBuilder(r);
+ } else if(S.role==="funder"){
+  if(S.fview==="detail"){const p=prog(S.fprog);h=head(t("f_programmes"),"funders",esc(p.name),`${esc(p.funder)} · ${fmt(p.amount)} ${t("s_perYear")}`);v=vProgramme(p)}
+  else if(S.fview==="report"){const p=prog(S.fprog);h=head(esc(p.name),"funders-"+p.id,t("rp_title"),esc(p.name));v=vReport(p)}
+  else if(S.fview==="new"){h=head(t("f_programmes"),"funders",t("w_title"),"");v=vWizard()}
+  else{h=head(t("home"),"home",t("door_funder"),t("help_funder"));v=vFunderList()+acctPanel("funder")}
+ } else if(S.role==="student"){
+  const building=!S.me||S.pfEdit||S.adding;
+  if(!building&&S.sview.startsWith("apply:")){const p=prog(S.sview.slice(6));h=head(t("nav_sch"),"students",esc(p.name),`${esc(p.funder)} · ${fmt(p.amount)} ${t("s_perYear")}`)}
+  else h=head(t("home"),"home",building?t(S.adding?"k_title":"pf_title"):t("s_hello",{n:esc(stu(S.me).name.split(" ")[0])}),building?t(S.adding?"k_why":"pf_why"):"");
+  v=vStudent();
+ } else if(S.role==="teacher"){const a=S.acct.teacher;ME_SCHOOL=a.school||"s1";const sc=D.schools[ME_SCHOOL];
+  if(a.status!=="active"){h=head(t("home"),"home",t("door_teacher"),"",`<p class="small muted">${esc(a.schoolName||sc.name)} · ${esc(a.name)}</p>`);v=pendingCard("teacher")+acctPanel("teacher")}
+  else if(S.aview){h=asHead("teachers");v=vAssist()}
+  else{h=head(t("home"),"home",t("door_teacher"),t("help_teacher"),`<p class="small muted">${esc(sc.name)} · ${esc(meTeacher())}, ${t("ac_tr_"+(a.trole||"incharge"))}</p>`);v=vTeacher()+acctPanel("teacher")}}
+ else if(S.role==="team"){
+  if(S.tview==="messages"){h=head(t("door_team"),"teams",t("ms_title"),t("ms_help"));v=vMsgTemplates()}
+  else if(S.aview){h=asHead("teams");v=vAssist()}
+  else{h=head(t("home"),"home",t("door_team"),t("help_team"));v=vTeam()+acctPanel("team")}}
+ else{
+  if(S.rview){const a=D.apps.find(x=>x.id===S.rview);h=head(t("rv_assigned"),"reviewers",rvName(a),"",`<p class="small muted">${esc(prog(a.p).name)}</p>`);v=vRevDetail(a)}
+  else{h=head(t("home"),"home",t("door_reviewer"),t("help_reviewer"));v=vRevList()+acctPanel("reviewer")}}
+ app.innerHTML=h+v+foot();
+}
+
+/* ---------- FUNDER ---------- */
+function fsum(p){const apps=D.apps.filter(a=>a.p===p.id);return {apps,applied:apps.length,ready:apps.filter(a=>(a.stage==="review"&&a.scores.length)||a.stage==="waitlist"),awarded:apps.filter(a=>a.stage==="awarded")}}
+function vFunderList(){
+ const a=S.acct.funder,mine=myProgs();
+ return `${a&&a.status!=="active"?pendingCard("funder"):""}<section class="stack"><h2>${t("f_programmes")}</h2>${mine.length?"":`<p class="muted">${t("f_none")}</p>`}${mine.map(p=>{const f=fsum(p);
+  return `<button class="pcard" data-act="fprog" data-id="${p.id}"><span class="pc"><b>${esc(p.name)}</b><span class="small muted">${esc(p.funder)} · ${fmt(p.amount)} ${t("s_perYear")}</span><span class="row" style="gap:6px">${p.live===false?`<span class="pill plain">${t("ac_golive")}</span>`:""}${f.ready.length?`<span class="pill warn">${t("f_readyN",{n:f.ready.length})}</span>`:""}<span class="small muted">${t("f_appliedN",{n:f.applied})} · ${t("f_seats",{n:f.awarded.length,m:p.seats})}</span></span></span><span class="darrow">${ARROW}</span></button>`}).join("")}
+ <button class="btn ghost" data-act="wizard">${t("f_new")}</button></section>`;
+}
+function ivForm(a){return `<form class="stack" data-form="ivinvite" data-id="${a.id}" novalidate style="border-top:1px solid var(--line);padding-top:10px"><div class="grid2"><div class="field"><label for="iv-d-${a.id}">${t("iv_date")}</label><input type="date" id="iv-d-${a.id}" value="2027-01-12"></div><div class="field"><label for="iv-t-${a.id}">${t("iv_time")}</label><input type="time" id="iv-t-${a.id}" value="11:00"></div></div>
+ <fieldset><span class="legend">${t("iv_mode")}</span><div class="choices">${["iv_phone","iv_video","iv_person"].map((k,i)=>`<label class="choice"><input type="radio" name="iv-m-${a.id}" value="${k}" ${i===0?"checked":""}> <span class="cap">${t(k)}</span></label>`).join("")}</div></fieldset>
+ <p class="err" id="iv-err-${a.id}" hidden></p><div class="actions"><button class="btn" type="submit">${t("iv_send")}</button><button class="btn quiet" type="button" data-act="ivcancel">${t("cancel")}</button></div></form>`}
+function ivRecForm(a){return `<form class="stack" data-form="ivrecord" data-id="${a.id}" novalidate><fieldset><span class="legend">${t("iv_score")}</span><div class="rate r5">${[1,2,3,4,5].map(v=>`<label><input type="radio" name="ivs-${a.id}" value="${v}"><b>${v}</b></label>`).join("")}</div></fieldset>
+ <div class="field"><label for="ivn-${a.id}">${t("iv_note")}</label><input type="text" id="ivn-${a.id}"></div><p class="err" id="ivr-err-${a.id}" hidden></p><div class="actions"><button class="btn" type="submit">${t("save")}</button><button class="btn quiet" type="button" data-act="ivcancel">${t("cancel")}</button></div></form>`}
+function vProgramme(p){
+ const f=fsum(p),awarded=f.awarded.length,full=awarded>=p.seats,payee=p.payee||"family";
+ const rules=[t("r_class",{c:rangeLabel(p.classes)}),p.states.map(x=>t(x)).join(", "),t("r_income",{a:fmt(p.maxIncome)}),t("r_marks",{m:p.minMarks})];
+ if(p.girls)rules.push(t("r_girls")); if(p.reach==="nom")rules.push(t("f_nomonly"));
+ const card=a=>{const s=stu(a.s),sc=D.schools[s.school],sv=avg(a);let next="",iv="";
+  const ready=(a.stage==="review"&&a.scores.length)||a.stage==="waitlist";
+  const awardBtn=full?`<span class="muted small">${t("f_full")}</span>`:`<button class="btn good" data-act="award" data-id="${a.id}">${t("f_award")}</button>`;
+  if(a.stage==="review"){next=a.scores.length?`<div class="actions">${awardBtn}${full?"":`<button class="btn quiet" data-act="waitlist" data-id="${a.id}">${t("f_waitlist")}</button>`}</div>`:""}
+  else if(a.stage==="waitlist"){next=`<div class="actions">${awardBtn}</div>`}
+  else if(a.stage==="awarded"){
+   if(a.pay.status==="due"){
+    if(payee==="family"&&(!a.bank||!a.bank.ok))next=`<div><span class="pill ${a.bank?"bad":"warn"}">${t(a.bank?"bk_mis":"bk_wait")}</span></div>`;
+    else next=(payee==="family"?`<p class="okline">${CK}${t("bk_match",{h:esc(a.bank.holder),m:a.bank.acct})}</p>`:"")+(S.payOpen===a.id?`<form class="stack" data-form="pay" data-id="${a.id}"><div class="field"><label for="ref-${a.id}">${t(p.mode==="kc"?"f_kcref":"f_utr")}</label><input type="text" id="ref-${a.id}" class="mono" autocomplete="off" placeholder="${p.mode==="kc"?"KC-PAY-…":"SBIN…"}"></div><div class="field"><label for="dt-${a.id}">${t("f_date")}</label><input type="date" id="dt-${a.id}" value="2026-11-13"></div><p class="err" id="perr-${a.id}" hidden></p><div class="actions"><button class="btn" type="submit">${t("save")}</button><button class="btn quiet" type="button" data-act="paycancel">${t("cancel")}</button></div></form>`
+     :`<div><button class="btn" data-act="payopen" data-id="${a.id}">${t(payee==="school"?"f_payschool":"f_recordpay")}</button></div>`)}
+   else next=`<p class="small muted mono">${esc(a.pay.ref)}</p>${a.pay.status==="disputed"?`<p class="small">${t("f_disputed")}</p>`:""}`}
+  else if(a.stage==="screened_out"){next=`<p class="small muted">${t("f_reasons")}: ${rtext(a.reason)}</p>`}
+  if(ready){
+   if(a.interview){iv=`<p class="small"><b>${t("iv_sched",{d:a.interview.dl,tm:a.interview.time,m:t(a.interview.mode)})}</b>${a.interview.score?` · ${t("iv_done",{s:a.interview.score})}`:""}</p>`;
+    if(!a.interview.score)iv+=S.ivRec===a.id?ivRecForm(a):`<div><button class="btn quiet" data-act="ivrec" data-id="${a.id}">${t("iv_record")}</button></div>`}
+   else iv=S.ivOpen===a.id?ivForm(a):`<div><button class="btn quiet" data-act="ivopen" data-id="${a.id}">${t("iv_invite")}</button></div>`}
+  const status=a.stage==="awarded"?payPill(a):a.stage==="review"&&!a.scores.length?`<span class="pill plain">${t("f_noscore")}</span>`:stagePill(a);
+  return `<div class="card stack" style="gap:10px"><div class="row between" style="align-items:flex-start;flex-wrap:nowrap;gap:12px"><div style="min-width:0"><b style="font-size:1.1rem">${esc(s.name)}</b><div class="small muted">${esc(sc.name)} · ${t("c_class")} ${s.cls}</div></div>${sv==null?"":`<div class="score"><b>${sv}</b><span>/100</span></div>`}</div>
+  <div class="row" style="gap:8px">${status}${a.renewal?`<span class="pill">${t("rn_tag")}</span>`:""}${a.ver&&a.stage!=="screened_out"?`<span class="okline">${CK}${t("f_checkedBy",{p:esc(a.ver.by)})}</span>`:""}</div>
+  ${a.assisted?`<p class="small muted">${t("as_by",{n:esc(a.assisted)})}</p>`:""}${next}${iv}</div>`};
+ const byScore=(a,b)=>(avg(b)??-1)-(avg(a)??-1);
+ const others=f.apps.filter(a=>!f.ready.includes(a)&&a.stage!=="awarded").sort(byScore);
+ return `<div class="card stack">
+  <p style="font-size:1.1rem">${t("f_summary",{a:`<b>${f.applied}</b>`,r:`<b>${f.ready.length}</b>`})}</p>
+  <p class="small muted">${t("f_seats",{n:awarded,m:p.seats})} · ${t("s_lastDate")}: ${p.deadline}</p>
+  <div class="row" style="gap:6px"><span class="pill ${p.mode==="kc"?"":"plain"}">${t(p.mode==="kc"?"f_mode_kc":"f_mode_direct")}</span><span class="pill plain">${t(payee==="school"?"w_payee_school":"w_payee_family")}</span>${p.live===false?`<span class="pill warn">${t("ac_golive")}</span>`:""}</div>
+  <details class="more"><summary>${t("f_rules")}</summary><div class="row small" style="gap:6px;padding:4px 0 10px">${rules.map(r=>`<span class="pill plain">${esc(r)}</span>`).join("")}</div></details>
+  <div><button class="btn quiet" data-act="nav" data-to="funders-report-${p.id}">${t("rp_btn")}</button></div></div>
+ ${!f.applied?`<p class="muted">${t("f_empty")}</p>`:""}
+ ${f.ready.length?`<section class="stack"><h2>${t("f_ready")} <span class="pill warn">${f.ready.length}</span></h2>${f.ready.sort(byScore).map(card).join("")}</section>`:""}
+ ${awarded?`<section class="stack"><h2>${t("f_awarded")} <span class="pill good">${awarded}</span></h2>${f.awarded.map(card).join("")}</section>`:""}
+ ${others.length?`<details class="more"><summary>${t("f_others")} (${others.length})</summary><div class="stack" style="padding:8px 0 12px">${others.map(card).join("")}</div></details>`:""}
+ <section class="stack"><h2>${t("rvs_title")}</h2><p class="muted small">${t("rvs_help")}</p><div class="card stack">${(D.revs[p.id]||[]).map(r=>`<div class="row between"><b>${esc(r.name)}</b><span class="small muted">${t("rvs_code",{c:`<span class="mono">${r.code}</span>`})}</span></div>`).join("")||`<p class="muted">${t("rvs_none")}</p>`}</div>
+ <details class="more"><summary>${t("rvs_invite")}</summary><form class="stack" data-form="rvinvite" data-id="${p.id}" novalidate style="padding:8px 0 12px"><div class="grid2"><div class="field"><label for="ri-name">${t("iv_name")}</label><input type="text" id="ri-name"></div><div class="field"><label for="ri-mob">${t("ac_mobile")}</label><input type="tel" id="ri-mob" inputmode="numeric" maxlength="10"></div></div><p class="err" id="ri-err" hidden></p><div><button class="btn" type="submit">${t("a_send_invite")}</button></div></form></details></section>`;
+}
+function vReport(p){const aw=D.apps.filter(a=>a.p===p.id&&a.stage==="awarded");
+ if(!aw.length)return `<p class="muted">${t("rp_none")}</p>`;
+ const sent=aw.filter(a=>["paid","confirmed","disputed"].includes(a.pay.status)),conf=aw.filter(a=>a.pay.status==="confirmed"),by={};
+ aw.forEach(a=>{const s=stu(a.s),d=s.district||D.schools[s.school].district;by[d]=by[d]||{F:0,M:0};by[d][s.g==="F"?"F":"M"]++});
+ return `<div class="funnel">${[[fmt(aw.length*p.amount),"rp_awarded"],[fmt(sent.length*p.amount),"rp_sent"],[fmt(conf.length*p.amount),"rp_conf"],[aw.length,"rp_scholars"]].map(([v,k])=>`<div class="fstep"><b>${v}</b><span>${t(k)}</span></div>`).join("")}</div>
+ <section class="stack"><h2>${t("rp_by")}</h2><div class="card stack" style="gap:10px">${Object.entries(by).map(([d,c])=>`<div class="row between"><b>${esc(distName(d))}</b><span class="num">${t("rp_girls")} ${c.F} · ${t("rp_boys")} ${c.M}</span></div>`).join("")}</div></section>
+ <section class="stack"><h2>${t("rp_scholars")}</h2>${aw.map(a=>{const s=stu(a.s);return `<div class="card stack" style="gap:6px"><div class="row between"><b>${esc(s.name)}</b>${payPill(a)}</div><p class="small muted">${esc(distName(s.district||D.schools[s.school].district))} · ${t("c_class")} ${s.cls}</p>${a.note?`<div class="msg"><p>${esc(a.note)}</p></div>`:""}</div>`}).join("")}</section>
+ <div><button class="btn" data-act="rpcopy" data-id="${p.id}">${t("rp_copy")}</button></div>`}
+function vWizard(){
+ const d=D.draft,st=d._step||1;
+ const chk=(name,val,lab,on)=>`<label class="choice"><input type="checkbox" name="${name}" value="${val}" ${on?"checked":""}> ${lab}</label>`;
+ const rad=(name,val,lab,on)=>`<label class="choice"><input type="radio" name="${name}" value="${val}" ${on?"checked":""}> ${lab}</label>`;
+ let body="";
+ if(st===1)body=`<div class="field"><label for="w-name">${t("w_name")}</label><input type="text" id="w-name" value="${esc(d.name||"")}" placeholder="e.g. Kamla Devi Memorial Scholarship"></div>
+  <div class="field"><label for="w-funder">${t("w_funder")}</label><input type="text" id="w-funder" value="${esc(d.funder||"")}"></div>
+  <div class="grid2"><div class="field"><label for="w-amount">${t("w_amount")}</label><input type="number" id="w-amount" min="500" step="500" value="${d.amount}"></div>
+  <div class="field"><label for="w-seats">${t("w_seats")}</label><input type="number" id="w-seats" min="1" value="${d.seats}"></div></div>
+  <div class="field"><label for="w-deadline">${t("w_deadline")}</label><input type="date" id="w-deadline" value="${d.deadline}" style="max-width:14rem"></div>`;
+ if(st===2)body=`<fieldset><span class="legend">${t("w_classes")}</span><div class="choices">${[9,10,11,12].map(c=>chk("cls",c,`${t("c_class")} ${c}`,d.cls.includes(c))).join("")}</div></fieldset>
+  <fieldset><span class="legend">${t("w_states")}</span><div class="choices">${["Bihar","Maharashtra"].map(x=>chk("st",x,t(x),d.st.includes(x))).join("")}</div></fieldset>
+  <div class="grid2"><div class="field"><label for="w-income">${t("w_income")}</label><input type="number" id="w-income" step="10000" value="${d.income}"></div>
+  <div class="field"><label for="w-marks">${t("w_marks")}</label><input type="number" id="w-marks" min="0" max="100" value="${d.marks}"></div></div>
+  <div class="choices">${chk("girls","1",t("w_girls"),d.girls)}</div>
+  <fieldset><span class="legend">${t("w_reach")}</span><div class="choices">${rad("reach","open",t("w_open"),d.reach!=="nom")}${rad("reach","nom",t("w_nom"),d.reach==="nom")}</div></fieldset>`;
+ if(st===3)body=`<div class="field"><label for="w-q">${t("w_question")}</label><textarea id="w-q" rows="3">${esc(d.q||"")}</textarea><span class="hint">${t("w_qhint")}</span></div>
+  <fieldset><span class="legend">${t("w_pay")}</span><div class="stack" style="gap:8px">
+   <label class="choice" style="align-items:flex-start"><input type="radio" name="mode" value="kc" ${d.mode!=="direct"?"checked":""} style="margin-top:4px"><span><b>${t("f_mode_kc")}</b><br><span class="small muted">${t("w_kc_note")}</span></span></label>
+   <label class="choice" style="align-items:flex-start"><input type="radio" name="mode" value="direct" ${d.mode==="direct"?"checked":""} style="margin-top:4px"><span><b>${t("f_mode_direct")}</b><br><span class="small muted">${t("w_direct_note")}</span></span></label></div></fieldset>
+  <fieldset><span class="legend">${t("w_payee")}</span><div class="choices">${rad("payee","family",t("w_payee_family"),d.payee!=="school")}${rad("payee","school",t("w_payee_school"),d.payee==="school")}</div></fieldset>
+  <div class="choices">${chk("renew","1",t("w_renew"),d.renew)}</div>`;
+ if(st===4){const pv={deadline:dlFmt(d.deadline)};const rules=[t("r_class",{c:rangeLabel(d.cls.slice().sort((a,b)=>a-b))}),d.st.map(x=>t(x)).join(", "),t("r_income",{a:fmt(d.income)}),t("r_marks",{m:d.marks})];if(d.girls)rules.push(t("r_girls"));if(d.reach==="nom")rules.push(t("f_nomonly"));
+  body=`<p class="muted">${t("w_preview")}</p>
+  <div class="card stack" style="gap:6px;background:var(--paper)"><h3>${esc(d.name)}</h3><p class="amtline"><b>${fmt(d.amount)}</b> <span class="small muted">${t("s_perYear")}</span></p><p class="small muted">${esc(d.funder)}</p><p>${dueLine(pv)}</p><div><span class="btn" aria-hidden="true" style="pointer-events:none;display:inline-flex;align-items:center">${t("s_apply")}</span></div></div>
+  <dl class="kv"><dt>${t("w_seats")}</dt><dd>${d.seats}</dd><dt>${t("f_rules")}</dt><dd>${rules.map(esc).join(" · ")}</dd><dt>${t("w_question")}</dt><dd>${esc(d.q)}</dd><dt>${t("w_payline")}</dt><dd>${t(d.mode==="kc"?"f_mode_kc":"f_mode_direct")} · ${t(d.payee==="school"?"w_payee_school":"w_payee_family")}</dd>${d.renew?`<dt>${t("rn_tag")}</dt><dd>${t("w_renew")}</dd>`:""}</dl>`}
+ return `<form class="card stack" data-form="wizard" novalidate style="max-width:42rem">
+  <div class="stack" style="gap:6px"><span class="small muted">${t("ac_step",{n:st,m:4})}</span><div class="prog" style="grid-template-columns:repeat(4,minmax(0,1fr))" aria-hidden="true">${[1,2,3,4].map(i=>`<span class="${i<=st?"on":""}"></span>`).join("")}</div></div>
+  <h2>${t(["w_s1","w_s2","w_s3","w_s4"].at(st-1))}</h2>${body}
+  <p class="err" id="w-err" hidden></p>
+  <div class="actions">${st>1?`<button class="btn quiet" type="button" data-act="wback">${BACKI} ${t("back")}</button>`:""}<button class="btn" type="submit">${st<4?t("next"):t("w_publish")}</button><button class="btn quiet" type="button" data-act="wizcancel">${t("cancel")}</button></div></form>`;
+}
+
+/* ---------- STUDENT ---------- */
+function stepsFor(a){
+ const L=T.steps[LI[S.lang]];let idx,stop=-1;
+ if(a.stage==="verify"||a.stage==="flagged"){idx=1;if(a.stage==="flagged")stop=1}
+ else if(a.stage==="screened_out"){idx=2;stop=2}
+ else if(a.stage==="review")idx=3;
+ else if(a.stage==="waitlist")idx=4;
+ else if(a.stage==="awarded")idx=a.pay.status==="confirmed"?6:5;
+ return `<ol class="steps">${L.map((x,i)=>`<li class="${i===stop?"stop":i<idx?"done":i===idx?"now":""}">${x}</li>`).join("")}</ol>`;
+}
+function vStudent(){
+ if(!S.me||S.pfEdit||S.adding)return vProfile();
+ const s=stu(S.me),sc=D.schools[s.school];
+ if(S.sview.startsWith("apply:"))return vApply(prog(S.sview.slice(6)),s);
+ const mine=D.apps.filter(a=>a.s===S.me);
+ const open=[],closed=[];
+ D.programmes.filter(p=>p.live!==false).forEach(p=>{const r=reasons(p,s,false);(r.length?closed:open).push({p,r})});
+ const myCards=mine.map(a=>{const p=prog(a.p),payee=p.payee||"family";let extra="";
+  if(a.stage==="flagged")extra=`<div class="stack" style="gap:8px"><p><b>${t("s_fixNote")}</b> ${esc(a.flag)}</p><div><button class="btn" data-act="sfix" data-id="${a.id}">${t("s_fixBtn")}</button></div></div>`;
+  if(a.stage==="screened_out")extra=`<p class="small muted">${rtext(a.reason)}</p>`;
+  if(a.interview&&["review","waitlist"].includes(a.stage))extra+=`<p class="pill plain" style="white-space:normal;align-self:flex-start">${t("iv_sched",{d:a.interview.dl,tm:a.interview.time,m:t(a.interview.mode)})}</p>`;
+  if(a.stage==="awarded"){
+   if(payee==="school")extra+=a.pay.status==="due"?`<p class="small">${t("sc_willpay",{s:esc(sc.name)})}</p>`:`<div>${payPill(a)}</div>`;
+   else if(!a.bank||!a.bank.ok)extra+=bankForm(a,s);
+   else if(a.pay.status==="due")extra+=`<p class="okline">${CK}${t("bk_ok",{h:esc(a.bank.holder)})}</p><p class="small muted">${t("bk_waitfunder")}</p>`;
+   else if(a.pay.status==="paid")extra+=`<div class="stack" style="gap:8px"><p><b>${t("s_confirmQ",{a:fmt(p.amount)})}</b></p><p class="small muted">${t("s_paidOn",{d:a.pay.date,r:a.pay.ref})}</p><div class="actions"><button class="btn good" data-act="sconfirm" data-id="${a.id}">${t("s_yes")}</button><button class="btn danger" data-act="sdispute" data-id="${a.id}">${t("s_no")}</button></div></div>`;
+   else extra+=`<div>${payPill(a)}</div>`;
+   if(a.pay.status==="confirmed"&&!a.note&&!a.noteSkip)extra+=`<div class="stack" style="gap:8px;border-top:1px solid var(--line);padding-top:10px"><div class="field"><label for="nt-f-${a.id}">${t("nt_q")}</label><textarea id="nt-f-${a.id}" rows="3"></textarea></div><div class="actions"><button class="btn" data-act="ntsend" data-id="${a.id}">${t("nt_send")}</button><button class="btn quiet" data-act="ntskip" data-id="${a.id}">${t("nt_skip")}</button></div></div>`;
+   if(a.pay.status==="confirmed"&&p.renew&&!D.apps.some(x=>x.renewalOf===a.id))extra+=`<div class="stack" style="gap:8px;border-top:1px solid var(--line);padding-top:10px"><h3>${t("rn_title")}</h3><p class="small muted">${t("rn_why")}</p>${a.rnMarks?`<p class="okline">${CK}${t("s_digi")}</p>`:`<div><button class="btn ghost" data-act="rnmarks" data-id="${a.id}">${t("rn_marks")}</button></div>`}${fileBtn("rn-fee-"+a.id,t("rn_fee"),"image/*,application/pdf",a.rnFee)}<p class="err" id="rn-err-${a.id}" hidden></p><div><button class="btn" data-act="rnsend" data-id="${a.id}">${t("rn_send")}</button></div></div>`;
+  }
+  const tags=(a.renewal?`<span class="pill">${t("rn_tag")}</span>`:"")+(a.assisted?`<span class="small muted">${t("as_by",{n:esc(a.assisted)})}</span>`:"");
+  return `<div class="card stack"><div class="row between"><h3>${esc(p.name)}</h3>${stagePill(a)}</div>${tags?`<div class="row" style="gap:8px">${tags}</div>`:""}${stepsFor(a)}${extra}</div>`}).join("");
+const appliedIds=new Set(mine.map(a=>a.p));
+ const avail=open.filter(({p})=>!appliedIds.has(p.id)),canApply=avail.filter(({p})=>p.reach!=="nom"),nomOnly=avail.filter(({p})=>p.reach==="nom");
+ const sch=(p,act)=>`<div class="card stack" style="gap:6px"><h3>${esc(p.name)}</h3><p class="amtline"><b>${fmt(p.amount)}</b> <span class="small muted">${t("s_perYear")}</span></p><p class="small muted">${esc(p.funder)}</p><p>${dueLine(p)}</p>${act}</div>`;
+ const kidsBar=S.kids.length>1?`<div class="stack" style="gap:6px"><span class="small muted">${t("k_viewing")}</span><div class="row" style="gap:8px">${S.kids.map(id=>`<button class="btn ${id===S.me?"":"quiet"}" data-act="kidpick" data-id="${id}" aria-pressed="${id===S.me}">${esc(D.students[id].name.split(" ")[0])}</button>`).join("")}</div></div>`:"";
+ return `${kidsBar}${mine.length?`<section class="stack"><h2>${t("s_myApps")}</h2>${myCards}</section>`:""}
+ <section class="stack"><h2>${t("s_forYou")}</h2>${canApply.length?canApply.map(({p})=>sch(p,`<div style="margin-top:6px"><button class="btn" data-act="sapply" data-id="${p.id}">${t("s_apply")}</button></div>`)).join(""):`<p class="muted">${t("s_noneOpen")}</p>`}</section>
+ ${nomOnly.length?`<section class="stack"><h2>${t("s_nomTitle")}</h2><p class="muted">${t("s_nomAsk")}</p>${nomOnly.map(({p})=>sch(p,"")).join("")}</section>`:""}
+ <details class="more" ${S.confirmForget?"open":""}><summary>${t("s_profile")}</summary><div class="stack" style="padding:8px 0 12px"><dl class="kv"><dt>${t("c_class")}</dt><dd>${s.cls}</dd><dt>${t("t_marks")}</dt><dd>${s.marks}%</dd><dt>${t("c_district")}</dt><dd>${esc(distName(s.district||sc.district))}, ${t(s.state||sc.state)}</dd><dt>${t("rv_income")}</dt><dd>${incLabel(s.income)}</dd></dl><p class="small muted">${esc(sc.name)}</p><div class="row"><span class="pill good">${CK}${t("s_consent",{p:esc(s.parent)})}</span></div>
+  <h3>${t("doc_title")}</h3><dl class="kv"><dt>${t("pf_marksheet")}</dt><dd>${msPill(s)}</dd><dt>${t("doc_income")}</dt><dd>${s.docs&&s.docs.income?`<span class="pill good">${CK}${esc(s.docs.income)}</span>`:`<span class="muted">${t("doc_none")}</span>`}</dd></dl>${fileBtn("doc-income",t("doc_income"),"image/*,application/pdf")}<div class="actions"><button class="btn quiet" data-act="pfedit">${t("pf_edit")}</button><button class="btn ghost" data-act="addkid">${t("k_add")}</button></div><p class="small muted">${t("pf_kept")} ${t("si_again")}</p>${forgetUI()}</div></details>
+ ${(()=>{const ms=D.msgs[S.me]||[];return `<details class="more"><summary>${t("ms_inbox",{p:esc(s.parent)})} (${ms.length})</summary><div class="stack" style="padding:8px 0 12px">${ms.length?ms.map(m=>`<div class="msg"><p>${esc(msgText(m,S.lang))}</p><span class="small muted">${t("ms_via")} · ${m.at}</span></div>`).join(""):`<p class="muted">${t("ms_none")}</p>`}</div></details>`})()}
+ ${closed.length?`<details class="more"><summary>${t("s_notOpen")} (${closed.length})</summary><div class="stack" style="padding:8px 0 12px">${closed.map(({p,r})=>`<div class="stack" style="gap:2px"><b>${esc(p.name)}</b><p class="small muted">${r.map(rtext).join(" · ")}</p></div>`).join("")}</div></details>`:""}`;
+}
+const INC=[100000,150000,250000,400000,1000000];
+const DIST={Bihar:["Araria","Arwal","Aurangabad","Banka","Begusarai","Bhagalpur","Bhojpur","Buxar","Darbhanga","East Champaran","Gaya","Gopalganj","Jamui","Jehanabad","Kaimur","Katihar","Khagaria","Kishanganj","Lakhisarai","Madhepura","Madhubani","Munger","Muzaffarpur","Nalanda","Nawada","Patna","Purnia","Rohtas","Saharsa","Samastipur","Saran","Sheikhpura","Sheohar","Sitamarhi","Siwan","Supaul","Vaishali","West Champaran"],
+ Maharashtra:["Ahilyanagar (Ahmednagar)","Akola","Amravati","Beed","Bhandara","Buldhana","Chandrapur","Chhatrapati Sambhajinagar (Aurangabad)","Dharashiv (Osmanabad)","Dhule","Gadchiroli","Gondia","Hingoli","Jalgaon","Jalna","Kolhapur","Latur","Mumbai City","Mumbai Suburban","Nagpur","Nanded","Nandurbar","Nashik","Palghar","Parbhani","Pune","Raigad","Ratnagiri","Sangli","Satara","Sindhudurg","Solapur","Thane","Wardha","Washim","Yavatmal"]};
+const DN={hi:{Bihar:["अररिया","अरवल","औरंगाबाद","बाँका","बेगूसराय","भागलपुर","भोजपुर","बक्सर","दरभंगा","पूर्वी चंपारण","गया","गोपालगंज","जमुई","जहानाबाद","कैमूर","कटिहार","खगड़िया","किशनगंज","लखीसराय","मधेपुरा","मधुबनी","मुंगेर","मुज़फ़्फ़रपुर","नालंदा","नवादा","पटना","पूर्णिया","रोहतास","सहरसा","समस्तीपुर","सारण","शेखपुरा","शिवहर","सीतामढ़ी","सीवान","सुपौल","वैशाली","पश्चिमी चंपारण"],
+ Maharashtra:["अहिल्यानगर (अहमदनगर)","अकोला","अमरावती","बीड","भंडारा","बुलढाणा","चंद्रपुर","छत्रपति संभाजीनगर (औरंगाबाद)","धाराशिव (उस्मानाबाद)","धुले","गढ़चिरौली","गोंदिया","हिंगोली","जलगाँव","जालना","कोल्हापुर","लातूर","मुंबई शहर","मुंबई उपनगर","नागपुर","नांदेड़","नंदुरबार","नासिक","पालघर","परभणी","पुणे","रायगढ़","रत्नागिरी","सांगली","सतारा","सिंधुदुर्ग","सोलापुर","ठाणे","वर्धा","वाशिम","यवतमाल"]},
+ mr:{Bihar:["अररिया","अरवल","औरंगाबाद","बांका","बेगुसराय","भागलपूर","भोजपूर","बक्सर","दरभंगा","पूर्व चंपारण","गया","गोपालगंज","जमुई","जहानाबाद","कैमूर","कटिहार","खगडिया","किशनगंज","लखीसराय","मधेपुरा","मधुबनी","मुंगेर","मुझफ्फरपूर","नालंदा","नवादा","पाटणा","पूर्णिया","रोहतास","सहरसा","समस्तीपूर","सारण","शेखपुरा","शिवहर","सीतामढी","सिवान","सुपौल","वैशाली","पश्चिम चंपारण"],
+ Maharashtra:["अहिल्यानगर (अहमदनगर)","अकोला","अमरावती","बीड","भंडारा","बुलढाणा","चंद्रपूर","छत्रपती संभाजीनगर (औरंगाबाद)","धाराशिव (उस्मानाबाद)","धुळे","गडचिरोली","गोंदिया","हिंगोली","जळगाव","जालना","कोल्हापूर","लातूर","मुंबई शहर","मुंबई उपनगर","नागपूर","नांदेड","नंदुरबार","नाशिक","पालघर","परभणी","पुणे","रायगड","रत्नागिरी","सांगली","सातारा","सिंधुदुर्ग","सोलापूर","ठाणे","वर्धा","वाशिम","यवतमाळ"]}};
+function distName(x){if(!x)return "";if(S.lang==="en")return x;for(const st of ["Bihar","Maharashtra"]){const i=DIST[st].indexOf(x);if(i>=0)return DN[S.lang][st].at(i)}return x}
+function tl(k,lang,v){const e=T[k];let r=e?e[LI[lang]]:k;if(v)for(const x in v)r=r.split("{"+x+"}").join(v[x]);return r}
+function nowLabel(){const d=new Date();return `${d.getDate()} ${MON[d.getMonth()]}, ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`}
+function fmtD(x){const [y,m,d]=(x||"").split("-");return m?(+d)+" "+MON[+m-1]:""}
+function pushMsg(sid,k,v){if(!sid)return;(D.msgs[sid]=D.msgs[sid]||[]).unshift({k,v:v||{},at:nowLabel()})}
+function msgText(m,lang){const v={...m.v};if(v.mk)v.m=tl(v.mk,lang);if(v.rr)v.r=tl(v.rr[0],lang,v.rr[1]);return tl(m.k,lang,v)}
+function srvGet(){try{return JSON.parse(localStorage.getItem("setu-server")||"{}")}catch(_){return {}}}
+function srvSet(o){try{localStorage.setItem("setu-server",JSON.stringify(o))}catch(_){}}
+const CAM=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3.5"/></svg>`;
+const SPK=`<svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h4l5 4v-13l-5 4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>`;
+function fileBtn(id,label,accept,done){return `<div class="field"><span class="legend" id="${id}-l">${label}</span>${done?`<span class="pill good" style="align-self:flex-start">${CK}${t("fb_added",{f:esc(done)})}</span>`:""}<input type="file" id="${id}" accept="${accept}" class="vh" aria-labelledby="${id}-l"><label class="filebtn" for="${id}">${CAM}<span>${t(accept.startsWith("video")?"fb_video":"fb_take")}</span></label><span class="small muted" id="${id}-name"></span></div>`}
+function raBtn(){return `<button class="link" data-act="speak" aria-pressed="${S.speaking?"true":"false"}">${SPK} ${t(S.speaking?"ra_stop":"ra_btn")}</button>`}
+function updRa(){document.querySelectorAll('[data-act="speak"]').forEach(b=>{b.outerHTML=raBtn()})}
+function speak(){try{if(!("speechSynthesis" in window)){toast(t("ra_none"));return}const ss=window.speechSynthesis;
+ if(S.speaking){ss.cancel();S.speaking=false;updRa();return}
+ const parts=[];app.querySelectorAll("h1,h2,h3,p,label,dt,dd,.legend,summary,.pcard b,.door b,.dtext span").forEach(el=>{if(el.closest(".foot")||el.closest('[data-act="speak"]'))return;const dd=el.closest("details");if(dd&&!dd.open&&el.tagName!=="SUMMARY")return;const x=el.innerText.trim();if(x&&parts.at(-1)!==x)parts.push(x)});
+ const u=new SpeechSynthesisUtterance(parts.join(". ").slice(0,1800));u.lang={en:"en-IN",hi:"hi-IN",mr:"mr-IN"}[S.lang];
+ const vs=ss.getVoices(),v=vs.find(x=>x.lang.replace("_","-").toLowerCase().startsWith(S.lang));if(v)u.voice=v;else if(vs.length&&S.lang!=="en")toast(t("ra_novoice"));
+ u.onend=u.onerror=()=>{S.speaking=false;updRa()};ss.cancel();ss.speak(u);S.speaking=true;updRa()}catch(_){S.speaking=false;toast(t("ra_none"))}}
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function dueLine(p){const [dd,mm,yy]=(p.deadline||"").split(" ");const m=MON.indexOf(mm);if(m<0)return "";
+ const d=new Date(+yy,m,+dd),now=new Date();now.setHours(0,0,0,0);const left=Math.round((d-now)/864e5);
+ return left<0?`<span class="due">${t("s_closed")}</span>`:`<span class="due ${left<=14?"soon":""}">${t("s_by",{d:dd+" "+mm})} · ${t("s_left",{n:left})}</span>`}
+function incLabel(v){return v>=1000000?t("inc_more",{a:fmt(400000)}):t("inc_upto",{a:fmt(v)})}
+function msPill(s){return `<span class="pill good">${CK}${t(s.marksheet==="upload"?"pf_got":"s_digi")}</span>`}
+function vProfile(){
+ const d=S.pf.data,st=S.pf.step;
+ const field=(id,label,html,hint)=>`<div class="field"><label for="${id}">${label}</label>${html}${hint?`<span class="hint">${hint}</span>`:""}</div>`;
+ const radios=(name,opts,val)=>`<div class="choices">${opts.map(([v,l])=>`<label class="choice"><input type="radio" name="${name}" value="${v}" ${String(val)===String(v)?"checked":""}> ${l}</label>`).join("")}</div>`;
+ let body="";
+ if(st===1){
+  body=`<h2>${t("pf_s1")}</h2>
+  ${field("pf-name",t("pf_name"),`<input type="text" id="pf-name" autocomplete="name" value="${esc(d.name||"")}">`)}
+  <fieldset><span class="legend">${t("pf_class")}</span>${radios("pf-cls",[9,10,11,12].map(c=>[c,`${t("c_class")} ${c}`]),d.cls)}</fieldset>
+  <fieldset><span class="legend">${t("pf_gender")}</span>${radios("pf-g",[["F",t("g_F")],["M",t("g_M")],["O",t("g_O")]],d.g)}</fieldset>
+  <fieldset><span class="legend">${t("pf_state")}</span>${radios("pf-state",[["Bihar",t("Bihar")],["Maharashtra",t("Maharashtra")]],d.state)}</fieldset>
+  ${field("pf-district",t("pf_district"),d.state?`<select id="pf-district"><option value="">${t("choose")}</option>${DIST[d.state].map(x=>`<option value="${x}" ${d.district===x?"selected":""}>${distName(x)}</option>`).join("")}</select>`:`<select id="pf-district" disabled><option>${t("pf_pick_state")}</option></select>`)}
+  ${field("pf-schoolname",t("pf_school_name"),`<input type="text" id="pf-schoolname" value="${esc(d.schoolName||"")}">`,t("pf_school_hint"))}
+  ${field("pf-udise",t("pf_udise"),`<input type="text" id="pf-udise" inputmode="numeric" maxlength="11" class="mono" style="max-width:14rem" value="${esc(d.udise||"")}">`,t("pf_udise_hint"))}
+  <div id="pf-match">${matchNote(d)}</div>`;
+ } else if(st===2){
+  body=`<h2>${t("pf_s2")}</h2>
+  ${field("pf-marks",t("pf_marks"),`<input type="number" id="pf-marks" inputmode="decimal" min="0" max="100" value="${esc(d.marks??"")}" style="max-width:10rem">`,t("pf_marks_hint"))}
+  <fieldset><span class="legend">${t("pf_income")}</span>${radios("pf-inc",INC.map(v=>[v,incLabel(v)]),d.income)}</fieldset>
+  ${field("pf-parent",t("pf_parent"),`<input type="text" id="pf-parent" value="${esc(d.parent||"")}">`)}
+  ${field("pf-mobile",t("pf_mobile"),`<input type="tel" id="pf-mobile" inputmode="numeric" maxlength="10" autocomplete="tel" value="${esc(d.mobile||"")}" style="max-width:14rem">`,t("pf_mobile_hint"))}`;
+ } else {
+  const masked=(d.mobile||"").replace(/^(\d{2})\d{5}/,"$1•••••");
+  body=`<h2>${t("pf_s3")}</h2>
+  <div class="stack" style="gap:8px"><p>${t("pf_consent_why")}</p><div class="essay">${t("pf_consent_text")}</div>
+  ${d.consent?`<div><span class="pill good">${CK}${t("pf_consented",{p:esc(d.parent)})}</span></div>`
+   :S.adding?`<p class="small muted">${t("k_consent_note")}</p><div><button class="btn" type="button" data-act="pfsibconsent">${t("k_consent_btn",{p:esc(d.parent)})}</button></div>`
+   :S.pf.otpSent?`${field("pf-otp",t("pf_otp"),`<input type="text" id="pf-otp" inputmode="numeric" maxlength="6" autocomplete="one-time-code" style="max-width:10rem" class="mono">`,t("pf_otp_demo"))}<div><button class="btn" type="button" data-act="pfverify">${t("pf_confirm")}</button></div>`
+   :`<div><button class="btn" type="button" data-act="pfotp">${t("pf_sendotp",{m:masked})}</button></div>`}</div><hr>
+  <div class="stack" style="gap:8px"><span class="legend">${t("pf_marksheet")}</span>
+  ${d.marksheet?`<div><span class="pill good">${CK}${t(d.marksheet==="upload"?"pf_got":"s_digi")}</span></div>`
+   :`<div><button class="btn ghost" type="button" data-act="pfdigi">${t("pf_digi")}</button></div>${fileBtn("pf-upload",t("pf_upload"),"image/*,application/pdf")}`}</div>`;
+ }
+ return `<form class="card stack" data-form="profile" novalidate style="max-width:42rem">
+  ${!S.me&&!S.adding&&!S.pfEdit&&!S.assistMode&&st===1?signinUI("student"):""}
+  ${S.welcome&&!S.assistMode?`<p class="pill good" style="white-space:normal;align-self:flex-start">${t("pf_welcome",{n:st})}</p>`:""}
+  <div class="stack" style="gap:6px"><span class="small muted">${t("pf_step",{n:st})}</span><div class="prog" aria-hidden="true">${[1,2,3].map(i=>`<span class="${i<=st?"on":""}"></span>`).join("")}</div></div>
+  ${body}
+  <p class="err" id="pf-err" hidden></p>
+  <div class="actions">${st>1?`<button class="btn quiet" type="button" data-act="pfback">${BACKI} ${t("back")}</button>`:""}<button class="btn" type="submit">${st<3?t("next"):t("pf_finish")}</button>${S.adding?`<button class="btn quiet" type="button" data-act="cancelkid">${t("cancel")}</button>`:""}</div>
+  ${S.pfEdit||S.assistMode?"":`<p class="okline" style="color:var(--muted)">${CK}${t("pf_autosave")}</p>`}
+  ${!S.pfEdit&&!S.assistMode&&hasStored()?forgetUI():""}
+  ${S.pfEdit||S.adding?"":`<div><button class="link small" type="button" data-act="pfexample">${t("pf_example")}</button></div>`}</form>`;
+}
+const KEY="setu-student";
+function hasStored(){try{return localStorage.getItem(KEY)!==null}catch(_){return false}}
+function srvPutKids(){if(S.assistMode)return;const o=srvGet();o.students=o.students||{};const by={};
+ S.kids.forEach(id=>{const k=D.students[id];if(k&&k.mobile)(by[k.mobile]=by[k.mobile]||[]).push({id,s:k,school:k.school.startsWith("new")?D.schools[k.school]:null})});
+ Object.assign(o.students,by);srvSet(o)}
+function store(){if(S.assistMode)return;srvPutKids();try{const has=Object.keys(S.pf.data||{}).length;
+ const kids=S.kids.map(id=>{const k=D.students[id];return {id,s:k,school:k.school.startsWith("new")?D.schools[k.school]:null}});
+ localStorage.setItem(KEY,JSON.stringify({v:2,pf:has?{step:S.pf.step,data:S.pf.data,adding:S.adding}:null,kids,active:S.me}))}catch(_){}}
+function restore(){try{const o=JSON.parse(localStorage.getItem(KEY)||"null");if(!o||o.v!==2)return;
+ (o.kids||[]).forEach(k=>{D.students[k.id]=k.s;if(k.school)D.schools[k.s.school]=k.school;S.kids.push(k.id)});
+ if(S.kids.length)S.me=S.kids.includes(o.active)?o.active:S.kids[0];
+ if(o.pf){S.pf={step:o.pf.step,data:o.pf.data};S.adding=!!o.pf.adding&&S.kids.length>0;S.welcome=true}}catch(_){}}
+function forget(){try{localStorage.removeItem(KEY)}catch(_){}}
+function forgetUI(){return `<div class="stack" style="gap:6px;border-top:1px solid var(--line);padding-top:10px">${S.confirmForget?`<p><b>${t("pf_forget_q")}</b></p><div class="actions"><button class="btn danger" type="button" data-act="pfforgetyes">${t("yes_delete")}</button><button class="btn quiet" type="button" data-act="pfforgetno">${t("cancel")}</button></div>`:`<div><button class="link" type="button" data-act="pfforget">${t("pf_forget")}</button></div><p class="small muted">${t("pf_forget_hint")}</p>`}</div>`}
+function matchSchool(name,udise){const n=x=>(x||"").toLowerCase().replace(/[^a-z0-9ऀ-ॿ]+/g," ").trim();
+ const u=(udise||"").replace(/\D/g,""),a=n(name);
+ for(const [id,x] of Object.entries(D.schools)){if(id.startsWith("new")||x.pending)continue;
+  if(u&&u===x.udise)return id;const b=n(x.name);
+  if(a.length>=5&&(a===b||b.includes(a)||a.includes(b)))return id}
+ return null}
+function matchNote(d){const id=matchSchool(d.schoolName,d.udise);
+ if(id)return `<span class="pill good" style="white-space:normal">${CK}${t("pf_found",{s:esc(D.schools[id].name)})}</span>`;
+ return (d.schoolName||"").trim().length>=3?`<p class="hint small muted">${t("pf_school_note")}</p>`:""}
+function savePf(){const f=document.querySelector('form[data-form="profile"]');if(!f)return;const d=S.pf.data;
+ const v=id=>{const e=f.querySelector("#"+id);return e&&!e.disabled?e.value:undefined};
+ const r=n=>{const e=f.querySelector(`input[name="${n}"]:checked`);return e?e.value:undefined};
+ const set=(k,x)=>{if(x!==undefined)d[k]=x};
+ set("name",v("pf-name"));const c=r("pf-cls");if(c)d.cls=+c;set("g",r("pf-g"));
+ set("state",r("pf-state"));
+ set("district",v("pf-district"));if(d.state&&d.district&&!(DIST[d.state]||[]).includes(d.district))d.district="";set("schoolName",v("pf-schoolname"));set("udise",v("pf-udise"));if(d.schoolName!==undefined)d.school=matchSchool(d.schoolName,d.udise)||(d.schoolName.trim()?"new":"");
+ set("marks",v("pf-marks"));const inc=r("pf-inc");if(inc)d.income=+inc;
+ set("parent",v("pf-parent"));set("mobile",v("pf-mobile"));if(!S.pfEdit&&!S.assistMode)store();}
+function helperName(){return S.role==="team"?((S.acct.team&&S.acct.team.name)||t("door_team")):meTeacher()}
+function asPrefill(){if(S.role!=="teacher")return {};const sc=D.schools[ME_SCHOOL];return {state:sc.state,district:sc.district,schoolName:sc.name,udise:sc.udise||"",school:ME_SCHOOL}}
+function vAssist(){
+ const base=S.role==="team"?"teams":"teachers";
+ if(!S.assistKid)return vProfile();
+ const s=stu(S.assistKid);
+ if(S.aview.startsWith("apply:"))return vApply(prog(S.aview.slice(6)),s);
+ const mine=D.apps.filter(a=>a.s===S.assistKid);
+ const open=D.programmes.filter(p=>p.live!==false&&p.reach!=="nom"&&!reasons(p,s,false).length&&!mine.some(a=>a.p===p.id));
+ return `<div class="card stack"><h2>${esc(s.name)}</h2><p class="small muted">${t("c_class")} ${s.cls} · ${esc(D.schools[s.school].name)}</p><div><span class="pill good">${CK}${t("s_consent",{p:esc(s.parent)})}</span></div></div>
+ ${mine.length?`<section class="stack"><h2>${t("as_applied")}</h2>${mine.map(a=>`<div class="card row between"><b>${esc(prog(a.p).name)}</b>${stagePill(a)}</div>`).join("")}</section>`:""}
+ <section class="stack"><h2>${t("as_canapply")}</h2>${open.length?open.map(p=>`<div class="card stack" style="gap:6px"><h3>${esc(p.name)}</h3><p class="amtline"><b>${fmt(p.amount)}</b> <span class="small muted">${t("s_perYear")}</span></p><p>${dueLine(p)}</p><div><button class="btn" data-act="nav" data-to="${base}-assist-${p.id}">${t("as_applyfor",{n:esc(s.name.split(" ")[0])})}</button></div></div>`).join(""):`<p class="muted">${t("s_noneOpen")}</p>`}</section>
+ <div class="actions"><button class="btn" data-act="asdone">${t("as_done")}</button><button class="btn quiet" data-act="asnext">${t("as_another")}</button></div>`;
+}
+function assistCard(base){return `<div class="card stack"><h2>${t("as_title")}</h2><p class="muted">${t("as_cardtxt")}</p><div><button class="btn ghost" data-act="nav" data-to="${base}-assist">${t("as_start")}</button></div></div>`}
+function vMsgTemplates(){
+ const ex={n:"Priya",p:"Gaya Alumni Circle Scholarship",a:fmt(12000),r:"SBIN526301884721",s:"Govt. High School, Bodh Gaya",d:"12 Jan",tm:"11:00",k:"7",mk:"iv_phone",rr:["r_income",{a:fmt(250000)}]};
+ return ["consent","applied","checked","mismatch","notelig","interview","awarded","bank","paid","paidschool","deadline"].map(k=>`<div class="card stack"><h3>${t("mk_"+k)}</h3><div class="tpl">${["en","hi","mr"].map(l=>`<div class="msg" lang="${l}"><span class="lg">${["English","हिन्दी","मराठी"][LI[l]]}</span><p>${esc(msgText({k:"m_"+k,v:ex},l))}</p></div>`).join("")}</div></div>`).join("");
+}
+function bankForm(a,s){return `<form class="stack" data-form="bank" data-id="${a.id}" novalidate style="border-top:1px solid var(--line);padding-top:10px"><h3>${t("bk_title")}</h3><p class="small muted">${t("bk_why")}</p>${a.bank&&!a.bank.ok?`<p class="err">${t("bk_bad",{h:esc(a.bank.holder),p:esc(s.parent),s:esc(s.name)})}</p>`:""}
+ <div class="field"><label for="bk-h-${a.id}">${t("bk_holder")}</label><input type="text" id="bk-h-${a.id}" value="${esc(a.bank?a.bank.holder:s.parent)}"></div>
+ <div class="field"><label for="bk-a-${a.id}">${t("bk_acct")}</label><input type="text" id="bk-a-${a.id}" inputmode="numeric" maxlength="18" class="mono" style="max-width:16rem"></div>
+ <div class="field"><label for="bk-i-${a.id}">${t("bk_ifsc")}</label><input type="text" id="bk-i-${a.id}" maxlength="11" class="mono" style="max-width:12rem;text-transform:uppercase"><span class="hint">${t("bk_ifsc_hint")}</span></div>
+ <p class="small muted">${t("bk_demo")}</p><p class="err" id="bk-err-${a.id}" hidden></p><div><button class="btn" type="submit">${t("bk_check")}</button></div></form>`}
+function vApply(p,s){
+ const sc=D.schools[s.school],d=D.draft["ap-"+p.id]||{},doc=s.docs&&s.docs.income;
+ return `<form class="card stack" data-form="apply" data-id="${p.id}" novalidate><p>${dueLine(p)}</p>
+ <div class="stack" style="gap:6px"><h3>${t("s_details")}</h3><dl class="kv"><dt>${t("c_student")}</dt><dd>${esc(s.name)}</dd><dt>${t("c_class")}</dt><dd>${s.cls}</dd><dt>${t("t_marks")}</dt><dd>${s.marks}% ${msPill(s)}</dd><dt>${t("pf_school")}</dt><dd>${esc(sc.name)}, ${distName(sc.district)}</dd></dl></div><hr>
+ <div class="field"><label for="ap-essay">${esc(p.question)}</label><span class="hint">${t("s_anyLang")}</span><textarea id="ap-essay" rows="6">${esc(d.essay||"")}</textarea><span class="hint num" id="ap-wc">${t("s_words",{n:wc(d.essay||"")})}</span></div>
+ ${fileBtn("ap-video",t("s_video"),"video/*")}
+ ${doc?`<p class="okline">${CK}${t("doc_use",{f:esc(doc)})}</p>${fileBtn("ap-income",t("doc_other"),"image/*,application/pdf")}`:fileBtn("ap-income",t("s_incomeCert"),"image/*,application/pdf")}
+ <label class="choice"><input type="checkbox" id="ap-declare"> ${t("s_declare")}</label>
+ <p class="err" id="ap-err" hidden></p>
+ <div><button class="btn" type="submit">${t("s_submit")}</button></div></form>`;
+}
+
+/* ---------- TEACHER ---------- */
+function vTeacher(){
+ const sc=D.schools[ME_SCHOOL];
+ const queue=D.apps.filter(a=>a.stage==="verify"&&stu(a.s).school===ME_SCHOOL);
+ const rec=T.rec[LI[S.lang]];
+ const cards=queue.map(a=>{const s=stu(a.s),p=prog(a.p);const mc=s.cls!==s.reg.cls,mm=s.marks!==s.reg.marks;
+  return `<form class="card stack" data-form="verify" data-id="${a.id}" novalidate><div class="row between"><h3>${esc(s.name)}</h3><span class="pill plain">${esc(p.name)}</span></div>
+  ${a.renewal||a.assisted?`<div class="row" style="gap:8px">${a.renewal?`<span class="pill">${t("rn_tag")}</span>`:""}${a.assisted?`<span class="small muted">${t("as_by",{n:esc(a.assisted)})}</span>`:""}</div>`:""}
+  <p class="small">${t("doc_income")}: ${a.incomeDoc||(s.docs&&s.docs.income)?`<span class="okline">${CK}${t("ac_added",{f:""}).replace(/[:：]\s*$/,"")}</span>`:`<span style="color:var(--bad);font-weight:600">${t("a_missing")}</span>`} · ${t("rv_income")}: ${fmt(s.income)}</p>
+  <div class="compare"><div class="h"></div><div class="h">${t("t_said")}</div><div class="h">${t("t_register")}</div>
+   <div class="h">${t("c_class")}</div><div class="${mc?"x":""}">${s.cls}</div><div>${s.reg.cls}</div>
+   <div class="h">${t("t_marks")}</div><div class="${mm?"x":""}">${s.marks}%${mm?" · "+t("t_mismatch"):""}</div><div>${s.reg.marks}%</div></div>
+  ${S.flagOpen===a.id?`<div class="field"><label for="fl-${a.id}">${t("t_flagNote")}</label><textarea id="fl-${a.id}" rows="2">${mm?`Marks in the school register are ${s.reg.marks}%, not ${s.marks}%.`:""}</textarea></div><p class="err" id="ferr-${a.id}" hidden></p><div class="actions"><button class="btn danger" type="button" data-act="tflagsend" data-id="${a.id}">${t("t_sendBack")}</button><button class="btn quiet" type="button" data-act="tflagcancel">${t("cancel")}</button></div>`
+  :`<fieldset><span class="legend">${t("t_rec")}</span><div class="rate r5">${rec.map((x,i)=>`<label title="${x}"><input type="radio" name="rec-${a.id}" value="${i+1}" aria-label="${i+1}, ${x}"><b>${i+1}</b></label>`).join("")}</div><p class="small muted">1 = ${rec[0]} · 5 = ${rec[4]}</p></fieldset>
+  <div class="field"><label for="nt-${a.id}">${t("t_note")}</label><input type="text" id="nt-${a.id}" autocomplete="off"></div>
+  <p class="err" id="verr-${a.id}" hidden></p>
+  ${mc||mm?`<p class="err">${t("t_mismatchFound")}</p><div class="actions"><button class="btn bad" type="button" data-act="tflag" data-id="${a.id}">${t("t_flag")}</button><button class="btn quiet" type="submit">${t("t_verify")}</button></div>`
+   :`<div class="actions"><button class="btn good" type="submit">${CK}${t("t_verify")}</button><button class="btn danger" type="button" data-act="tflag" data-id="${a.id}">${t("t_flag")}</button></div>`}`}</form>`}).join("");
+ const nomProgs=D.programmes.filter(p=>p.reach==="nom"&&p.live!==false);
+ const nom=nomProgs.map(p=>{const el=Object.entries(D.students).filter(([id,s])=>s.school===ME_SCHOOL&&!reasons(p,s,true).length);
+  if(!el.length)return "";return `<div class="card stack"><h3>${esc(p.name)}</h3><p class="small muted">${t("t_nomHelp",{p:esc(p.name)})}</p>${el.map(([id,s])=>{const done=D.apps.some(a=>a.p===p.id&&a.s===id);return `<div class="row between" style="border-top:1px solid var(--line);padding-top:10px"><div><b>${esc(s.name)}</b> <span class="muted small">· ${t("c_class")} ${s.reg.cls} · ${s.reg.marks}%</span></div>${done?`<span class="pill good">${CK}${t("t_nominated")}</span>`:`<button class="btn ghost" data-act="tnom" data-p="${p.id}" data-s="${id}">${t("t_nomBtn")}</button>`}</div>`}).join("")}</div>`}).join("");
+ const wins=D.apps.filter(a=>a.stage==="awarded"&&stu(a.s).school===ME_SCHOOL);
+ return `<section class="stack"><h2>${t("t_queue")} <span class="pill">${queue.length}</span></h2>${cards||`<p class="muted">${t("t_none")}</p>`}</section>
+ ${assistCard("teachers")}
+ ${nom?`<section class="stack"><h2>${t("t_nominate")}</h2>${nom}</section>`:""}
+ ${wins.length?`<section class="stack"><h2>${t("t_winners")}</h2><div class="card stack">${wins.map(a=>{const p=prog(a.p),fees=p.payee==="school"&&a.pay.status==="paid";return `<div class="stack" style="gap:6px"><div class="row between"><span><b>${esc(stu(a.s).name)}</b> <span class="muted small">· ${esc(p.name)}</span></span>${payPill(a)}</div>${fees?`<p>${t("t_feesQ",{a:fmt(p.amount),n:esc(stu(a.s).name.split(" ")[0])})}</p><div class="actions"><button class="btn good" data-act="tfeesyes" data-id="${a.id}">${t("t_feesYes")}</button><button class="btn danger" data-act="tfeesno" data-id="${a.id}">${t("t_feesNo")}</button></div>`:""}</div>`}).join("")}</div></section>`:""}`;
+}
+
+/* ---------- ACCOUNTS (teacher, funder, team) ---------- */
+const FN={k:"name",type:"text",label:"ac_name",req:1,ac:"name"},FM={k:"mobile",type:"tel",label:"ac_mobile",hint:"ac_mobile_hint",req:1},
+ FSt={k:"state",type:"radio",label:"pf_state",opts:[["Bihar","Bihar"],["Maharashtra","Maharashtra"]],req:1,rer:1},FDi={k:"district",type:"district",label:"pf_district",req:1},
+ FSc={k:"schoolName",type:"school",label:"pf_school_name",hint:"pf_school_hint",req:1},FUd={k:"udise",type:"text",label:"pf_udise",hint:"pf_udise_hint",num:1},FOt={k:"otp",type:"otp",req:1};
+const SPEC={
+ teacher:[{h:"pf_s1",f:[FN,FSt,FDi,FSc,FUd,{k:"trole",type:"radio",label:"ac_trole",opts:[["incharge","ac_tr_incharge"],["class","ac_tr_class"],["principal","ac_tr_principal"]],req:1}]},
+          {h:"ac_confirm",f:[FM,FOt]}],
+ funder:[{h:"pf_s1",f:[{k:"ftype",type:"radio",label:"ac_ftype",opts:[["ind","ac_ft_ind"],["trust","ac_ft_trust"],["company","ac_ft_company"],["group","ac_ft_group"]],req:1,rer:1},FN,
+          {k:"org",type:"text",label:"ac_org",show:d=>d.ftype&&d.ftype!=="ind",req:1},{k:"city",type:"text",label:"ac_city",req:1},{k:"email",type:"email",label:"ac_email"},{k:"budget",type:"number",label:"ac_budget"}]},
+         {h:"ac_docs",f:[{k:"pan",type:"file",label:"ac_pan",req:1},{k:"reg",type:"file",label:"ac_reg",show:d=>d.ftype!=="ind",req:1},{k:"g80",type:"file",label:"ac_80g",hint:"ac_80g_hint",show:d=>d.ftype==="trust"}]},
+         {h:"ac_confirm",f:[FM,FOt]}],
+ team:[{h:"pf_s1",f:[FN,{k:"arole",type:"radio",label:"ac_arole",opts:[["admin","ac_ar_admin"],["helper","ac_ar_helper"]],req:1},{k:"states",type:"checks",label:"ac_states",opts:[["Bihar","Bihar"],["Maharashtra","Maharashtra"]],req:1},{k:"code",type:"text",label:"ac_code",hint:"ac_code_hint",req:1}]},
+       {h:"ac_confirm",f:[FM,FOt]}]};
+SPEC.reviewer=[{h:"pf_s1",f:[FN,{k:"code",type:"text",label:"ac_code",hint:"rv_code_hint",req:1}]},{h:"ac_confirm",f:[FM,FOt]}];
+const SAMPLE={reviewer:{sample:1,name:"Dr. Anjali Sinha",mobile:"9431000777",verified:1,status:"active"},teacher:{sample:1,name:"Sunita Devi",mobile:"9801112233",state:"Bihar",district:"Gaya",schoolName:"Govt. High School, Bodh Gaya",udise:"10230104502",trole:"incharge",verified:1,status:"active"},
+ funder:{sample:1,name:"Gaya Alumni Circle",ftype:"group",org:"Gaya Alumni Circle",city:"Gaya",mobile:"9835500011",verified:1,status:"active"},
+ team:{sample:1,name:"Sample admin",arole:"admin",states:["Bihar","Maharashtra"],mobile:"9000000001",verified:1,status:"active"}};
+const needsBuilder=r=>!S.acct[r]||(S.ab[r]&&S.ab[r].edit);
+function lsSet(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(_){}}
+function saveAcct(r){lsSet("setu-acct-"+r,S.acct[r]||null);const a=S.acct[r];if(a&&a.mobile){const o=srvGet();o.accts=o.accts||{};o.accts[r]=o.accts[r]||{};o.accts[r][a.mobile]=a;srvSet(o)}}
+function signinUI(sc){const st=S.si[sc];
+ if(!st)return `<p class="small">${t("si_q")} <button class="link" type="button" data-act="siopen" data-sc="${sc}">${t("si_btn")}</button></p>`;
+ return `<div class="card stack" style="border-color:var(--accent)"><h3>${t("si_btn")}</h3>
+  ${st.stage==="mobile"?`<div class="field"><label for="si-mob">${t(sc==="student"?"si_mob_s":"si_mob")}</label><input type="tel" id="si-mob" inputmode="numeric" maxlength="10" autocomplete="tel" style="max-width:14rem"></div><div class="actions"><button class="btn" type="button" data-act="sisend" data-sc="${sc}">${t("si_send")}</button><button class="btn quiet" type="button" data-act="siclose" data-sc="${sc}">${t("cancel")}</button></div>`
+  :`<div class="field"><label for="si-otp">${t("pf_otp")}</label><input type="text" id="si-otp" inputmode="numeric" maxlength="6" autocomplete="one-time-code" class="mono" style="max-width:10rem"><span class="hint">${t("pf_otp_demo")}</span></div><div class="actions"><button class="btn" type="button" data-act="sigo" data-sc="${sc}">${t("si_btn")}</button><button class="btn quiet" type="button" data-act="siclose" data-sc="${sc}">${t("cancel")}</button></div>`}
+  <p class="err" id="si-err" hidden></p></div>`}
+function saveDraft2(r){const ab=S.ab[r];lsSet("setu-draft-"+r,ab&&!ab.edit?{step:ab.step,data:ab.data}:null)}
+function visF(r,st,d){return SPEC[r][st-1].f.filter(f=>!f.show||f.show(d))}
+function acField(r,f,d,ab){
+ const id="ac-"+f.k,lab=t(f.label),hint=f.hint?`<span class="hint">${t(f.hint)}</span>`:"";
+ const wrap=html=>`<div class="field"><label for="${id}">${lab}</label>${html}${hint}</div>`;
+ if(f.type==="radio"||f.type==="checks"){const ty=f.type==="radio"?"radio":"checkbox",cur=d[f.k];
+  return `<fieldset><span class="legend">${lab}</span><div class="choices">${f.opts.map(([v,l])=>`<label class="choice"><input type="${ty}" name="${id}" value="${v}" ${(ty==="radio"?String(cur)===v:(cur||[]).includes(v))?"checked":""}> ${t(l)}</label>`).join("")}</div>${hint}</fieldset>`}
+ if(f.type==="district")return wrap(d.state?`<select id="${id}"><option value="">${t("choose")}</option>${DIST[d.state].map(x=>`<option value="${x}" ${d.district===x?"selected":""}>${distName(x)}</option>`).join("")}</select>`:`<select id="${id}" disabled><option>${t("pf_pick_state")}</option></select>`);
+ if(f.type==="school")return wrap(`<input type="text" id="${id}" value="${esc(d.schoolName||"")}">`)+`<div id="ac-match">${acMatch(d)}</div>`;
+ if(f.type==="file")return fileBtn(id,lab,"image/*,application/pdf",d[f.k]).replace(`class="vh"`,`class="vh" data-k="${f.k}"`).replace(/<\/div>$/,hint+"</div>");
+ if(f.type==="otp"){const masked=(d.mobile||"").replace(/^(\d{2})\d{5}/,"$1•••••");
+  return d.verified?`<div><span class="pill good">${CK}${t("ac_verified")}</span></div>`
+   :ab.otpSent?`${wrap(`<input type="text" id="ac-otpin" inputmode="numeric" maxlength="6" autocomplete="one-time-code" class="mono" style="max-width:10rem">`).replace(`for="${id}"`,'for="ac-otpin"').replace(lab,t("pf_otp"))}<p class="small muted">${t("pf_otp_demo")}</p><div><button class="btn" type="button" data-act="acverify" data-r="${r}">${t("pf_confirm")}</button></div>`
+   :`<div><button class="btn" type="button" data-act="acotp" data-r="${r}">${t("pf_sendotp",{m:masked||"…"})}</button></div>`}
+ const typ=f.type==="tel"?`type="tel" inputmode="numeric" maxlength="10" autocomplete="tel" style="max-width:14rem"`:f.type==="number"?`type="number" inputmode="numeric" min="0" step="1000" style="max-width:14rem"`:f.type==="email"?`type="email" autocomplete="email"`:f.num?`type="text" inputmode="numeric" maxlength="11" class="mono" style="max-width:14rem"`:`type="text"${f.ac?` autocomplete="${f.ac}"`:""}`;
+ return wrap(`<input ${typ} id="${id}" value="${esc(d[f.k]??"")}">`);
+}
+function acMatch(d){const id=matchSchool(d.schoolName,d.udise);if(id)return `<span class="pill good" style="white-space:normal">${CK}${t("pf_found",{s:esc(D.schools[id].name)})}</span>`;return (d.schoolName||"").trim().length>=3?`<p class="hint small muted">${t("ac_school_new")}</p>`:""}
+function acctBuilder(r){
+ const ab=S.ab[r]||(S.ab[r]={step:1,data:{}}),d=ab.data,st=ab.step,n=SPEC[r].length;
+ return (st===1&&!ab.edit?signinUI(r):"")+`<form class="card stack" data-form="acct" data-r="${r}" novalidate style="max-width:42rem">
+  <div class="stack" style="gap:6px"><span class="small muted">${t("ac_step",{n:st,m:n})}</span><div class="prog" style="grid-template-columns:repeat(${n},minmax(0,1fr))" aria-hidden="true">${Array.from({length:n},(_,i)=>`<span class="${i<st?"on":""}"></span>`).join("")}</div></div>
+  <h2>${t(SPEC[r][st-1].h)}</h2>${visF(r,st,d).map(f=>acField(r,f,d,ab)).join("")}
+  <p class="err" id="ac-err" hidden></p>
+  <div class="actions">${st>1?`<button class="btn quiet" type="button" data-act="acback" data-r="${r}">${BACKI} ${t("back")}</button>`:""}<button class="btn" type="submit">${st<n?t("next"):t(ab.edit?"ac_saveEdit":"ac_finish")}</button>${ab.edit?`<button class="btn quiet" type="button" data-act="accancel" data-r="${r}">${t("cancel")}</button>`:""}</div>
+  ${ab.edit?"":`<p class="okline" style="color:var(--muted)">${CK}${t("pf_autosave")}</p><div><button class="link small" type="button" data-act="acsample" data-r="${r}">${t("ac_sample")}</button></div>`}</form>`;
+}
+function readAcct(r){const f=document.querySelector(`form[data-form="acct"][data-r="${r}"]`);if(!f)return;const ab=S.ab[r],d=ab.data;
+ visF(r,ab.step,d).forEach(x=>{const id="ac-"+x.k;
+  if(x.type==="radio"){const e=f.querySelector(`input[name="${id}"]:checked`);if(e)d[x.k]=e.value}
+  else if(x.type==="checks")d[x.k]=[...f.querySelectorAll(`input[name="${id}"]:checked`)].map(e=>e.value);
+  else if(x.type==="file"||x.type==="otp"){}
+  else{const e=f.querySelector("#"+id);if(e&&!e.disabled)d[x.k]=e.value}});
+ if(d.state&&d.district&&!(DIST[d.state]||[]).includes(d.district))d.district="";
+ saveDraft2(r)}
+function applyAcct(r){const a=S.acct[r];if(!a)return;
+ if(r==="teacher"){if(a.sample){a.school="s1";return}
+  let id=matchSchool(a.schoolName,a.udise);
+  if(!id){id="tsch";if(!D.schools.tsch)D.schools.tsch={name:a.schoolName.trim(),district:a.district,state:a.state,udise:(a.udise||"").replace(/\D/g,""),teacher:null,pending:true,asked:0}}
+  a.school=id;
+  if(a.status==="active"){const sc=D.schools[id];if(sc.pending){sc.pending=false;sc.teacher=a.name}D.teacherReqs=D.teacherReqs.filter(x=>x.id!=="tme")}
+  else if(!D.teacherReqs.find(x=>x.id==="tme"))D.teacherReqs.push({id:"tme",name:a.name,mobile:a.mobile,school:id,trole:a.trole,status:"pending"})}
+ if(r==="funder"&&!a.sample){
+  if(a.status==="active"){D.programmes.forEach(p=>{if(p.owner==="me")p.live=true});const q=D.funderReqs.find(x=>x.me);if(q)q.status="approved"}
+  else if(!D.funderReqs.find(x=>x.me))D.funderReqs.push({id:"fme",me:1,name:a.org||a.name,type:t("ac_ft_"+a.ftype),place:a.city,contact:a.name,mobile:a.mobile,amount:+a.budget||0,
+   has:[a.pan&&"PAN card",a.reg&&"Registration certificate",a.g80&&"80G certificate"].filter(Boolean),missing:[!a.pan&&"PAN card",a.ftype!=="ind"&&!a.reg&&"Registration certificate"].filter(Boolean),status:"pending"})}}
+function approveAcct(r){const a=S.acct[r];if(!a)return;a.status="active";applyAcct(r);saveAcct(r)}
+function acctPanel(r){const a=S.acct[r];if(!a)return "";
+ const rows=[[t("ac_name"),esc(a.org&&r==="funder"?a.org:a.name)],[t("ac_mobile"),`<span class="mono">${esc(a.mobile||"")}</span>`]];
+ if(r==="teacher")rows.push([t("pf_school"),esc(a.schoolName||"")],[t("ac_trole"),t("ac_tr_"+(a.trole||"incharge"))]);
+ if(r==="funder"){rows.push([t("ac_ftype"),t("ac_ft_"+(a.ftype||"ind"))]);if(a.org)rows.push([t("a_contact"),esc(a.name)]);if(a.city)rows.push([t("ac_city"),esc(a.city)])}
+ if(r==="team")rows.push([t("ac_arole"),t(a.arole==="helper"?"ac_ar_helper_s":"ac_ar_admin_s")],[t("ac_states"),(a.states||[]).map(x=>t(x)).join(", ")]);
+ return `<details class="more" ${S.confirmOut===r?"open":""}><summary>${t("s_profile")}</summary><div class="stack" style="padding:8px 0 12px">
+  <dl class="kv">${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
+  ${r!=="team"&&r!=="reviewer"?`<div><span class="pill ${a.status==="active"?"good":"warn"}">${t(a.status==="active"?"ac_st_active":"ac_st_pending")}</span></div>`:""}
+  <div class="actions"><button class="btn quiet" data-act="acedit" data-r="${r}">${t("pf_edit")}</button></div>
+  <div class="stack" style="gap:6px;border-top:1px solid var(--line);padding-top:10px">${S.confirmOut===r?`<p><b>${t("ac_signout_q")}</b></p><div class="actions"><button class="btn danger" data-act="acoutyes" data-r="${r}">${t("ac_signout_yes")}</button><button class="btn quiet" data-act="acoutno">${t("cancel")}</button></div>`:`<div><button class="link" data-act="acout" data-r="${r}">${t("ac_signout")}</button></div>`}</div></div></details>`}
+function pendingCard(r){return `<div class="card stack" style="border-color:var(--warn)"><h2>${t("ac_pending_t")}</h2><p>${t(r==="teacher"?"ac_pending_teacher":"ac_pending_funder")}</p><div><button class="link small" data-act="acapprove" data-r="${r}">${t("ac_approve_demo")}</button></div></div>`}
+function myProgs(){const a=S.acct.funder;return D.programmes.filter(p=>a&&!a.sample?p.owner==="me":!p.owner)}
+
+/* ---------- TEAM (operations) ---------- */
+function teamMe(){return S.acct.team&&S.acct.team.name}
+function members(){const l=[];if(teamMe())l.push(teamMe());D.invites.forEach(i=>{if(!l.includes(i.name))l.push(i.name)});return l}
+function computeChecks(){const out=[],by={};
+ Object.values(D.students).forEach(s=>{if(s.mobile)(by[s.mobile]=by[s.mobile]||[]).push(s)});
+ Object.entries(by).forEach(([m,l])=>{if(new Set(l.map(s=>(s.parent||"").toLowerCase())).size>1)out.push({k:"ph-"+m,txt:t("ck_phone",{m:`<span class="mono">${m}</span>`,k:l.length,n:l.map(s=>esc(s.name)).join(", ")})})});
+ const aw=D.apps.filter(a=>a.stage==="awarded");if(aw.length>=3){const c={};aw.forEach(a=>{const sc=stu(a.s).school;c[sc]=(c[sc]||0)+1});Object.entries(c).forEach(([sc,k])=>{if(k>=2&&k/aw.length>0.5)out.push({k:"sw-"+sc,txt:t("ck_school",{s:esc(D.schools[sc].name),k,t:aw.length})})})}
+ D.apps.filter(a=>a.bank&&!a.bank.ok).forEach(a=>out.push({k:"bk-"+a.id,txt:t("ck_bank",{n:esc(stu(a.s).name),p:esc(prog(a.p).name)})}));
+ ["a1","a5"].forEach(id=>{const a=D.apps.find(x=>x.id===id);if(a&&a.ver)out.push({k:"cb-"+id,txt:t("ck_call",{t:esc(a.ver.by),n:esc(stu(a.s).name)})})});
+ return out.filter(x=>!D.checksDone[x.k])}
+function searchRes(){const q=(S.q||"").trim().toLowerCase();if(q.length<2)return "";const out=[],m=x=>String(x||"").toLowerCase().includes(q);
+ Object.entries(D.students).forEach(([id,s])=>{if(m(s.name)||m(s.parent)||m(s.mobile))out.push({k:"stu-"+id,title:s.name,type:t("sr_student"),sub:`${t("a_parent")}: ${s.parent}${s.mobile?" · "+s.mobile:""} · ${D.schools[s.school].name}`})});
+ Object.entries(D.schools).forEach(([id,sc])=>{if(sc.teacher&&(m(sc.teacher)||m(sc.teacherMobile)||m(sc.name)))out.push({k:"tch-"+id,title:sc.teacher,type:t("sr_teacher"),sub:sc.name+(sc.teacherMobile?" · "+sc.teacherMobile:"")})});
+ D.teacherReqs.forEach(x=>{if(m(x.name)||m(x.mobile))out.push({k:"tq-"+x.id,title:x.name,type:t("sr_teacher"),sub:D.schools[x.school].name+" · "+x.mobile})});
+ D.funderReqs.forEach(x=>{if(m(x.name)||m(x.contact)||m(x.mobile))out.push({k:"fq-"+x.id,title:x.name,type:t("sr_funder"),sub:x.contact+" · "+x.mobile})});
+ [...new Set(D.programmes.map(p=>p.funder))].forEach(fn=>{if(m(fn))out.push({k:"fn-"+fn,title:fn,type:t("sr_funder"),sub:D.programmes.filter(p=>p.funder===fn).map(p=>p.name).join(", ")})});
+ if(!out.length)return `<p class="muted">${t("sr_none")}</p>`;
+ return out.slice(0,6).map(r=>{const ns=D.notes[r.k]||[],kid=r.k.replace(/[^a-zA-Z0-9_-]/g,"_");return `<div class="card stack" style="gap:8px;background:var(--paper)"><div class="row between"><b>${esc(r.title)}</b><span class="pill plain">${r.type}</span></div><p class="small muted">${esc(r.sub)}</p>
+  ${ns.map(n=>`<div class="msg"><p>${esc(n.text)}</p><span class="small muted">${esc(n.by)} · ${n.at}</span></div>`).join("")}
+  <div class="field"><label for="nt-${kid}" class="small">${t("nt_add")}</label><textarea id="nt-${kid}" rows="2" placeholder="${t("nt_ph")}"></textarea></div><div><button class="btn quiet" data-act="noteadd" data-k="${esc(r.k)}" data-kid="${kid}">${t("nt_add")}</button></div></div>`}).join("")}
+function vTeam(){
+ const ADM=!S.acct.team||S.acct.team.arole!=="helper",only=`<p class="small muted">${t("a_admin_only")}</p>`;
+ const contact=(name,mob)=>`<span class="mono">${esc(mob||"")}</span> <span class="muted">· ${esc(name||"")}</span>`;
+ const fl=S.tfilter||"all",vis=k=>{const a=D.assign[k];return fl==="all"||(fl==="mine"?a===teamMe():!a)};
+ const asg=k=>{const sk=k.replace(/[^a-zA-Z0-9_-]/g,"_");return `<div class="asg"><label class="small muted" for="asg-${sk}">${t("asg_label")}</label><select id="asg-${sk}" class="asgsel" data-k="${esc(k)}"><option value="">${t("asg_none")}</option>${members().map(n=>`<option ${D.assign[k]===n?"selected":""}>${esc(n)}</option>`).join("")}</select></div>`};
+ const disputed=D.apps.filter(a=>a.pay&&a.pay.status==="disputed"&&vis("pay-"+a.id));
+ const late=D.apps.filter(a=>a.stage==="verify"&&(a.waiting||0)>=3&&vis("chk-"+a.id)).sort((a,b)=>b.waiting-a.waiting);
+ const newSchools=Object.entries(D.schools).filter(([id,x])=>x.pending&&vis("sch-"+id));
+ const funders=D.funderReqs.filter(f=>f.status==="pending"&&vis("fun-"+f.id));
+ const tr=D.teacherReqs.filter(x=>x.status==="pending"&&vis("tea-"+x.id));
+ const checks=computeChecks().filter(c=>vis(c.k));
+ const head=(k,n)=>`<h2 class="row" style="gap:10px;flex-wrap:nowrap;align-items:center;justify-content:space-between"><span style="min-width:0">${t(k)}</span><span class="pill ${n?"warn":"good"}" style="flex:none">${n}</span></h2>`;
+ const empty=`<p class="muted">${t("a_alldone")}</p>`;
+ const award=D.apps.filter(a=>a.stage==="awarded"),sum=l=>l.reduce((x,a)=>x+prog(a.p).amount,0);
+ const kpi=[[Object.values(D.schools).filter(x=>!x.pending).length,"a_schools"],[Object.keys(D.students).length,"a_students"],[fmt(sum(award)),"a_awarded_amt"],[fmt(sum(award.filter(a=>a.pay&&a.pay.status==="confirmed"))),"a_confirmed_amt"]];
+ const me=S.acct.team,rows=[...(me?[{name:me.name,role:me.arole,you:1}]:[]),...D.invites];
+ return `<div class="card stack"><div class="field"><label for="sr-q">${t("sr_label")}</label><input type="search" id="sr-q" value="${esc(S.q||"")}" placeholder="${t("sr_hint")}" autocomplete="off"></div><div id="sr-res" class="stack">${searchRes()}</div></div>
+ <div class="actions"><button class="btn ghost" data-act="nav" data-to="teams-assist">${t("as_title")}</button><button class="btn quiet" data-act="nav" data-to="teams-messages">${t("ms_title")}</button></div>
+ <div class="stack" style="gap:6px"><span class="small muted">${t("asg_show")}</span><div class="chips">${[["all","asg_all"],["mine","asg_mine"],["un","asg_un"]].map(([k,l])=>`<button class="chip" data-act="tfilter" data-f="${k}" aria-pressed="${fl===k}">${t(l)}</button>`).join("")}</div></div>
+ <section class="stack">${head("a_money",disputed.length)}<p class="muted">${t("a_money_help")}</p>
+ ${disputed.length?disputed.map(a=>{const s=stu(a.s),p=prog(a.p);return `<div class="card stack"><div class="row between"><h3>${esc(s.name)}</h3><b class="num">${fmt(p.amount)}</b></div>
+  <dl class="kv"><dt>${t("w_funder")}</dt><dd>${esc(p.funder)}</dd><dt>${t("f_utr")}</dt><dd class="mono">${esc(a.pay.ref)} · ${a.pay.date}</dd><dt>${t("a_parent")}</dt><dd>${contact(s.parent,s.mobile)}</dd></dl>${asg("pay-"+a.id)}
+  <div class="actions"><button class="btn good" data-act="tmresolved" data-id="${a.id}">${t("a_resolved")}</button><button class="btn quiet" data-act="tmrepay" data-id="${a.id}">${t("a_repay")}</button></div></div>`}).join(""):empty}</section>
+ <section class="stack">${head("a_checks",late.length)}<p class="muted">${t("a_checks_help")}</p>
+ ${late.length?late.map(a=>{const s=stu(a.s),sc=D.schools[s.school],over=a.waiting>=7;return `<div class="card stack"><div class="row between"><h3>${esc(s.name)}</h3><span class="pill ${over?"bad":"warn"}">${t("a_days",{n:a.waiting})}</span></div>
+  <dl class="kv"><dt>${t("pf_school")}</dt><dd>${esc(sc.name)}</dd><dt>${t("a_teacher")}</dt><dd>${esc(sc.teacher||"")}</dd><dt>${t("rv_scholarship")}</dt><dd>${esc(prog(a.p).name)}</dd></dl>${asg("chk-"+a.id)}
+  <div class="actions">${a.reminded?`<span class="pill plain">${CK}${t("a_remindsent")}</span>`:`<button class="btn" data-act="tmremind" data-id="${a.id}">${t("a_remind",{p:esc(sc.teacher)})}</button>`}
+  ${over?(a.escalated?`<span class="pill plain">${CK}${t("a_principalcalled")}</span>`:`<button class="btn quiet" data-act="tmescalate" data-id="${a.id}">${t("a_escalate")}</button>`):""}</div></div>`}).join(""):empty}</section>
+ <section class="stack">${head("ck_title",checks.length)}<p class="muted">${t("ck_help")}</p>
+ ${checks.length?checks.map(c=>`<div class="card stack"><p>${c.txt}</p>${asg(c.k)}<div><button class="btn quiet" data-act="ckdone" data-k="${c.k}">${CK}${t("ck_done")}</button></div></div>`).join(""):`<p class="muted">${t("ck_none")}</p>`}</section>
+ <section class="stack">${head("a_newschools",newSchools.length)}<p class="muted">${t("a_newschools_help")}</p>
+ ${newSchools.length?newSchools.map(([id,x])=>`<div class="card stack"><div class="row between"><h3>${esc(x.name)}</h3>${x.asked?`<span class="pill warn">${t("a_asked",{n:x.asked})}</span>`:""}</div>
+  <p class="muted">${esc(distName(x.district))}, ${t(x.state)}${x.udise?` · UDISE <span class="mono">${esc(x.udise)}</span>`:""}</p>${asg("sch-"+id)}
+  ${S.schoolOpen===id?`<form class="stack" data-form="school" data-id="${id}" novalidate><div class="grid2"><div class="field"><label for="ts-name-${id}">${t("a_teacher_name")}</label><input type="text" id="ts-name-${id}"></div><div class="field"><label for="ts-mob-${id}">${t("a_teacher_mobile")}</label><input type="tel" id="ts-mob-${id}" inputmode="numeric" maxlength="10"></div></div><p class="err" id="ts-err-${id}" hidden></p><div class="actions"><button class="btn" type="submit">${t("a_switchon")}</button><button class="btn quiet" type="button" data-act="tmschoolcancel">${t("cancel")}</button></div></form>`
+  :ADM?`<div><button class="btn" data-act="tmschool" data-id="${id}">${t("a_switchon")}</button></div>`:only}</div>`).join(""):empty}</section>
+ <section class="stack">${head("a_funders",funders.length)}<p class="muted">${t("a_funders_help")}</p>
+ ${funders.length?funders.map(f=>`<div class="card stack"><div class="row between"><h3>${esc(f.name)}</h3><span class="pill plain">${esc(f.type)}</span></div>
+  <p class="muted">${esc(f.place)}${f.amount?` · ${t("a_plans",{a:fmt(f.amount)})}`:""}</p>
+  <dl class="kv"><dt>${t("a_contact")}</dt><dd>${contact(f.contact,f.mobile)}</dd><dt>${t("a_has")}</dt><dd>${f.has.map(esc).join(", ")}</dd>${f.missing.length?`<dt>${t("a_missing")}</dt><dd style="color:var(--bad)">${f.missing.map(esc).join(", ")}</dd>`:""}</dl>${asg("fun-"+f.id)}
+  <div class="actions">${f.missing.length?(f.asked?`<span class="pill plain">${CK}${t("a_docs_asked")}</span>`:`<button class="btn" data-act="tmaskdocs" data-id="${f.id}">${t("a_askdocs")}</button>`):(ADM?`<button class="btn good" data-act="tmapprove" data-id="${f.id}">${t("a_approve")}</button>`:only)}</div></div>`).join(""):empty}</section>
+ <section class="stack">${head("a_teachers",tr.length)}<p class="muted">${t("a_teachers_help")}</p>
+ ${tr.length?tr.map(x=>`<div class="card stack"><div class="row between"><h3>${esc(x.name)}</h3><span class="pill plain">${t("ac_tr_"+x.trole)}</span></div>
+  <dl class="kv"><dt>${t("pf_school")}</dt><dd>${esc(D.schools[x.school].name)}${D.schools[x.school].pending?` <span class="pill warn">${t("a_newtag")}</span>`:""}</dd><dt>${t("a_contact")}</dt><dd><span class="mono">${esc(x.mobile)}</span></dd></dl>${asg("tea-"+x.id)}
+  ${ADM?`<div><button class="btn good" data-act="tmteacher" data-id="${x.id}">${t("a_approve")}</button></div>`:only}</div>`).join(""):empty}</section>
+ <section class="stack"><h2>${t("a_members")}</h2><div class="card stack">${rows.map(m=>`<div class="row between" style="gap:8px"><span><b>${esc(m.name)}</b> <span class="small muted">· ${t(m.role==="helper"?"ac_ar_helper_s":"ac_ar_admin_s")}</span></span><span class="small ${m.you?"":"muted"}">${m.you?t("a_you"):t("a_inv_pending",{c:`<span class="mono">${m.code}</span>`})}</span></div>`).join("")}</div>
+ ${ADM?`<details class="more"><summary>${t("a_invite")}</summary><form class="stack" data-form="invite" novalidate style="padding:8px 0 12px"><div class="grid2"><div class="field"><label for="iv-name">${t("iv_name")}</label><input type="text" id="iv-name"></div><div class="field"><label for="iv-mob">${t("ac_mobile")}</label><input type="tel" id="iv-mob" inputmode="numeric" maxlength="10"></div></div>
+ <fieldset><span class="legend">${t("iv_role")}</span><div class="choices"><label class="choice"><input type="radio" name="iv-role" value="helper" checked> ${t("ac_ar_helper_s")}</label><label class="choice"><input type="radio" name="iv-role" value="admin"> ${t("ac_ar_admin_s")}</label></div></fieldset>
+ <p class="err" id="iv-err" hidden></p><div><button class="btn" type="submit">${t("a_send_invite")}</button></div></form></details>`:""}</section>
+ <details class="more"><summary>${t("a_overview")}</summary><div class="funnel" style="padding:8px 0 14px">${kpi.map(([v,k])=>`<div class="fstep"><b>${v}</b><span>${t(k)}</span></div>`).join("")}</div></details>`;
+}
+/* ---------- REVIEWER ---------- */
+function revProgs(){const a=S.acct.reviewer,all=D.programmes.map(p=>p.id);if(!a||a.sample)return all;const c=(a.code||"").trim().toUpperCase();const m=D.programmes.filter(p=>(D.revs[p.id]||[]).some(r=>r.code===c)).map(p=>p.id);return m.length?m:all}
+function rvName(a){return S.blind?t("rv_applicant",{n:"#"+(100+D.apps.indexOf(a))}):esc(stu(a.s).name)}
+function vRevList(){const ps=revProgs(),list=D.apps.filter(a=>a.stage==="review"&&ps.includes(a.p)),mine=a=>a.scores.some(x=>x.by===ME_REVIEWER);
+ return `<section class="stack"><h2>${t("rv_assigned")} <span class="pill">${list.filter(a=>!mine(a)).length}</span></h2><label class="choice"><input type="checkbox" id="rv-blind" ${S.blind?"checked":""}> ${t("rv_hide")}</label>
+ ${list.length?list.map(a=>`<button class="pcard" data-act="nav" data-to="reviewers-${a.id}"><span class="pc"><b>${rvName(a)}</b><span class="small muted">${esc(prog(a.p).name)}</span>${mine(a)?`<span class="row"><span class="pill good">${CK}${t("rv_scored")}</span></span>`:""}</span><span class="darrow">${ARROW}</span></button>`).join(""):`<p class="muted">${t("rv_none")}</p>`}</section>`}
+function vRevDetail(a){const p=prog(a.p),s=stu(a.s),sc=D.schools[s.school],my=a.scores.find(x=>x.by===ME_REVIEWER),rub=T.rub[LI[S.lang]],rec=T.rec[LI[S.lang]],ver=a.ver||{by:"",rec:3,note:""};
+ return `<form class="card stack" data-form="score" data-id="${a.id}" novalidate>
+  ${S.blind?"":`<p class="muted">${esc(sc.name)} · ${distName(sc.district)}</p>`}
+  <div class="row"><span class="okline">${CK}${t("f_checkedBy",{p:esc(ver.by)})}</span>${a.renewal?`<span class="pill">${t("rn_tag")}</span>`:""}</div>
+  <dl class="kv"><dt>${t("c_class")}</dt><dd>${s.reg.cls}</dd><dt>${t("t_marks")}</dt><dd>${s.reg.marks}%</dd><dt>${t("rv_income")}</dt><dd>${fmt(s.income)}</dd></dl>
+  <div class="stack" style="gap:6px"><h3>${t("rv_teacher")}</h3><p><b>${ver.rec}/5 · ${rec[ver.rec-1]}</b>${ver.note?` · ${esc(ver.note)}`:""}</p></div>
+  <div class="stack" style="gap:6px"><h3>${t("rv_answer")}</h3><p class="small muted">${esc(p.question)}</p><div class="essay">${esc(a.essay)}</div></div><hr>
+  <h3>${t("rv_give")}</h3>
+  ${rub.map((r,i)=>`<fieldset><span class="legend">${r} <span class="muted small">(${[30,30,25,15][i]}%)</span></span><div class="rate r5">${[1,2,3,4,5].map(v=>`<label><input type="radio" name="sc${i}" value="${v}" ${my&&my.s[i]===v?"checked":""}><b>${v}</b></label>`).join("")}</div></fieldset>`).join("")}
+  <p><b>${t("rv_total")}: <span id="rv-total" class="num">${my?total(p,my.s):"–"}</span>/100</b></p>
+  ${a.scores.filter(x=>x.by!==ME_REVIEWER).length?`<p class="small muted">${t("rv_others")}: ${a.scores.filter(x=>x.by!==ME_REVIEWER).map(x=>total(p,x.s)+"/100").join(", ")}</p>`:""}
+  <p class="err" id="rv-err" hidden></p>
+  <div><button class="btn" type="submit">${t("rv_save")}</button></div></form>`}
+
+/* ---------- events ---------- */
+document.addEventListener("click",e=>{
+ if(S.langMenu&&!e.target.closest(".langwrap")){S.langMenu=false;shell()}
+ const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.lang){S.lang=b.dataset.lang;S.langChosen=true;S.langMenu=false;try{localStorage.setItem("setu-lang",S.lang)}catch(_){}render();if(b.closest("#langMenu"))document.getElementById("langBtn").focus();return}
+ if(b.dataset.role){go(b.dataset.role);return}
+ const id=b.dataset.id,act=b.dataset.act;if(!act)return;
+ const A=()=>D.apps.find(x=>x.id===id);
+ switch(act){
+  case"home":back("home");return;
+  case"nav":nav(b.dataset.to);return;
+  case"speak":speak();return;
+  case"asdone":S.assistKid=null;back(S.role==="team"?"teams":"teachers");return;
+  case"asnext":S.assistKid=null;S.pf={step:1,data:asPrefill()};window.scrollTo({top:0});break;
+  case"siopen":S.si[b.dataset.sc]={stage:"mobile"};break;
+  case"siclose":delete S.si[b.dataset.sc];break;
+  case"sisend":{const m=(document.getElementById("si-mob").value||"").trim();if(!/^[6-9]\d{9}$/.test(m)){showE("si-err",t("pf_err_mobile"));return}S.si[b.dataset.sc]={stage:"otp",mobile:m};break}
+  case"sigo":{const sc=b.dataset.sc,st=S.si[sc],o=(document.getElementById("si-otp").value||"").trim();if(!/^\d{6}$/.test(o)){showE("si-err",t("pf_err_otp"));return}
+   const srv=srvGet();
+   if(sc==="student"){const l=(srv.students||{})[st.mobile];if(!l||!l.length){showE("si-err",t("si_none",{m:st.mobile}));return}
+    l.forEach(k=>{D.students[k.id]=k.s;if(k.school)D.schools[k.s.school]=k.school;if(!S.kids.includes(k.id))S.kids.push(k.id)});S.me=l[0].id;S.pf={step:1,data:{}};S.welcome=false;delete S.si[sc];store();toast(t("si_ok"));break}
+   const a=((srv.accts||{})[sc]||{})[st.mobile]||(SAMPLE[sc]&&SAMPLE[sc].mobile===st.mobile?{...SAMPLE[sc]}:null);
+   if(!a){showE("si-err",t("si_none",{m:st.mobile}));return}
+   S.acct[sc]=a;delete S.ab[sc];saveDraft2(sc);delete S.si[sc];applyAcct(sc);saveAcct(sc);toast(t("si_ok"));break}
+  case"ivopen":S.ivOpen=id;S.ivRec=null;break;
+  case"ivrec":S.ivRec=id;S.ivOpen=null;break;
+  case"ivcancel":S.ivOpen=S.ivRec=null;break;
+  case"rnmarks":A().rnMarks=true;break;
+  case"rnsend":{const a=A();if(!a.rnMarks||!a.rnFee){showE("rn-err-"+id,t("rn_err"));return}const s=stu(a.s);D.apps.push({id:newAppId(),p:a.p,s:a.s,stage:"verify",renewal:true,renewalOf:a.id,essay:"("+t("rn_tag")+")",ver:null,scores:[],incomeDoc:true});pushMsg(a.s,"m_applied",{n:s.name.split(" ")[0],p:prog(a.p).name});toast(t("rn_sent"));break}
+  case"ntskip":A().noteSkip=true;break;
+  case"ntsend":{const a=A(),v=(document.getElementById("nt-f-"+id).value||"").trim();if(!v){a.noteSkip=true;break}a.note=v;toast(t("nt_sent"));break}
+  case"tfeesyes":A().pay.status="confirmed";toast(t("t_fees_ok"));break;
+  case"tfeesno":A().pay.status="disputed";toast(t("s_reported"));break;
+  case"ckdone":D.checksDone[b.dataset.k]=true;break;
+  case"tfilter":S.tfilter=b.dataset.f;break;
+  case"wback":saveDraft();D.draft._step=Math.max(1,(D.draft._step||1)-1);window.scrollTo({top:0});break;
+  case"noteadd":{const ta=document.getElementById("nt-"+b.dataset.kid),v=(ta&&ta.value||"").trim();if(!v)return;const k=b.dataset.k;(D.notes[k]=D.notes[k]||[]).push({text:v,by:teamMe()||t("door_team"),at:nowLabel()});toast(t("nt_saved"));document.getElementById("sr-res").innerHTML=searchRes();return}
+  case"rpcopy":{const p=prog(id),aw=D.apps.filter(a=>a.p===p.id&&a.stage==="awarded");
+   const rows=[[t("c_student"),t("c_district"),t("pf_gender"),t("c_class"),t("w_amount"),t("c_status"),t("f_utr"),t("rp_title")]].concat(aw.map(a=>{const s=stu(a.s);return [s.name,distName(s.district||D.schools[s.school].district),s.g==="F"?t("g_F"):t("g_M"),s.cls,p.amount,t("pay_"+a.pay.status+(p.payee==="school"&&a.pay.status!=="due"?"_s":"")),a.pay.ref||"",a.note||""]}));
+   const tsv=rows.map(r=>r.map(x=>String(x).replace(/[\t\n]/g," ")).join("\t")).join("\n");
+   try{navigator.clipboard.writeText(tsv).then(()=>toast(t("rp_copied")),()=>toast(t("rp_copyfail")))}catch(_){toast(t("rp_copyfail"))}return}
+  case"back":back(b.dataset.to);return;
+  case"langmenu":S.langMenu=!S.langMenu;shell();if(S.langMenu)document.querySelector("#langMenu button[aria-current=true]").focus();return;
+  case"size":S.size=S.size%3+1;try{localStorage.setItem("setu-size",S.size)}catch(_){}break;
+  case"pfback":savePf();S.pf.step--;window.scrollTo({top:0});break;
+  case"pfexample":savePf();Object.assign(S.pf.data,{name:"Priya Kumari",cls:10,g:"F",state:"Bihar",district:"Gaya",schoolName:"Govt. High School, Bodh Gaya",udise:"",school:"s1",marks:"88",income:100000,parent:"Mahesh Prasad",mobile:"9876543210"});break;
+  case"pfsave":savePf();S.welcome=false;store();toast(t("pf_savedLater",{n:S.pf.step}));break;
+  case"pfforget":S.confirmForget=true;break;
+  case"pfforgetno":S.confirmForget=false;break;
+  case"pfforgetyes":forget();S.kids.forEach(id=>{const k=D.students[id];if(k&&k.school.startsWith("new"))delete D.schools[k.school];delete D.students[id]});D.apps=D.apps.filter(a=>!S.kids.includes(a.s));S.kids=[];S.adding=false;S.me=null;S.pfEdit=false;S.welcome=false;S.pf={step:1,data:{}};S.confirmForget=false;toast(t("pf_forgot"));break;
+  case"pfotp":S.pf.otpSent=true;break;
+  case"pfsibconsent":S.pf.data.consent=true;break;
+  case"kidpick":S.me=id;S.sview="home";store();window.scrollTo({top:0});break;
+  case"addkid":{const m=stu(S.me);S.adding=true;S.pfEdit=false;S.welcome=false;S.pf={step:1,data:{state:m.state,district:m.district,schoolName:D.schools[m.school].name,udise:D.schools[m.school].udise||"",school:m.school,income:m.income,parent:m.parent,mobile:m.mobile}};window.scrollTo({top:0});break}
+  case"cancelkid":S.adding=false;S.pf={step:1,data:{}};store();break;
+  case"tmresolved":{const a=A();a.pay.status="confirmed";a.pay.byTeam=true;toast(t("a_resolved_t"));break}
+  case"tmrepay":{const a=A();a.pay={status:"due"};toast(t("a_repay_t"));break}
+  case"tmremind":{const a=A();a.reminded=true;toast(t("a_reminded",{p:D.schools[stu(a.s).school].teacher}));break}
+  case"tmescalate":{A().escalated=true;toast(t("a_escalated"));break}
+  case"tmapprove":{const f=D.funderReqs.find(x=>x.id===id);f.status="approved";if(f.me)approveAcct("funder");toast(t("a_approved"));break}
+  case"tmteacher":{const q=D.teacherReqs.find(x=>x.id===id);q.status="approved";const sc=D.schools[q.school];if(sc.pending){sc.pending=false;sc.teacher=q.name}if(id==="tme")approveAcct("teacher");toast(t("a_t_approved",{n:q.name}));break}
+  case"acback":readAcct(b.dataset.r);S.ab[b.dataset.r].step--;window.scrollTo({top:0});break;
+  case"acotp":readAcct(b.dataset.r);{const d=S.ab[b.dataset.r].data;if(!/^[6-9]\d{9}$/.test(d.mobile||"")){const er=document.getElementById("ac-err");er.textContent=t("pf_err_mobile");er.hidden=false;return}}S.ab[b.dataset.r].otpSent=true;break;
+  case"acverify":{readAcct(b.dataset.r);const o=(document.getElementById("ac-otpin").value||"").trim();if(!/^\d{6}$/.test(o)){const er=document.getElementById("ac-err");er.textContent=t("pf_err_otp");er.hidden=false;return}S.ab[b.dataset.r].data.verified=1;saveDraft2(b.dataset.r);break}
+  case"acsample":{const r=b.dataset.r;S.acct[r]={...SAMPLE[r]};delete S.ab[r];saveDraft2(r);applyAcct(r);saveAcct(r);toast(t("ac_created"));window.scrollTo({top:0});break}
+  case"acedit":{const r=b.dataset.r;S.ab[r]={step:1,data:{...S.acct[r]},edit:true};window.scrollTo({top:0});break}
+  case"accancel":delete S.ab[b.dataset.r];break;
+  case"acout":S.confirmOut=b.dataset.r;break;
+  case"acoutno":S.confirmOut=null;break;
+  case"acoutyes":{const r=b.dataset.r;delete S.acct[r];delete S.ab[r];saveAcct(r);saveDraft2(r);S.confirmOut=null;
+   if(r==="teacher"){D.teacherReqs=D.teacherReqs.filter(x=>x.id!=="tme");if(D.schools.tsch&&D.schools.tsch.pending)delete D.schools.tsch}
+   if(r==="funder")D.funderReqs=D.funderReqs.filter(x=>!x.me);toast(t("ac_signedout"));window.scrollTo({top:0});break}
+  case"acapprove":approveAcct(b.dataset.r);toast(t("ac_approved_t"));break;
+  case"tmaskdocs":{const f=D.funderReqs.find(x=>x.id===id);f.asked=true;toast(t("a_asked_docs",{d:f.missing.join(", ")}));break}
+  case"tmschool":S.schoolOpen=id;break;
+  case"tmschoolcancel":S.schoolOpen=null;break;
+  case"pfverify":{const o=(document.getElementById("pf-otp").value||"").trim();if(!/^\d{6}$/.test(o)){const er=document.getElementById("pf-err");er.textContent=t("pf_err_otp");er.hidden=false;return}S.pf.data.consent=true;break}
+  case"pfdigi":S.pf.data.marksheet="digilocker";break;
+  case"pfedit":{const m=stu(S.me);S.pf={step:1,data:{...m,schoolName:D.schools[m.school].name,udise:D.schools[m.school].udise||"",consent:true}};S.pfEdit=true;window.scrollTo({top:0});break}
+  case"reset":srvSet({});S.si={};S.assistMode=false;S.assistKid=null;S.tfilter="all";S.q="";S.ivOpen=S.ivRec=null;["teacher","funder","team","reviewer"].forEach(r=>{lsSet("setu-acct-"+r,null);lsSet("setu-draft-"+r,null)});S.acct={};S.ab={};S.confirmOut=null;forget();S.kids=[];S.adding=false;S.schoolOpen=null;S.welcome=false;S.confirmForget=false;seed();S.me=null;S.pfEdit=false;S.pf={step:1,data:{}};S.sview="home";S.wizard=false;S.payOpen=null;S.flagOpen=null;S.rvSel=null;break;
+  case"fprog":nav("funders-"+id);return;
+  case"wizard":nav("funders-new");return;
+  case"wizcancel":back("funders");return;
+  case"award":{const a=A(),s=stu(a.s),p=prog(a.p);a.stage="awarded";a.pay={status:"due"};pushMsg(a.s,"m_awarded",{n:s.name.split(" ")[0],p:p.name,a:fmt(p.amount)});if((p.payee||"family")!=="school"&&!(a.bank&&a.bank.ok))pushMsg(a.s,"m_bank",{});toast(t("f_awarded_t"));break}
+  case"waitlist":A().stage="waitlist";break;
+  case"payopen":S.payOpen=id;break;
+  case"paycancel":S.payOpen=null;break;
+  case"sapply":nav("students-apply-"+id);return;
+  case"sback":back("students");return;
+  case"sconfirm":A().pay.status="confirmed";toast(t("s_thanks"));break;
+  case"sdispute":A().pay.status="disputed";toast(t("s_reported"));break;
+  case"sfix":{const a=A(),s=stu(a.s);s.marks=s.reg.marks;s.cls=s.reg.cls;a.stage="verify";a.flag=null;toast(t("s_fixed"));break}
+  case"tflag":S.flagOpen=id;break;
+  case"tflagcancel":S.flagOpen=null;break;
+  case"tflagsend":{const note=document.getElementById("fl-"+id).value.trim();if(!note){const er=document.getElementById("ferr-"+id);er.textContent=t("t_flagErr");er.hidden=false;return}
+   const a=A(),s=stu(a.s);a.stage="flagged";a.flag=note;S.flagOpen=null;pushMsg(a.s,"m_mismatch",{s:D.schools[s.school].name,n:s.name.split(" ")[0],p:prog(a.p).name});toast(t("t_flagged"));break}
+  case"tnom":{const p=prog(b.dataset.p);D.apps.push({id:newAppId(),p:p.id,s:b.dataset.s,stage:"review",nominated:true,essay:"(Nominated by teacher)",ver:{by:meTeacher(),rec:4,note:""},scores:[]});toast(t("t_nomDone"));break}
+  case"rvsel":S.rvSel=id;break;
+  default:return;
+ }
+ render();
+});
+document.addEventListener("change",e=>{
+ if(e.target.type==="file"&&e.target.files.length){const nmEl=document.getElementById(e.target.id+"-name"),fn=e.target.files[0].name;if(nmEl)nmEl.textContent=t("fb_added",{f:fn});
+  if(e.target.id==="doc-income"){const s=stu(S.me);s.docs=s.docs||{};s.docs.income=fn;store();toast(t("doc_saved"));return render()}
+  if(e.target.id.startsWith("rn-fee-")){const a=D.apps.find(x=>x.id===e.target.id.slice(7));if(a){a.rnFee=fn;return render()}}}
+ if(e.target.classList.contains("asgsel")){const v=e.target.value,k=e.target.dataset.k;if(v)D.assign[k]=v;else delete D.assign[k];toast(t("asg_saved"));return render()}
+ const af=e.target.closest('form[data-form="acct"]');
+ if(af){const r=af.dataset.r;readAcct(r);
+  if(e.target.type==="file"&&e.target.files.length){S.ab[r].data[e.target.dataset.k]=e.target.files[0].name;saveDraft2(r);return render()}
+  const fd=visF(r,S.ab[r].step,S.ab[r].data).find(x=>"ac-"+x.k===e.target.name);if(fd&&fd.rer)return render()}
+ if(e.target.closest('form[data-form="profile"]')){savePf();
+  if(e.target.id==="pf-upload"&&e.target.files.length){S.pf.data.marksheet="upload";return render()}
+  if(e.target.name==="pf-state")return render();
+}
+ if(e.target.id==="rv-blind"){S.blind=e.target.checked;render()}
+ const f=e.target.closest('form[data-form="score"]');
+ if(f&&e.target.name&&e.target.name.startsWith("sc")){const v=[0,1,2,3].map(i=>+(f.querySelector(`input[name=sc${i}]:checked`)?.value||0));document.getElementById("rv-total").textContent=v.every(x=>x)?total(null,v):"–"}
+});
+document.addEventListener("input",e=>{
+ if(e.target.id==="sr-q"){S.q=e.target.value;document.getElementById("sr-res").innerHTML=searchRes();return}
+ const af=e.target.closest('form[data-form="acct"]');
+ if(af){readAcct(af.dataset.r);if(e.target.id==="ac-schoolName"||e.target.id==="ac-udise"){const m=document.getElementById("ac-match");if(m)m.innerHTML=acMatch(S.ab[af.dataset.r].data)}}
+ if(e.target.id==="ap-essay"){const id=e.target.closest("form").dataset.id;(D.draft["ap-"+id]=D.draft["ap-"+id]||{}).essay=e.target.value;document.getElementById("ap-wc").textContent=t("s_words",{n:wc(e.target.value)})}
+ if(e.target.closest('form[data-form="wizard"]'))saveDraft();
+ if(e.target.closest('form[data-form="profile"]')){savePf();if(e.target.id==="pf-schoolname"||e.target.id==="pf-udise"){const m=document.getElementById("pf-match");if(m)m.innerHTML=matchNote(S.pf.data)}}
+});
+function saveDraft(){const f=document.querySelector('form[data-form="wizard"]');if(!f)return;const d=D.draft,g=id=>{const e=f.querySelector("#"+id);return e?e.value:undefined};
+ const sv=(k,id,num)=>{const v=g(id);if(v!==undefined)d[k]=num?+v:v};
+ sv("name","w-name");sv("funder","w-funder");sv("amount","w-amount",1);sv("seats","w-seats",1);sv("deadline","w-deadline");sv("income","w-income",1);sv("marks","w-marks",1);sv("q","w-q");
+ if(f.querySelector("input[name=cls]"))d.cls=[...f.querySelectorAll("input[name=cls]:checked")].map(x=>+x.value);
+ if(f.querySelector("input[name=st]"))d.st=[...f.querySelectorAll("input[name=st]:checked")].map(x=>x.value);
+ if(f.querySelector("input[name=girls]"))d.girls=!!f.querySelector("input[name=girls]:checked");
+ if(f.querySelector("input[name=renew]"))d.renew=!!f.querySelector("input[name=renew]:checked");
+ ["reach","mode","payee"].forEach(k=>{const e=f.querySelector(`input[name=${k}]:checked`);if(e)d[k]=e.value})}
+document.addEventListener("submit",e=>{
+ const f=e.target;e.preventDefault();const kind=f.dataset.form,id=f.dataset.id;
+ const showErr=(elId,msg)=>{const el=document.getElementById(elId);el.textContent=msg;el.hidden=false;el.scrollIntoView({block:"nearest"})};
+ if(kind==="acct"){const r=f.dataset.r;readAcct(r);const ab=S.ab[r],d=ab.data,n=SPEC[r].length,miss=[];
+  for(const x of visF(r,ab.step,d)){if(!x.req)continue;const v=d[x.k];
+   if(x.type==="otp"){if(!d.verified)return showErr("ac-err",t("ac_err_otp"));continue}
+   if(x.type==="tel"){if(!/^[6-9]\d{9}$/.test(v||""))return showErr("ac-err",t("pf_err_mobile"));continue}
+   if(x.k==="code"){if(!/^[A-Za-z0-9]{6}$/.test((v||"").trim()))return showErr("ac-err",t("ac_err_code"));continue}
+   if(Array.isArray(v)?!v.length:!(v&&String(v).trim()))miss.push(t(x.label))}
+  if(miss.length)return showErr("ac-err",t("w_err")+" "+miss.join(", "));
+  if(ab.step<n){ab.step++;saveDraft2(r);render();window.scrollTo({top:0});return}
+  const wasEdit=ab.edit;delete d.otpSent;
+  if(wasEdit){const keep=S.acct[r];S.acct[r]={...keep,...d};if(r==="teacher")delete S.acct[r].school}else S.acct[r]={...d,status:r==="team"||r==="reviewer"?"active":"pending"};
+  delete S.ab[r];saveDraft2(r);applyAcct(r);saveAcct(r);toast(t(wasEdit?"ac_saved":"ac_created"));render();window.scrollTo({top:0});return}
+ if(kind==="invite"){const nm=document.getElementById("iv-name").value.trim(),mb=document.getElementById("iv-mob").value.trim();
+  if(!nm||!/^[6-9]\d{9}$/.test(mb))return showErr("iv-err",t("ac_err_invite"));
+  const A="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";let c="";for(let i=0;i<6;i++)c+=A[Math.floor(Math.random()*A.length)];
+  D.invites.push({name:nm,mobile:mb,role:f.querySelector('input[name="iv-role"]:checked').value,code:c});toast(t("a_invited",{n:nm,c}));return render()}
+ if(kind==="school"){const nm=document.getElementById("ts-name-"+id).value.trim(),mb=document.getElementById("ts-mob-"+id).value.trim();
+  if(!nm||!/^[6-9]\d{9}$/.test(mb))return showErr("ts-err-"+id,t("a_err_teacher"));
+  const sc=D.schools[id];sc.teacher=nm;sc.teacherMobile=mb;sc.pending=false;S.schoolOpen=null;
+  Object.values(D.students).forEach(x=>{if(x.school===id)x.reg=x.reg||{cls:x.cls,marks:x.marks}});
+  toast(t("a_switched",{s:sc.name,p:nm}));return render()}
+ if(kind==="profile"){savePf();const d=S.pf.data,st=S.pf.step,miss=[];
+  if(st===1){if(!(d.name||"").trim())miss.push(t("pf_name"));if(!d.cls)miss.push(t("pf_class"));if(!d.g)miss.push(t("pf_gender"));if(!d.state)miss.push(t("pf_state"));if(!(d.district||"").trim())miss.push(t("pf_district"));if(!(d.schoolName||"").trim())miss.push(t("pf_school_name"))}
+  if(st===2){const m=parseFloat(d.marks);if(isNaN(m)||m<0||m>100)return showErr("pf-err",t("pf_err_marks"));if(!d.income)miss.push(t("pf_income"));if(!(d.parent||"").trim())miss.push(t("pf_parent"));if(!/^[6-9]\d{9}$/.test(d.mobile||""))return showErr("pf-err",t("pf_err_mobile"))}
+  if(miss.length)return showErr("pf-err",t("w_err")+" "+miss.join(", "));
+  if(st===3){if(!d.consent)return showErr("pf-err",t("pf_err_consent"));if(!d.marksheet)return showErr("pf-err",t("pf_err_marksheet"))}
+  S.welcome=false;
+  if(st<3){S.pf.step++;store();render();window.scrollTo({top:0});return}
+  const kid=S.pfEdit?S.me:(S.assistMode?"as":"kid"+(S.kids.length+1))+"_"+Date.now().toString(36);
+  if(d.school==="new"){const nn=x=>(x||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+   const ex=Object.entries(D.schools).find(([i,x])=>x.pending&&nn(x.name)===nn(d.schoolName));
+   if(ex){d.school=ex[0];if(!S.pfEdit)ex[1].asked=(ex[1].asked||0)+1}
+   else{d.school="new_"+kid;D.schools[d.school]={name:d.schoolName.trim(),district:d.district.trim(),state:d.state,udise:(d.udise||"").replace(/\D/g,""),teacher:null,pending:true,asked:1}}}
+  const marks=Math.round(parseFloat(d.marks));
+  const prevDocs=S.pfEdit&&D.students[kid]?D.students[kid].docs:null;
+  D.students[kid]={name:d.name.trim(),g:d.g,cls:d.cls,school:d.school,state:d.state,district:d.district.trim(),income:d.income,marks,reg:{cls:d.cls,marks},parent:d.parent.trim(),mobile:d.mobile,marksheet:d.marksheet,docs:prevDocs||{marksheet:d.marksheet}};
+  if(!S.pfEdit)pushMsg(kid,"m_consent",{n:d.name.trim().split(" ")[0]});
+  if(S.assistMode){D.students[kid].assistedBy=helperName();S.assistKid=kid;S.pf={step:1,data:asPrefill()};toast(t("as_created",{n:d.name.trim().split(" ")[0]}));render();window.scrollTo({top:0});return}
+  const wasAdding=S.adding;if(!S.kids.includes(kid))S.kids.push(kid);S.me=kid;S.pfEdit=false;S.adding=false;S.pf={step:1,data:{}};store();
+  toast(wasAdding?t("k_added",{n:D.students[kid].name.split(" ")[0]}):t("pf_done"));render();window.scrollTo({top:0});return}
+ if(kind==="wizard"){saveDraft();const d=D.draft,st=d._step||1,miss=[];
+  if(st===1){if(!(d.name||"").trim())miss.push(t("w_name"));if(!(d.funder||"").trim())miss.push(t("w_funder"));if(!(d.amount>0))miss.push(t("w_amount"));if(!(d.seats>0))miss.push(t("w_seats"));if(!d.deadline)miss.push(t("w_deadline"))}
+  if(st===2){if(!d.cls.length)miss.push(t("w_classes"));if(!d.st.length)miss.push(t("w_states"))}
+  if(st===3&&!(d.q||"").trim())miss.push(t("w_question"));
+  if(miss.length)return showErr("w-err",t("w_err")+" "+miss.join(", "));
+  if(st<4){d._step=st+1;render();window.scrollTo({top:0});return}
+  const nid="p"+(D.programmes.length+1)+Date.now().toString(36).slice(-3);
+  D.programmes.push({id:nid,owner:S.acct.funder&&!S.acct.funder.sample?"me":undefined,live:!S.acct.funder||S.acct.funder.status==="active",name:d.name.trim(),funder:d.funder.trim(),amount:d.amount,seats:d.seats,classes:d.cls.slice().sort((a,b)=>a-b),states:d.st,maxIncome:d.income||1e9,minMarks:d.marks||0,girls:d.girls,reach:d.reach,mode:d.mode,payee:d.payee,renew:d.renew,
+   deadline:dlFmt(d.deadline),question:d.q.trim()});
+  D.draft={};toast(t("w_done"));S.replacing=true;location.replace("#funders-"+nid);return}
+ if(kind==="bank"){const a=D.apps.find(x=>x.id===id),s=stu(a.s),h=document.getElementById("bk-h-"+id).value.trim(),ac=document.getElementById("bk-a-"+id).value.replace(/\s/g,""),ifs=document.getElementById("bk-i-"+id).value.trim().toUpperCase();
+  if(!h||!/^\d{9,18}$/.test(ac)||!/^[A-Z]{4}0[A-Z0-9]{6}$/.test(ifs))return showErr("bk-err-"+id,t("bk_err"));
+  a.bank={holder:h,acct:"••••"+ac.slice(-4),ifsc:ifs,ok:nameMatch(h,[s.parent,s.name])};toast(t(a.bank.ok?"bk_ok_t":"bk_bad_t"));return render()}
+ if(kind==="ivinvite"){const a=D.apps.find(x=>x.id===id),s=stu(a.s),d=document.getElementById("iv-d-"+id).value,tm=document.getElementById("iv-t-"+id).value,m=f.querySelector(`input[name="iv-m-${id}"]:checked`);
+  if(!d||!tm||!m)return showErr("iv-err-"+id,t("iv_err"));
+  a.interview={date:d,dl:fmtD(d),time:tm,mode:m.value};S.ivOpen=null;pushMsg(a.s,"m_interview",{n:s.name.split(" ")[0],p:prog(a.p).name,d:fmtD(d),tm,mk:m.value});toast(t("iv_sent"));return render()}
+ if(kind==="ivrecord"){const a=D.apps.find(x=>x.id===id),v=f.querySelector(`input[name="ivs-${id}"]:checked`);if(!v)return showErr("ivr-err-"+id,t("iv_err2"));
+  a.interview.score=+v.value;a.interview.note=document.getElementById("ivn-"+id).value.trim();S.ivRec=null;toast(t("iv_saved"));return render()}
+ if(kind==="rvinvite"){const nm=document.getElementById("ri-name").value.trim(),mb=document.getElementById("ri-mob").value.trim();if(!nm||!/^[6-9]\d{9}$/.test(mb))return showErr("ri-err",t("ac_err_invite"));
+  const c=genCode();(D.revs[id]=D.revs[id]||[]).push({name:nm,code:c,mobile:mb});toast(t("rvi_sent",{n:nm,c}));return render()}
+ if(kind==="pay"){const ref=document.getElementById("ref-"+id).value.trim();if(ref.length<6)return showErr("perr-"+id,t("f_utr_err"));
+  const dt=new Date(document.getElementById("dt-"+id).value+"T00:00");const a=D.apps.find(x=>x.id===id);
+  a.pay={status:"paid",ref,date:isNaN(dt)?"":dt.toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"})};S.payOpen=null;{const s=stu(a.s),p=prog(a.p);if((p.payee||"family")==="school")pushMsg(a.s,"m_paidschool",{n:s.name.split(" ")[0],a:fmt(p.amount),s:D.schools[s.school].name});else pushMsg(a.s,"m_paid",{n:s.name.split(" ")[0],a:fmt(p.amount),r:ref})}toast(t("f_paid_t"));return render()}
+ if(kind==="apply"){const sid=S.assistMode&&S.assistKid?S.assistKid:S.me,s=stu(sid),essay=document.getElementById("ap-essay").value,n=wc(essay);
+  if(n<20)return showErr("ap-err",t("s_errAnswer"));if(n>150)return showErr("ap-err",t("s_errLong"));
+  const inc=document.getElementById("ap-income");if(!(s.docs&&s.docs.income)&&!inc.files.length)return showErr("ap-err",t("s_errIncome"));
+  if(!document.getElementById("ap-declare").checked)return showErr("ap-err",t("s_errDeclare"));
+  if(inc.files.length){s.docs=s.docs||{};s.docs.income=inc.files[0].name}
+  D.apps.push({id:newAppId(),p:id,s:sid,stage:"verify",essay:essay.trim(),ver:null,scores:[],incomeDoc:true,assisted:S.assistMode?helperName():undefined});delete D.draft["ap-"+id];
+  pushMsg(sid,"m_applied",{n:s.name.split(" ")[0],p:prog(id).name});store();
+  toast(t("s_submitted"));back(S.assistMode?(S.role==="team"?"teams":"teachers")+"-assist":"students");return}
+ if(kind==="verify"){const r=f.querySelector(`input[name=rec-${id}]:checked`);if(!r)return showErr("verr-"+id,t("t_recErr"));
+  const a=D.apps.find(x=>x.id===id),s=stu(a.s);a.ver={by:meTeacher(),rec:+r.value,note:document.getElementById("nt-"+id).value.trim()};
+  const rs=reasons(prog(a.p),s,true),nn=s.name.split(" ")[0],pn=prog(a.p).name;if(rs.length){a.stage="screened_out";a.reason=rs[0];pushMsg(a.s,"m_notelig",{n:nn,p:pn,rr:rs[0]});toast(t("t_screened")+" "+rtext(rs[0]))}else{a.stage="review";pushMsg(a.s,"m_checked",{s:D.schools[s.school].name,n:nn,p:pn});toast(t("t_verified"))}
+  return render()}
+ if(kind==="score"){const v=[0,1,2,3].map(i=>+(f.querySelector(`input[name=sc${i}]:checked`)?.value||0));if(!v.every(x=>x))return showErr("rv-err",t("rv_errAll"));
+  const a=D.apps.find(x=>x.id===id);a.scores=a.scores.filter(x=>x.by!==ME_REVIEWER);a.scores.push({by:ME_REVIEWER,s:v});
+  const ps=revProgs(),next=D.apps.find(x=>x.stage==="review"&&ps.includes(x.p)&&!x.scores.some(y=>y.by===ME_REVIEWER));toast(t("rv_done"));
+  if(next){S.replacing=true;location.replace("#reviewers-"+next.id)}else back("reviewers");return}
+});
+const HIST=[];
+function nav(h){location.hash=h}
+function back(h){if(HIST.length>1&&HIST[HIST.length-2]===h)history.back();else if(location.hash.replace("#","")!==h)location.hash=h;else route()}
+function go(r){const h=r==="home"?"home":r+"s";if(location.hash==="#"+h)route();else location.hash=h}
+function route(){const h=location.hash.replace("#","")||"home";
+ if(S.replacing){HIST[HIST.length-1]=h;S.replacing=false}
+ else if(HIST.length>1&&HIST[HIST.length-2]===h)HIST.pop();
+ else if(HIST[HIST.length-1]!==h)HIST.push(h);
+ if(S.speaking){try{speechSynthesis.cancel()}catch(_){}S.speaking=false}
+ const parts=h.split("-"),base=parts[0],sub=parts.slice(1).join("-");
+ const r={students:"student",funders:"funder",teachers:"teacher",reviewers:"reviewer",teams:"team"}[base]||"home";
+ S.role=r;S.wizard=false;S.sview="home";S.fview="list";S.payOpen=null;S.flagOpen=null;S.langMenu=false;S.ivOpen=S.ivRec=null;S.tview="";S.rview="";
+ if(r==="teacher")ME_SCHOOL=(S.acct.teacher&&S.acct.teacher.school)||"s1";
+ const wantAssist=(r==="teacher"||r==="team")&&sub.startsWith("assist");
+ if(wantAssist&&!S.assistMode){S.pfSaved=S.pf;S.assistMode=true;S.assistKid=null;S.pf={step:1,data:asPrefill()}}
+ if(!wantAssist&&S.assistMode){S.pf=S.pfSaved||{step:1,data:{}};S.assistMode=false;S.assistKid=null}
+ S.aview=wantAssist?(sub.startsWith("assist-")&&prog(sub.slice(7))?"apply:"+sub.slice(7):"home"):"";
+ if(r==="team"&&sub==="messages")S.tview="messages";
+ if(r==="reviewer"&&sub&&D.apps.find(a=>a.id===sub))S.rview=sub;
+ if(r==="funder"){if(sub==="new")S.fview="new";else if(sub.startsWith("report-")&&prog(sub.slice(7))){S.fview="report";S.fprog=sub.slice(7)}else if(sub&&prog(sub)){S.fview="detail";S.fprog=sub}}
+ if(S.fview==="new"&&!D.draft._init){const a=S.acct.funder;D.draft={_init:1,_step:1,funder:a?(a.org||a.name):"",amount:10000,seats:5,income:250000,marks:60,deadline:"2027-04-30",q:"Why do you want to continue your studies? (up to 150 words)",cls:[9,10,11,12],st:["Bihar","Maharashtra"],girls:false,reach:"open",mode:"kc",payee:"family",renew:true}}
+ if(r==="student"&&sub.startsWith("apply-")&&prog(sub.slice(6)))S.sview="apply:"+sub.slice(6);
+ render();window.scrollTo({top:0})}
+window.addEventListener("hashchange",route);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&S.langMenu){S.langMenu=false;shell();document.getElementById("langBtn").focus()}});
+try{const l=localStorage.getItem("setu-lang");if(l&&LI[l]!=null){S.lang=l;S.langChosen=true}const z=+localStorage.getItem("setu-size");if(z>=1&&z<=3)S.size=z}catch(_){}
+restore();
+["teacher","funder","team","reviewer"].forEach(r=>{try{const a=JSON.parse(localStorage.getItem("setu-acct-"+r)||"null");if(a){S.acct[r]=a;applyAcct(r)}
+ const dr=JSON.parse(localStorage.getItem("setu-draft-"+r)||"null");if(dr&&!a)S.ab[r]={step:dr.step,data:dr.data}}catch(_){}});
+route();
+</script>
+
+</body></html>

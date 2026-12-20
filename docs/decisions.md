@@ -1,0 +1,28 @@
+# Setu: decisions so far (updated 13 Nov 2026)
+
+- Non-profit platform. MVP serves Class 9 to 12 only. Pilot in Bihar and Maharashtra, starting from under 10 existing schools.
+- Each scholarship chooses how money moves: the funder pays the family directly, or pays through KindCircle (Buddy4Study's virtual NGO) as disbursal partner. The family confirms every payment, and the school confirms when fees go to the school.
+- Teachers check enrolment and marks against the school register, nominate students and write a short recommendation.
+- Students submit short written answers, an optional short video, and may be interviewed. No timed tests.
+- First scholarship live by April 2027.
+- Apurva's father (retired government officer) and aunt (government teacher) will help run and set up the platform, so the tool must be simple and work in English, Hindi and Marathi with a larger-text option.
+- Everyone has a profile:
+  - Students and parents: built in 3 steps, parent consent by OTP, several children can share one parent's phone.
+  - Teachers: sign up with their school and mobile number; the Setu team confirms them before they can check students.
+  - Funders: sign up with documents (PAN, registration, 80G if a trust); the Setu team approves them before their scholarships are shown to students.
+  - Reviewers: join with a 6-character invite code from the funder; they see only that funder's applications, and only after the school check.
+  - Setu team: joins only with an invite code from an admin. Admins approve funders, teachers and schools; helpers make calls and follow-ups.
+- Anyone can sign in again on a new phone with their mobile number and an OTP.
+- Teachers and the Setu team can fill in a profile and applications for a family without a smartphone. The application is marked "Filled in with help from <name>".
+- Parents get SMS/WhatsApp updates in their own language at each step (consent, applied, school checked, interview, award, bank details, payment). The Setu team can read every template.
+- Each scholarship also sets who receives the money (the family's bank account or the school, as fees) and whether scholars can renew next year.
+- Before any payment to a family, Setu checks that the bank account holder's name matches the parent or student (penny-drop check). A mismatch blocks payment and appears in the team's checks.
+- Funders can invite applicants to an interview (phone, video or in person) and record interview marks.
+- Families keep documents (marksheet, income certificate) in a wallet and reuse them across applications.
+- Renewal: after confirming receipt, a scholar sends this year's marksheet and fee receipt; the school checks it again.
+- Funder report per scholarship: amounts awarded, sent and confirmed; scholars by district and gender; thank-you notes; "Copy as a table" for Excel.
+- Setu team tools: search by name or mobile with call notes, assigning each item to a team member, and automatic checks (same phone across families, one school winning most awards, bank name mismatch, random call-backs to teachers). Checks are prompts to call, not proof of fraud.
+- Opening page asks "Who are you?" after a one-time language choice. Each screen has its own address, so the phone's back button works. Every page has "Read aloud".
+- Build order: clickable prototype first (https://claude.ai/artifact/A4N5b4sr5Hz29dGUtMPfux), then the production app.
+- User testing: 8 sessions of 20 minutes (Dad, Aunt, 2 teachers, 3 families, 1 funder) before December, following the test script (https://claude.ai/artifact/MCRoRdkqxmYtbeGo2sJzDj).
+- PRD: https://claude.ai/artifact/QxPWf6odmdAgiPJB4iKHET
