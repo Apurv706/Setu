@@ -12,6 +12,10 @@ A non-profit scholarship platform for Class 9 to 12 students in India. Funders p
 | `docs/PRODUCT.md` | Users, purpose, constraints and principles. |
 | `docs/decisions.md` | Product decisions made so far. |
 | `docs/Setu-product-data-flow.pdf` | How data moves between students, schools, reviewers, funders and KindCircle. |
+| `config.js` | Where the backend runs. Empty = the prototype works on its own in the browser. |
+| `backend/` | Django + PostgreSQL backend: phone-number accounts, saved profiles, admin screens for the Setu team. |
+| `render.yaml` | One-click Render setup for the backend and its database. |
+| `docs/backend-setup.md` | Step-by-step: Render, Firebase phone login, admin logins, costs and limits. |
 
 ## Try the prototype
 
@@ -25,6 +29,10 @@ Open `index.html` in any browser, or turn on GitHub Pages for this repo (Setting
 - Data is kept only in the browser. "Reset demo" at the bottom of any page starts over.
 - Bank checks, SMS and DigiLocker are simulated.
 
-## Next
+## Backend
 
-The production app is planned on Django and PostgreSQL, hosted in an India region (see `docs/PRODUCT.md`).
+The backend in `backend/` saves accounts and profiles on a server, so people can log in with the same mobile number on any phone. Phone login uses Firebase (OTP by SMS). The Setu team approves teachers and funders in the admin screens at `/admin/`.
+
+To put it online, follow `docs/backend-setup.md`. Until `config.js` has the backend's address, the website keeps working on its own.
+
+Next milestone: move scholarships, applications, school checks, marks and payments onto the server.

@@ -1,0 +1,51 @@
+# Render Blueprint for the Setu backend.
+# In Render: New + > Blueprint > pick this repository. Render reads this file,
+# creates the database and the web service, and asks for the values marked
+# "sync: false". See docs/backend-setup.md.
+
+databases:
+  - name: setu-db
+    plan: free            # free databases expire after 30 days; upgrade before real users
+    region: singapore
+    databaseName: setu
+    user: setu
+
+services:
+  - type: web
+    name: setu-api
+    runtime: python
+    plan: free            # sleeps after 15 minutes idle; first request then takes about a minute
+    region: singapore
+    rootDir: backend
+    buildCommand: ./build.sh
+    startCommand: gunicorn setu.wsgi:application --workers 2 --timeout 60
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: DATABASE_URL
+        fromDatabase:
+          name: setu-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://apurv706.github.io
+      # "1" lets anyone log in to any number with any 6-digit code, with no SMS.
+      # Only for trying the system before Firebase is ready. Keep "0" with real families.
+      - key: SETU_TEST_LOGIN
+        value: "0"
+      # Firebase web app settings (Project settings > Your apps). Public values.
+      - key: FIREBASE_PROJECT_ID
+        sync: false
+      - key: FIREBASE_API_KEY
+        sync: false
+      - key: FIREBASE_AUTH_DOMAIN
+        sync: false
+      - key: FIREBASE_APP_ID
+        sync: false
+      # First admin login for the operations screens at /admin/.
+      - key: DJANGO_SUPERUSER_USERNAME
+        sync: false
+      - key: DJANGO_SUPERUSER_PASSWORD
+        sync: false

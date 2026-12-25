@@ -14,6 +14,10 @@
   - Setu team: joins only with an invite code from an admin. Admins approve funders, teachers and schools; helpers make calls and follow-ups.
 - Login: one account per mobile number, with OTP. You log in before making a profile, and every profile (student, teacher, funder, reviewer, Setu team) is saved to that account. Logging out keeps the profiles; logging in again with the same number brings them back. Students use a parent's number, and logging in with it counts as the parent's OTP for consent.
 - A bar at the bottom of every screen has Back, Home, Account and Forward buttons.
+- Backend, first milestone: Django 5.2 + PostgreSQL with phone-number accounts, saved student and staff profiles, drafts, and admin screens where the Operations group approves teachers, funders, reviewers and team members. The app can never approve itself.
+- Hosting: Render (Singapore region) for now; data is stored outside India until this is revisited. Free database expires after 30 days, so upgrade before real families.
+- Phone login: Firebase phone authentication (needs the Blaze plan; SMS charged per message). A test-login switch exists for trying the system and must stay off with real users.
+- If a phone has changes the server hasn't received, it sends them; otherwise it takes the server's copy, so an out-of-date phone never overwrites newer work.
 - Teachers and the Setu team can fill in a profile and applications for a family without a smartphone. The application is marked "Filled in with help from <name>".
 - Parents get SMS/WhatsApp updates in their own language at each step (consent, applied, school checked, interview, award, bank details, payment). The Setu team can read every template.
 - Each scholarship also sets who receives the money (the family's bank account or the school, as fees) and whether scholars can renew next year.

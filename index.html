@@ -279,7 +279,9 @@ details[open]>summary::before{transform:rotate(45deg)}
  <button id="nvFwd" data-act="navfwd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg><span id="nvFwdL">Forward</span></button>
 </div></nav>
 <div id="toast" role="status" hidden></div>
+<div id="lg-recaptcha"></div>
 
+<script src="config.js"></script>
 <script>
 /* ---------- words (English, Hindi, Marathi) ---------- */
 const T={
@@ -309,6 +311,20 @@ lg_out:["Log out","लॉग आउट","लॉग आउट"], lg_out_q:["Log o
 lg_out_yes:["Yes, log out","हाँ, लॉग आउट करें","हो, लॉग आउट करा"], lg_outdone:["Logged out. Log in with the same number to see your profiles again.","लॉग आउट हो गया। प्रोफ़ाइलें फिर देखने के लिए उसी नंबर से लॉग इन करें।","लॉग आउट झाले. प्रोफाइल पुन्हा पाहण्यासाठी त्याच नंबरने लॉग इन करा."],
 lg_consent_btn:["I am {p}, the parent, and I agree","मैं {p}, अभिभावक, सहमत हूँ","मी {p}, पालक, सहमत आहे"], lg_consent_note:["You logged in with the parent's mobile number, so no new OTP is needed.","आपने अभिभावक के मोबाइल नंबर से लॉग इन किया है, इसलिए नया OTP नहीं चाहिए।","तुम्ही पालकांच्या मोबाईल नंबरने लॉग इन केले आहे, त्यामुळे नवीन OTP लागणार नाही."],
 lg_mob_locked:["This is the number you logged in with.","यह वही नंबर है जिससे आपने लॉग इन किया।","हाच नंबर वापरून तुम्ही लॉग इन केले आहे."], lg_r_team:["Setu team","सेतु टीम","सेतू टीम"],
+sv_saving:["Saving…","सहेजा जा रहा है…","जतन होत आहे…"], sv_saved:["Saved to your account","आपके खाते में सहेजा गया","तुमच्या खात्यात जतन झाले"], sv_failed:["Not saved yet. We'll keep trying.","अभी सहेजा नहीं गया। हम कोशिश करते रहेंगे।","अजून जतन झाले नाही. आम्ही प्रयत्न करत राहू."],
+sv_fail:["Couldn't reach Setu's server. Your changes are kept on this phone and will be saved when the connection is back.","सेतु के सर्वर से संपर्क नहीं हो सका। आपके बदलाव इस फ़ोन पर रखे हैं और कनेक्शन लौटने पर सहेज दिए जाएँगे।","सेतूच्या सर्व्हरशी संपर्क झाला नाही. तुमचे बदल या फोनवर ठेवले आहेत आणि कनेक्शन परत आल्यावर जतन होतील."],
+sv_expired:["Please log in again.","कृपया फिर से लॉग इन करें।","कृपया पुन्हा लॉग इन करा."],
+sv_wait:["Please wait… The first login of the day can take up to a minute.","कृपया प्रतीक्षा करें… दिन का पहला लॉग इन एक मिनट तक ले सकता है।","कृपया थांबा… दिवसाचे पहिले लॉग इन एक मिनिटापर्यंत वेळ घेऊ शकते."],
+sv_offline:["Couldn't connect. Check your internet and try again.","कनेक्ट नहीं हो सका। इंटरनेट जाँचें और फिर कोशिश करें।","कनेक्ट होऊ शकले नाही. इंटरनेट तपासा आणि पुन्हा प्रयत्न करा."],
+sv_toomany:["Too many tries. Please wait a few minutes and try again.","बहुत ज़्यादा कोशिशें। कुछ मिनट रुककर फिर कोशिश करें।","खूप प्रयत्न झाले. काही मिनिटे थांबून पुन्हा प्रयत्न करा."],
+sv_error:["Something went wrong. Please try again.","कुछ गड़बड़ हो गई। कृपया फिर कोशिश करें।","काहीतरी चुकले. कृपया पुन्हा प्रयत्न करा."],
+sv_nologin:["Login is not set up on the server yet. Please call the Setu team.","सर्वर पर लॉग इन अभी चालू नहीं है। कृपया सेतु टीम को फ़ोन करें।","सर्व्हरवर लॉग इन अजून सुरू नाही. कृपया सेतू टीमला फोन करा."],
+lg_server:["Your account is saved on Setu's server. Log in with the same number on any phone to see your profiles.","आपका खाता सेतु के सर्वर पर सहेजा जाता है। किसी भी फ़ोन पर उसी नंबर से लॉग इन करके अपनी प्रोफ़ाइलें देखें।","तुमचे खाते सेतूच्या सर्व्हरवर जतन होते. कोणत्याही फोनवर त्याच नंबरने लॉग इन करून तुमच्या प्रोफाइल पाहा."],
+sv_test:["Test mode: no SMS is sent, and any 6-digit code works.","टेस्ट मोड: कोई SMS नहीं भेजा जाता, और कोई भी 6 अंकों का कोड चलेगा।","टेस्ट मोड: SMS पाठवला जात नाही, आणि कोणताही 6 अंकी कोड चालतो."],
+sv_sms:["We'll send a 6-digit code to this number by SMS.","हम इस नंबर पर SMS से 6 अंकों का कोड भेजेंगे।","आम्ही या नंबरवर SMS ने 6 अंकी कोड पाठवू."],
+sv_del:["Delete my account","मेरा खाता हटाएँ","माझे खाते हटवा"], sv_del_q:["Delete this account and every profile on it from Setu's server? This cannot be undone.","इस खाते और इसकी सभी प्रोफ़ाइलों को सेतु के सर्वर से हटाएँ? यह वापस नहीं होगा।","हे खाते आणि त्यातील सर्व प्रोफाइल सेतूच्या सर्व्हरवरून हटवायच्या? हे परत करता येणार नाही."],
+sv_del_yes:["Yes, delete everything","हाँ, सब हटाएँ","हो, सर्व हटवा"], sv_deleted:["Your account has been deleted.","आपका खाता हटा दिया गया है।","तुमचे खाते हटवले आहे."],
+ac_pending_other:["The Setu team will check your details and switch on your account. Log in again later to see if it's ready.","सेतु टीम आपकी जानकारी जाँचकर आपका खाता चालू करेगी। तैयार हुआ या नहीं, यह देखने के लिए बाद में फिर लॉग इन करें।","सेतू टीम तुमची माहिती तपासून तुमचे खाते सुरू करेल. ते तयार झाले का हे पाहण्यासाठी नंतर पुन्हा लॉग इन करा."],
 w_s1:["Basics","बुनियादी जानकारी","मूलभूत माहिती"], w_s2:["Who can apply","कौन आवेदन कर सकता है","कोण अर्ज करू शकतो"], w_s3:["Question and payment","प्रश्न और भुगतान","प्रश्न आणि पैसे"], w_s4:["Check and publish","जाँचें और प्रकाशित करें","तपासा आणि प्रकाशित करा"],
 w_preview:["This is how students will see it.","छात्रों को यह ऐसा दिखेगा।","विद्यार्थ्यांना हे असे दिसेल."],
 w_payee:["Who receives the money?","राशि किसे मिलेगी?","पैसे कोणाला मिळतील?"], w_payee_family:["The parent's or student's bank account","अभिभावक या छात्र का बैंक खाता","पालक किंवा विद्यार्थ्याचे बँक खाते"], w_payee_school:["The school, as fees","स्कूल को, फ़ीस के रूप में","शाळेला, फी म्हणून"],
@@ -804,7 +820,9 @@ function render(){
  else if(S.role==="team"){
   if(S.tview==="messages"){h=head(t("door_team"),"teams",t("ms_title"),t("ms_help"));v=vMsgTemplates()}
   else if(S.aview){h=asHead("teams");v=vAssist()}
+  else if(S.acct.team.status&&S.acct.team.status!=="active"){h=head(t("home"),"home",t("door_team"),"");v=pendingCard("team")+acctPanel("team")}
   else{h=head(t("home"),"home",t("door_team"),t("help_team"));v=vTeam()+acctPanel("team")}}
+ else if(S.acct.reviewer&&S.acct.reviewer.status&&S.acct.reviewer.status!=="active"){h=head(t("home"),"home",t("door_reviewer"),"");v=pendingCard("reviewer")+acctPanel("reviewer")}
  else{
   if(S.rview){const a=D.apps.find(x=>x.id===S.rview);h=head(t("rv_assigned"),"reviewers",rvName(a),"",`<p class="small muted">${esc(prog(a.p).name)}</p>`);v=vRevDetail(a)}
   else{h=head(t("home"),"home",t("door_reviewer"),t("help_reviewer"));v=vRevList()+acctPanel("reviewer")}}
@@ -1030,7 +1048,7 @@ function hasStored(){try{return localStorage.getItem(KEY)!==null}catch(_){return
 function srvPutKids(){if(S.assistMode)return;const o=srvGet();o.students=o.students||{};const by={};
  if(mobOf())by[mobOf()]=[];S.kids.forEach(id=>{const k=D.students[id];const km=mobOf()||(k&&k.mobile);if(k&&km)(by[km]=by[km]||[]).push({id,s:k,school:k.school.startsWith("new")?D.schools[k.school]:null})});
  Object.assign(o.students,by);srvSet(o)}
-function store(){if(S.assistMode)return;srvPutKids();srvDraft();try{const has=Object.keys(S.pf.data||{}).length;
+function store(){if(S.assistMode)return;srvPutKids();srvDraft();scheduleSync();try{const has=Object.keys(S.pf.data||{}).length;
  const kids=S.kids.map(id=>{const k=D.students[id];return {id,s:k,school:k.school.startsWith("new")?D.schools[k.school]:null}});
  localStorage.setItem(KEY,JSON.stringify({v:2,pf:has?{step:S.pf.step,data:S.pf.data,adding:S.adding}:null,kids,active:S.me}))}catch(_){}}
 function restore(){try{const o=JSON.parse(localStorage.getItem(KEY)||"null");if(!o||o.v!==2)return;
@@ -1139,6 +1157,73 @@ const SAMPLE={reviewer:{sample:1,name:"Dr. Anjali Sinha",mobile:"9431000777",ver
  funder:{sample:1,name:"Gaya Alumni Circle",ftype:"group",org:"Gaya Alumni Circle",city:"Gaya",mobile:"9835500011",verified:1,status:"active"},
  team:{sample:1,name:"Sample admin",arole:"admin",states:["Bihar","Maharashtra"],mobile:"9000000001",verified:1,status:"active"}};
 const needsBuilder=r=>!S.acct[r]||(S.ab[r]&&S.ab[r].edit);
+const CFG=window.SETU_CONFIG||{},API=String(CFG.api||"").replace(/\/+$/,"");
+let SRVCFG=null,TOKEN=null,syncT=null,lastSent="",syncFail=0;try{TOKEN=localStorage.getItem("setu-token")}catch(_){}
+function setToken(x){TOKEN=x;try{x?localStorage.setItem("setu-token",x):localStorage.removeItem("setu-token")}catch(_){}}
+async function api(path,method,data,keep){const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),75000);
+ try{const r=await fetch(API+"/api/"+path,{method:method||"GET",headers:{"Content-Type":"application/json",...(TOKEN?{Authorization:"Bearer "+TOKEN}:{})},body:data===undefined?undefined:JSON.stringify(data),signal:ctl.signal,keepalive:!!keep});
+  let j={};try{j=await r.json()}catch(_){}
+  if(!r.ok){const e=new Error(j.message||("HTTP "+r.status));e.status=r.status;e.code=j.error;throw e}return j}
+ finally{clearTimeout(tm)}}
+async function apiConfig(){if(!SRVCFG)SRVCFG=await api("config");return SRVCFG}
+const demoOK=()=>!API||!!(SRVCFG&&SRVCFG.test_login);
+function loadScript(src){return new Promise((ok,no)=>{const x=document.createElement("script");x.src=src;x.onload=ok;x.onerror=()=>no(new Error("offline"));document.head.appendChild(x)})}
+async function loadFirebase(c){if(!window.firebase||!window.firebase.auth){await loadScript("https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js");await loadScript("https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js")}if(!firebase.apps.length)firebase.initializeApp(c)}
+function lgErr(e){const c=(e&&e.code)||"";
+ if(c==="auth/invalid-phone-number"||c==="bad_phone")return t("pf_err_mobile");
+ if(c==="auth/invalid-verification-code"||c==="auth/code-expired"||c==="bad_code")return t("pf_err_otp");
+ if(c==="auth/too-many-requests"||c==="auth/quota-exceeded")return t("sv_toomany");
+ if(c==="nologin"||c==="firebase_not_configured")return t("sv_nologin");
+ if(e&&(e.name==="AbortError"||e.name==="TypeError"||e.message==="offline"||c==="auth/network-request-failed"))return t("sv_offline");
+ return t("sv_error")+(c?" ("+c+")":"")}
+function hasLocalData(m){const o=srvGet();return !!((o.students&&o.students[m]&&o.students[m].length)||["teacher","funder","team","reviewer"].some(r=>o.accts&&o.accts[r]&&o.accts[r][m]))}
+function importMe(doc){const m=doc.phone,o=srvGet();o.students=o.students||{};o.accts=o.accts||{};o.drafts=o.drafts||{};
+ o.students[m]=doc.students||[];
+ ["teacher","funder","team","reviewer"].forEach(r=>{o.accts[r]=o.accts[r]||{};if(doc.profiles&&doc.profiles[r])o.accts[r][m]=doc.profiles[r];else delete o.accts[r][m]});
+ const dr=doc.drafts||{},ab={};["teacher","funder","team","reviewer"].forEach(r=>{if(dr[r])ab[r]=dr[r]});
+ o.drafts[m]={pf:dr.student||null,ab};srvSet(o)}
+function purgeCache(m){if(!m)return;const o=srvGet();if(o.students)delete o.students[m];if(o.drafts)delete o.drafts[m];Object.values(o.accts||{}).forEach(x=>{delete x[m]});srvSet(o)}
+function syncPayload(){const students=S.kids.map(id=>{const k=D.students[id],sc=k&&D.schools[k.school];return k?{id,s:{...k,schoolName:sc?sc.name:"",udise:sc&&sc.udise||""},school:k.school&&k.school.startsWith("new")?D.schools[k.school]:null}:null}).filter(Boolean);
+ const profiles={},drafts={};["teacher","funder","team","reviewer"].forEach(r=>{profiles[r]=S.acct[r]?{...S.acct[r]}:null;const x=S.ab[r];drafts[r]=x&&!x.edit&&!S.acct[r]&&Object.keys(x.data||{}).length>2?{step:x.step,data:x.data}:null});
+ drafts.student=!S.kids.length&&Object.keys(S.pf.data||{}).length>1?{step:S.pf.step,data:S.pf.data}:null;
+ return {students,profiles,drafts}}
+function setDirty(v){S.dirty=v;try{v?localStorage.setItem("setu-dirty","1"):localStorage.removeItem("setu-dirty")}catch(_){}}
+function scheduleSync(){if(!API||!TOKEN||!S.session||S.assistMode||S.pulling)return;if(JSON.stringify(syncPayload())===lastSent)return;setDirty(true);clearTimeout(syncT);syncT=setTimeout(syncNow,700)}
+function pullServer(doc){if(!S.session||doc.phone!==S.session.mobile||S.assistMode)return;const keep=S.me;S.pulling=true;
+ try{importMe(doc);loadAccount(doc.phone);if(keep&&S.kids.includes(keep))S.me=keep;lastSent=JSON.stringify(syncPayload());setDirty(false);S.sync="saved"}finally{S.pulling=false}render()}
+function refreshFromServer(){if(!API||!TOKEN||!S.session||S.dirty)return;api("me").then(doc=>{if(doc.phone!==S.session.mobile){sessionExpired();return}if(!S.dirty)pullServer(doc)}).catch(e=>{if(e.status===401)sessionExpired()})}
+async function syncNow(keep){clearTimeout(syncT);if(!API||!TOKEN||!S.session)return;const p=syncPayload(),js=JSON.stringify(p);if(js===lastSent){setDirty(false);return}
+ S.sync="saving";updSync();
+ try{const doc=await api("me","PUT",p,keep);lastSent=js;syncFail=0;S.sync="saved";if(JSON.stringify(syncPayload())===js)setDirty(false);applyServer(doc)}
+ catch(e){if(e.status===401){sessionExpired();return}syncFail++;S.sync="failed";if(syncFail===1)toast(t("sv_fail"));clearTimeout(syncT);syncT=setTimeout(syncNow,Math.min(60000,5000*syncFail))}
+ updSync()}
+function applyServer(doc){if(!S.session||doc.phone!==S.session.mobile)return;let ch=false;
+ ["teacher","funder","team","reviewer"].forEach(r=>{const a=S.acct[r],p=doc.profiles&&doc.profiles[r];if(a&&p&&a.status!==p.status){a.status=p.status;lsSet("setu-acct-"+r,a);applyAcct(r);ch=true}});
+ importMe(doc);if(ch)render()}
+function updSync(){const el=document.getElementById("sv-state");if(el)el.textContent=S.sync?t("sv_"+S.sync):""}
+function sessionExpired(){const m=mobOf();clearSession();purgeCache(m);setToken(null);setDirty(false);toast(t("sv_expired"));updNav();render()}
+async function lgSend(m){S.lg={stage:"mobile",mobile:m,busy:1};render();
+ try{const c=await apiConfig();
+  if(c.firebase){await loadFirebase(c.firebase);const auth=firebase.auth();auth.languageCode=S.lang;
+   if(!window._rcv)window._rcv=new firebase.auth.RecaptchaVerifier("lg-recaptcha",{size:"invisible"});
+   S.lgConf=await auth.signInWithPhoneNumber("+91"+m,window._rcv)}
+  else if(!c.test_login)throw Object.assign(new Error("nologin"),{code:"nologin"});
+  S.lg={stage:"otp",mobile:m}}
+ catch(e){S.lg={stage:"mobile",mobile:m,err:lgErr(e)};try{if(window._rcv){window._rcv.clear();window._rcv=null}}catch(_){}}
+ render()}
+async function lgGo(code){const m=S.lg.mobile;S.lg={stage:"otp",mobile:m,busy:1};render();
+ try{let r;
+  if(S.lgConf){const cred=await S.lgConf.confirm(code);const idt=await cred.user.getIdToken();r=await api("auth/firebase","POST",{id_token:idt});try{await firebase.auth().signOut()}catch(_){}}
+  else r=await api("auth/test","POST",{phone:m,code});
+  setToken(r.token);const doc=r.account,known=!!(doc.students.length||Object.keys(doc.profiles).length||Object.keys(doc.drafts).length);
+  const carry=!known&&hasLocalData(doc.phone);
+  if(!carry)importMe(doc);
+  S.pulling=true;loadAccount(doc.phone);S.pulling=false;lastSent=carry?"":JSON.stringify(syncPayload());setDirty(!!carry);if(carry)scheduleSync();
+  S.lg=null;S.lgConf=null;S.sync=carry?"":"saved";toast(t(known?"lg_welcome":"lg_created"));updNav();window.scrollTo({top:0})}
+ catch(e){S.lg={stage:"otp",mobile:m,err:lgErr(e)}}
+ render()}
+async function doLogout(){const m=mobOf();if(API&&TOKEN){try{await syncNow()}catch(_){}api("auth/logout","POST").catch(()=>{})}clearSession();if(API)purgeCache(m);setToken(null);setDirty(false);lastSent="";S.sync=""}
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")syncNow(true)});
 function mobOf(){return S.session&&S.session.mobile}
 function hasAccount(m){const o=srvGet();if(o.students&&o.students[m]&&o.students[m].length)return true;return ["teacher","funder","team","reviewer"].some(r=>(o.accts&&o.accts[r]&&o.accts[r][m])||(SAMPLE[r]&&SAMPLE[r].mobile===m))}
 function clearSession(){["teacher","funder","team","reviewer"].forEach(r=>{delete S.acct[r];delete S.ab[r];lsSet("setu-acct-"+r,null);lsSet("setu-draft-"+r,null)});
@@ -1146,7 +1231,7 @@ function clearSession(){["teacher","funder","team","reviewer"].forEach(r=>{delet
 function loadAccount(m){clearSession();const o=srvGet();
  (o.students&&o.students[m]||[]).forEach(k=>{D.students[k.id]=k.s;if(k.school)D.schools[k.s.school]=k.school;if(!S.kids.includes(k.id))S.kids.push(k.id)});
  if(S.kids.length)S.me=S.kids[0];
- ["teacher","funder","team","reviewer"].forEach(r=>{let a=o.accts&&o.accts[r]&&o.accts[r][m];if(!a&&SAMPLE[r]&&SAMPLE[r].mobile===m)a={...SAMPLE[r]};if(a){S.acct[r]=a;applyAcct(r);saveAcct(r)}});
+ ["teacher","funder","team","reviewer"].forEach(r=>{let a=o.accts&&o.accts[r]&&o.accts[r][m];if(!a&&demoOK()&&SAMPLE[r]&&SAMPLE[r].mobile===m)a={...SAMPLE[r]};if(a){S.acct[r]=a;applyAcct(r);saveAcct(r)}});
  const d=o.drafts&&o.drafts[m];if(d){if(d.pf&&!S.kids.length){S.pf={step:d.pf.step,data:d.pf.data};S.welcome=true}Object.entries(d.ab||{}).forEach(([r,x])=>{if(!S.acct[r])S.ab[r]={step:x.step,data:x.data}})}
  S.session={mobile:m};lsSet("setu-session",S.session);store()}
 function srvDraft(){const m=mobOf();if(!m||S.assistMode)return;const o=srvGet();o.drafts=o.drafts||{};const ab={};
@@ -1162,28 +1247,30 @@ function profilesOf(){const l=[];
 function loginCard(r){const st=S.lg||{stage:"mobile"};
  return `<div class="card stack" style="max-width:42rem">
  ${st.stage==="mobile"?`<div class="field"><label for="lg-mob">${t("lg_mob")}</label><input type="tel" id="lg-mob" inputmode="numeric" maxlength="10" autocomplete="tel" value="${esc(st.mobile||"")}" style="max-width:14rem">${r==="student"||!r?`<span class="hint">${t("lg_mob_s")}</span>`:""}</div>
-  <p class="err" id="lg-err" hidden></p><div><button class="btn" data-act="lgsend">${t("lg_send")}</button></div>`
- :`<p><b>${t("lg_otp",{m:`<span class="mono">${esc(st.mobile)}</span>`})}</b></p><div class="field"><label for="lg-otp">${t("pf_otp")}</label><input type="text" id="lg-otp" inputmode="numeric" maxlength="6" autocomplete="one-time-code" class="mono" style="max-width:10rem"><span class="hint">${t("pf_otp_demo")}</span></div>
-  <p class="err" id="lg-err" hidden></p><div class="actions"><button class="btn" data-act="lggo">${t("lg_go")}</button><button class="btn quiet" data-act="lgchange">${t("lg_change")}</button></div>`}
+  ${API&&SRVCFG&&SRVCFG.firebase?`<p class="small muted">${t("sv_sms")}</p>`:""}
+  <p class="err" id="lg-err" ${st.err?"":"hidden"}>${esc(st.err||"")}</p><div><button class="btn" data-act="lgsend" ${st.busy?"disabled":""}>${t("lg_send")}</button></div>${st.busy?`<p class="small muted" role="status">${t("sv_wait")}</p>`:""}`
+ :`<p><b>${t("lg_otp",{m:`<span class="mono">${esc(st.mobile)}</span>`})}</b></p><div class="field"><label for="lg-otp">${t("pf_otp")}</label><input type="text" id="lg-otp" inputmode="numeric" maxlength="6" autocomplete="one-time-code" class="mono" style="max-width:10rem"><span class="hint">${API&&!(SRVCFG&&SRVCFG.test_login)?"":t("pf_otp_demo")}</span></div>
+  <p class="err" id="lg-err" ${st.err?"":"hidden"}>${esc(st.err||"")}</p><div class="actions"><button class="btn" data-act="lggo" ${st.busy?"disabled":""}>${t("lg_go")}</button><button class="btn quiet" data-act="lgchange" ${st.busy?"disabled":""}>${t("lg_change")}</button></div>${st.busy?`<p class="small muted" role="status">${t("sv_wait")}</p>`:""}`}
  <p class="small muted">${t("lg_why")}</p>
- ${r&&SAMPLE[r]?`<div><button class="link small" data-act="lgsample" data-r="${r}">${t("lg_sample")}</button></div>`:""}
- <p class="small muted" style="border-top:1px solid var(--line);padding-top:10px">${t("lg_demo")}</p></div>`}
+ ${!API&&r&&SAMPLE[r]?`<div><button class="link small" data-act="lgsample" data-r="${r}">${t("lg_sample")}</button></div>`:""}
+ <p class="small muted" style="border-top:1px solid var(--line);padding-top:10px">${API?t("lg_server")+(SRVCFG&&SRVCFG.test_login?" "+t("sv_test"):""):t("lg_demo")}</p></div>`}
 function vAccount(){if(!S.session)return loginCard(null);
  const l=profilesOf(),have=new Set(l.map(x=>x.r));
  const add=[["student","students"],["teacher","teachers"],["funder","funders"]].filter(([r])=>r==="student"?!S.kids.length&&!have.has("student"):!have.has(r));
- return `<div class="card stack"><p>${t("lg_as",{m:`<b class="mono">${esc(S.session.mobile)}</b>`})}</p></div>
+ return `<div class="card stack"><p>${t("lg_as",{m:`<b class="mono">${esc(S.session.mobile)}</b>`})}</p>${API?`<p class="small muted" id="sv-state" role="status">${S.sync?t("sv_"+S.sync):""}</p>`:""}</div>
  <section class="stack"><h2>${t("lg_profiles")}</h2>${l.length?l.map(x=>`<button class="pcard" data-act="lgopen" data-to="${x.to}" ${x.id?`data-id="${x.id}"`:""}><span class="pc"><b>${esc(x.name)}</b><span class="small muted">${esc(x.sub)}</span></span><span class="darrow">${ARROW}</span></button>`).join(""):`<p class="muted">${t("lg_none")}</p>`}</section>
  ${add.length?`<section class="stack"><h2>${t("lg_add")}</h2><div class="actions">${add.map(([r,to])=>`<button class="btn quiet" data-act="nav" data-to="${to}">${t("role_"+r)}</button>`).join("")}</div></section>`:""}
- <div class="stack" style="gap:8px;border-top:1px solid var(--line);padding-top:14px">${S.confirmOut==="all"?`<p><b>${t("lg_out_q")}</b></p><div class="actions"><button class="btn danger" data-act="lgoutyes">${t("lg_out_yes")}</button><button class="btn quiet" data-act="acoutno">${t("cancel")}</button></div>`:`<div><button class="btn quiet" data-act="lgout">${t("lg_out")}</button></div>`}</div>`}
+ <div class="stack" style="gap:8px;border-top:1px solid var(--line);padding-top:14px">${S.confirmOut==="all"?`<p><b>${t("lg_out_q")}</b></p><div class="actions"><button class="btn danger" data-act="lgoutyes">${t("lg_out_yes")}</button><button class="btn quiet" data-act="acoutno">${t("cancel")}</button></div>`:`<div><button class="btn quiet" data-act="lgout">${t("lg_out")}</button></div>`}
+ ${API?(S.confirmDel?`<p><b>${t("sv_del_q")}</b></p><div class="actions"><button class="btn danger" data-act="svdelyes">${t("sv_del_yes")}</button><button class="btn quiet" data-act="svdelno">${t("cancel")}</button></div><p class="err" id="del-err" hidden></p>`:`<div><button class="link small" data-act="svdel">${t("sv_del")}</button></div>`):""}</div>`}
 function lsSet(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(_){}}
-function saveAcct(r){lsSet("setu-acct-"+r,S.acct[r]||null);const a=S.acct[r];if(a&&a.mobile){const o=srvGet();o.accts=o.accts||{};o.accts[r]=o.accts[r]||{};o.accts[r][a.mobile]=a;srvSet(o)}}
+function saveAcct(r){lsSet("setu-acct-"+r,S.acct[r]||null);scheduleSync();const a=S.acct[r];if(a&&a.mobile){const o=srvGet();o.accts=o.accts||{};o.accts[r]=o.accts[r]||{};o.accts[r][a.mobile]=a;srvSet(o)}}
 function signinUI(sc){const st=S.si[sc];
  if(!st)return `<p class="small">${t("si_q")} <button class="link" type="button" data-act="siopen" data-sc="${sc}">${t("si_btn")}</button></p>`;
  return `<div class="card stack" style="border-color:var(--accent)"><h3>${t("si_btn")}</h3>
   ${st.stage==="mobile"?`<div class="field"><label for="si-mob">${t(sc==="student"?"si_mob_s":"si_mob")}</label><input type="tel" id="si-mob" inputmode="numeric" maxlength="10" autocomplete="tel" style="max-width:14rem"></div><div class="actions"><button class="btn" type="button" data-act="sisend" data-sc="${sc}">${t("si_send")}</button><button class="btn quiet" type="button" data-act="siclose" data-sc="${sc}">${t("cancel")}</button></div>`
   :`<div class="field"><label for="si-otp">${t("pf_otp")}</label><input type="text" id="si-otp" inputmode="numeric" maxlength="6" autocomplete="one-time-code" class="mono" style="max-width:10rem"><span class="hint">${t("pf_otp_demo")}</span></div><div class="actions"><button class="btn" type="button" data-act="sigo" data-sc="${sc}">${t("si_btn")}</button><button class="btn quiet" type="button" data-act="siclose" data-sc="${sc}">${t("cancel")}</button></div>`}
   <p class="err" id="si-err" hidden></p></div>`}
-function saveDraft2(r){const ab=S.ab[r];lsSet("setu-draft-"+r,ab&&!ab.edit?{step:ab.step,data:ab.data}:null);srvDraft()}
+function saveDraft2(r){const ab=S.ab[r];lsSet("setu-draft-"+r,ab&&!ab.edit?{step:ab.step,data:ab.data}:null);srvDraft();scheduleSync()}
 function visF(r,st,d){return SPEC[r][st-1].f.filter(f=>!f.show||f.show(d))}
 function acField(r,f,d,ab){
  const id="ac-"+f.k,lab=t(f.label),hint=f.hint?`<span class="hint">${t(f.hint)}</span>`:"";
@@ -1210,7 +1297,7 @@ function acctBuilder(r){
   <h2>${t(SPEC[r][st-1].h)}</h2>${visF(r,st,d).map(f=>acField(r,f,d,ab)).join("")}
   <p class="err" id="ac-err" hidden></p>
   <div class="actions">${st>1?`<button class="btn quiet" type="button" data-act="acback" data-r="${r}">${BACKI} ${t("back")}</button>`:""}<button class="btn" type="submit">${st<n?t("next"):t(ab.edit?"ac_saveEdit":"ac_finish")}</button>${ab.edit?`<button class="btn quiet" type="button" data-act="accancel" data-r="${r}">${t("cancel")}</button>`:""}</div>
-  ${ab.edit?"":`<p class="okline" style="color:var(--muted)">${CK}${t("pf_autosave")}</p><div><button class="link small" type="button" data-act="acsample" data-r="${r}">${t("ac_sample")}</button></div>`}</form>`;
+  ${ab.edit?"":`<p class="okline" style="color:var(--muted)">${CK}${t("pf_autosave")}</p><div>${demoOK()?`<button class="link small" type="button" data-act="acsample" data-r="${r}">${t("ac_sample")}</button>`:""}</div>`}</form>`;
 }
 function readAcct(r){const f=document.querySelector(`form[data-form="acct"][data-r="${r}"]`);if(!f)return;const ab=S.ab[r],d=ab.data;
  visF(r,ab.step,d).forEach(x=>{const id="ac-"+x.k;
@@ -1242,7 +1329,7 @@ function acctPanel(r){const a=S.acct[r];if(!a)return "";
   ${r!=="team"&&r!=="reviewer"?`<div><span class="pill ${a.status==="active"?"good":"warn"}">${t(a.status==="active"?"ac_st_active":"ac_st_pending")}</span></div>`:""}
   <div class="actions"><button class="btn quiet" data-act="acedit" data-r="${r}">${t("pf_edit")}</button></div>
   <div class="stack" style="gap:6px;border-top:1px solid var(--line);padding-top:10px">${S.confirmOut===r?`<p><b>${t("lg_out_q")}</b></p><div class="actions"><button class="btn danger" data-act="acoutyes" data-r="${r}">${t("lg_out_yes")}</button><button class="btn quiet" data-act="acoutno">${t("cancel")}</button></div>`:`<div><button class="link" data-act="acout" data-r="${r}">${t("lg_out")}</button></div>`}</div></div></details>`}
-function pendingCard(r){return `<div class="card stack" style="border-color:var(--warn)"><h2>${t("ac_pending_t")}</h2><p>${t(r==="teacher"?"ac_pending_teacher":"ac_pending_funder")}</p><div><button class="link small" data-act="acapprove" data-r="${r}">${t("ac_approve_demo")}</button></div></div>`}
+function pendingCard(r){return `<div class="card stack" style="border-color:var(--warn)"><h2>${t("ac_pending_t")}</h2><p>${t(r==="teacher"?"ac_pending_teacher":r==="funder"?"ac_pending_funder":"ac_pending_other")}</p>${demoOK()?`<div><button class="link small" data-act="acapprove" data-r="${r}">${t("ac_approve_demo")}</button></div>`:""}</div>`}
 function myProgs(){const a=S.acct.funder;return D.programmes.filter(p=>a&&!a.sample?p.owner==="me":!p.owner)}
 
 /* ---------- TEAM (operations) ---------- */
@@ -1351,13 +1438,16 @@ document.addEventListener("click",e=>{
   case"navhome":setHash("home");return;
   case"navacct":setHash("account");return;
   case"lgopen":if(b.dataset.id)S.me=b.dataset.id;store();nav(b.dataset.to);return;
-  case"lgsend":{const m=(document.getElementById("lg-mob").value||"").trim();if(!/^[6-9]\d{9}$/.test(m)){showE("lg-err",t("pf_err_mobile"));return}S.lg={stage:"otp",mobile:m};break}
-  case"lgchange":S.lg={stage:"mobile",mobile:(S.lg||{}).mobile};break;
-  case"lggo":{const o=(document.getElementById("lg-otp").value||"").trim();if(!/^\d{6}$/.test(o)){showE("lg-err",t("pf_err_otp"));return}
+  case"lgsend":{const m=(document.getElementById("lg-mob").value||"").trim();if(!/^[6-9]\d{9}$/.test(m)){showE("lg-err",t("pf_err_mobile"));return}if(API){lgSend(m);return}S.lg={stage:"otp",mobile:m};break}
+  case"lgchange":S.lg={stage:"mobile",mobile:(S.lg||{}).mobile};S.lgConf=null;break;
+  case"svdel":S.confirmDel=true;break;
+  case"svdelno":S.confirmDel=false;break;
+  case"svdelyes":{const m=mobOf();api("me","DELETE",{confirm:"DELETE"}).then(()=>{clearSession();purgeCache(m);setToken(null);S.confirmDel=false;toast(t("sv_deleted"));updNav();setHash("home")}).catch(e=>{if(e.status===401)return sessionExpired();showE("del-err",lgErr(e))});return}
+  case"lggo":{const o=(document.getElementById("lg-otp").value||"").trim();if(!/^\d{6}$/.test(o)){showE("lg-err",t("pf_err_otp"));return}if(API){lgGo(o);return}
    const m=S.lg.mobile,known=hasAccount(m);loadAccount(m);S.lg=null;toast(t(known?"lg_welcome":"lg_created"));window.scrollTo({top:0});updNav();break}
   case"lgsample":{const r=b.dataset.r;loadAccount(SAMPLE[r].mobile);S.lg=null;toast(t("lg_welcome"));window.scrollTo({top:0});updNav();break}
   case"lgout":S.confirmOut="all";break;
-  case"lgoutyes":clearSession();toast(t("lg_outdone"));updNav();setHash("home");return;
+  case"lgoutyes":b.disabled=true;doLogout().then(()=>{toast(t("lg_outdone"));updNav();setHash("home")});return;
   case"speak":speak();return;
   case"asdone":S.assistKid=null;back(S.role==="team"?"teams":"teachers");return;
   case"asnext":S.assistKid=null;S.pf={step:1,data:asPrefill()};window.scrollTo({top:0});break;
@@ -1416,7 +1506,7 @@ document.addEventListener("click",e=>{
   case"accancel":delete S.ab[b.dataset.r];break;
   case"acout":S.confirmOut=b.dataset.r;break;
   case"acoutno":S.confirmOut=null;break;
-  case"acoutyes":{clearSession();toast(t("lg_outdone"));updNav();setHash("home");return;
+  case"acoutyes":{b.disabled=true;doLogout().then(()=>{toast(t("lg_outdone"));updNav();setHash("home")});return;
    if(r==="teacher"){D.teacherReqs=D.teacherReqs.filter(x=>x.id!=="tme");if(D.schools.tsch&&D.schools.tsch.pending)delete D.schools.tsch}
    if(r==="funder")D.funderReqs=D.funderReqs.filter(x=>!x.me);toast(t("ac_signedout"));window.scrollTo({top:0});break}
   case"acapprove":approveAcct(b.dataset.r);toast(t("ac_approved_t"));break;
@@ -1587,6 +1677,7 @@ function route(){const h=location.hash.replace("#","")||"home";
  if(wantAssist&&!S.assistMode){S.pfSaved=S.pf;S.assistMode=true;S.assistKid=null;S.pf={step:1,data:asPrefill()}}
  if(!wantAssist&&S.assistMode){S.pf=S.pfSaved||{step:1,data:{}};S.assistMode=false;S.assistKid=null}
  S.aview=wantAssist?(sub.startsWith("assist-")&&prog(sub.slice(7))?"apply:"+sub.slice(7):"home"):"";
+ if(r==="account"&&API)setTimeout(refreshFromServer,0);
  if(r==="team"&&sub==="messages")S.tview="messages";
  if(r==="reviewer"&&sub&&D.apps.find(a=>a.id===sub))S.rview=sub;
  if(r==="funder"){if(sub==="new")S.fview="new";else if(sub.startsWith("report-")&&prog(sub.slice(7))){S.fview="report";S.fprog=sub.slice(7)}else if(sub&&prog(sub)){S.fview="detail";S.fprog=sub}}
@@ -1600,8 +1691,12 @@ restore();
 ["teacher","funder","team","reviewer"].forEach(r=>{try{const a=JSON.parse(localStorage.getItem("setu-acct-"+r)||"null");if(a){S.acct[r]=a;applyAcct(r)}
  const dr=JSON.parse(localStorage.getItem("setu-draft-"+r)||"null");if(dr&&!a)S.ab[r]={step:dr.step,data:dr.data}}catch(_){}});
 try{S.session=JSON.parse(localStorage.getItem("setu-session")||"null")}catch(_){S.session=null}
-if(!S.session){const m=(S.me&&D.students[S.me]&&D.students[S.me].mobile)||["teacher","funder","team","reviewer"].map(r=>S.acct[r]&&S.acct[r].mobile).find(Boolean);if(m){S.session={mobile:m};lsSet("setu-session",S.session);store();["teacher","funder","team","reviewer"].forEach(r=>{if(S.acct[r])saveAcct(r)})}}
+if(API&&S.session&&!TOKEN){clearSession()}
+if(!API&&!S.session){const m=(S.me&&D.students[S.me]&&D.students[S.me].mobile)||["teacher","funder","team","reviewer"].map(r=>S.acct[r]&&S.acct[r].mobile).find(Boolean);if(m){S.session={mobile:m};lsSet("setu-session",S.session);store();["teacher","funder","team","reviewer"].forEach(r=>{if(S.acct[r])saveAcct(r)})}}
 route();
+if(API){apiConfig().then(()=>render()).catch(()=>{});
+ if(TOKEN&&S.session){let dirty=false;try{dirty=!!localStorage.getItem("setu-dirty")}catch(_){}S.dirty=dirty;
+  api("me").then(doc=>{if(doc.phone!==S.session.mobile){sessionExpired();return}if(S.dirty){lastSent="";syncNow()}else pullServer(doc)}).catch(e=>{if(e.status===401)sessionExpired()})}}
 </script>
 
 </body></html>
