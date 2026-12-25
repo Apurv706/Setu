@@ -8,7 +8,7 @@ A non-profit scholarship platform for Class 9 to 12 students in India. Funders p
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | Clickable prototype (version 9). One self-contained file, no build step. |
+| `index.html` | Clickable prototype (version 10). One self-contained file, no build step. |
 | `docs/PRODUCT.md` | Users, purpose, constraints and principles. |
 | `docs/decisions.md` | Product decisions made so far. |
 | `docs/Setu-product-data-flow.pdf` | How data moves between students, schools, reviewers, funders and KindCircle. |
@@ -20,6 +20,8 @@ Open `index.html` in any browser, or turn on GitHub Pages for this repo (Setting
 - Works in English, Hindi and Marathi, with larger text and Read aloud.
 - Journeys: students and parents, teachers, funders, reviewers and the Setu team.
 - All names, schools and scholarships are fictional sample data. Any 6-digit OTP works.
+- Log in with any 10-digit mobile number starting 6 to 9. Your profiles are saved to that number; log out and back in to get them again. In this prototype, accounts live only in the browser you used.
+- Back, Home, Account and Forward buttons sit at the bottom of every screen.
 - Data is kept only in the browser. "Reset demo" at the bottom of any page starts over.
 - Bank checks, SMS and DigiLocker are simulated.
 

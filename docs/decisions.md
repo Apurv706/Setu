@@ -1,4 +1,4 @@
-# Setu: decisions so far (updated 13 Nov 2026)
+# Setu: decisions so far (updated 25 Dec 2026)
 
 - Non-profit platform. MVP serves Class 9 to 12 only. Pilot in Bihar and Maharashtra, starting from under 10 existing schools.
 - Each scholarship chooses how money moves: the funder pays the family directly, or pays through KindCircle (Buddy4Study's virtual NGO) as disbursal partner. The family confirms every payment, and the school confirms when fees go to the school.
@@ -12,7 +12,8 @@
   - Funders: sign up with documents (PAN, registration, 80G if a trust); the Setu team approves them before their scholarships are shown to students.
   - Reviewers: join with a 6-character invite code from the funder; they see only that funder's applications, and only after the school check.
   - Setu team: joins only with an invite code from an admin. Admins approve funders, teachers and schools; helpers make calls and follow-ups.
-- Anyone can sign in again on a new phone with their mobile number and an OTP.
+- Login: one account per mobile number, with OTP. You log in before making a profile, and every profile (student, teacher, funder, reviewer, Setu team) is saved to that account. Logging out keeps the profiles; logging in again with the same number brings them back. Students use a parent's number, and logging in with it counts as the parent's OTP for consent.
+- A bar at the bottom of every screen has Back, Home, Account and Forward buttons.
 - Teachers and the Setu team can fill in a profile and applications for a family without a smartphone. The application is marked "Filled in with help from <name>".
 - Parents get SMS/WhatsApp updates in their own language at each step (consent, applied, school checked, interview, award, bank details, payment). The Setu team can read every template.
 - Each scholarship also sets who receives the money (the family's bank account or the school, as fees) and whether scholars can renew next year.

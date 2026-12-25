@@ -144,7 +144,7 @@ td .actions .btn{min-height:40px;padding:6px 12px;font-size:.92rem}
 .field{display:flex;flex-direction:column;gap:6px}
 .field>label,.legend{font-weight:600}
 .field .hint{font-size:.88rem;color:var(--muted)}
-input[type=text],input[type=number],input[type=date],input[type=time],input[type=search],input[type=email],input[type=tel],select,textarea{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px;min-height:46px;width:100%;max-width:100%}
+input[type=text],input[type=number],input[type=date],input[type=time],input[type=search],input[type=email],input[type=tel],select,textarea{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px;box-sizing:border-box;min-height:52px;width:100%;max-width:100%}
 textarea{min-height:8rem;resize:vertical;line-height:1.6}
 fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .choices{display:flex;flex-wrap:wrap;gap:8px}
@@ -213,6 +213,17 @@ hr{border:0;border-top:1px solid var(--line);margin:4px 0}
 .asg select{min-height:40px;width:auto;max-width:100%;padding:6px 10px}
 .cap{display:inline-block}.cap::first-letter{text-transform:uppercase}
 .okline{font-size:.9rem;color:var(--good);display:inline-flex;align-items:center;gap:4px}
+.kv dd{min-width:0;overflow-wrap:anywhere}
+.navbar{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -2px 12px rgba(0,0,0,.06)}
+.navbar[hidden]{display:none}
+.navbar .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding-block:6px}
+.navbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:4px 2px;border:0;border-radius:10px;background:none;color:var(--accent);font:inherit;font-size:.9rem;font-weight:600;line-height:1.2;text-align:center;cursor:pointer}
+.navbar button svg{width:24px;height:24px;flex:none}
+.navbar button:disabled{color:var(--muted);opacity:.4;cursor:default}
+.navbar button[aria-current="page"]{background:var(--accent-soft)}
+.navbar button:not(:disabled):active{background:var(--accent-soft)}
+main{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+#toast{bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}
 .foot{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
 .hero{display:flex;flex-direction:column;gap:8px;padding-top:12px;max-width:42rem}
 .hero h1{font-family:var(--f-display);font-weight:400;font-size:clamp(2.2rem,7vw,2.9rem);line-height:1.15}
@@ -261,6 +272,12 @@ details[open]>summary::before{transform:rotate(45deg)}
   </div>
 </div></header>
 <main><div class="wrap" id="app"></div></main>
+<nav class="navbar" id="navbar" hidden><div class="wrap">
+ <button id="nvBack" data-act="navback"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span id="nvBackL">Back</span></button>
+ <button id="nvHome" data-act="navhome"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-6h4v6"/></svg><span id="nvHomeL">Home</span></button>
+ <button id="nvAcct" data-act="navacct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span id="nvAcctL">Account</span></button>
+ <button id="nvFwd" data-act="navfwd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg><span id="nvFwdL">Forward</span></button>
+</div></nav>
 <div id="toast" role="status" hidden></div>
 
 <script>
@@ -276,6 +293,22 @@ help_teacher:["Check that each student's details match the school register, add 
 help_reviewer:["Read each application and give marks from 1 to 5 for each point.","हर आवेदन पढ़ें और हर बिंदु पर 1 से 5 तक अंक दें।","प्रत्येक अर्ज वाचा आणि प्रत्येक मुद्द्याला 1 ते 5 गुण द्या."],
 tip:["Try it: apply as the student, then check it as the teacher, give marks as the reviewer, and award it as the funder.","आज़माएँ: छात्र बनकर आवेदन करें, फिर शिक्षक बनकर जाँचें, समीक्षक बनकर अंक दें और दानदाता बनकर छात्रवृत्ति दें।","करून पाहा: विद्यार्थी म्हणून अर्ज करा, मग शिक्षक म्हणून तपासा, परीक्षक म्हणून गुण द्या आणि देणगीदार म्हणून शिष्यवृत्ती द्या."],
 home:["Home","मुख्य पृष्ठ","मुख्य पान"],
+nv_back:["Back","पीछे","मागे"], nv_fwd:["Forward","आगे","पुढे"], nv_home:["Home","होम","होम"], nv_acct:["Account","खाता","खाते"], nv_login:["Log in","लॉग इन","लॉग इन"], nv_label:["Page navigation","पेज नेविगेशन","पान नेव्हिगेशन"],
+lg_title:["Log in or create an account","लॉग इन करें या खाता बनाएँ","लॉग इन करा किंवा खाते तयार करा"],
+lg_ctx:["Log in with your mobile number to make your profile. It is saved to your account, so you can log in again later and carry on.","प्रोफ़ाइल बनाने के लिए अपने मोबाइल नंबर से लॉग इन करें। प्रोफ़ाइल आपके खाते में सहेजी जाती है, ताकि आप बाद में फिर लॉग इन करके आगे बढ़ सकें।","प्रोफाइल तयार करण्यासाठी तुमच्या मोबाईल नंबरने लॉग इन करा. प्रोफाइल तुमच्या खात्यात जतन होते, त्यामुळे नंतर पुन्हा लॉग इन करून पुढे सुरू ठेवता येते."],
+lg_why:["One account per mobile number. New here? Your account is made the first time you log in.","हर मोबाइल नंबर का एक खाता। नए हैं? पहली बार लॉग इन करने पर आपका खाता बन जाता है।","प्रत्येक मोबाईल नंबरचे एक खाते. नवीन आहात? पहिल्यांदा लॉग इन केल्यावर तुमचे खाते तयार होते."],
+lg_mob:["Mobile number","मोबाइल नंबर","मोबाईल नंबर"], lg_mob_s:["Students: use your parent's mobile number.","छात्र: अपने अभिभावक का मोबाइल नंबर डालें।","विद्यार्थी: तुमच्या पालकांचा मोबाईल नंबर टाका."],
+lg_send:["Send OTP","OTP भेजें","OTP पाठवा"], lg_otp:["OTP sent to {m}","{m} पर OTP भेजा गया","{m} वर OTP पाठवला"], lg_go:["Log in","लॉग इन करें","लॉग इन करा"], lg_change:["Change number","नंबर बदलें","नंबर बदला"],
+lg_demo:["Prototype: accounts are kept only in this browser, and any 6-digit OTP works. In the real Setu, accounts are kept safely on Setu's server and work on any phone.","नमूना संस्करण: खाते केवल इसी ब्राउज़र में रखे जाते हैं, और कोई भी 6 अंकों का OTP चलेगा। असली सेतु में खाते सेतु के सर्वर पर सुरक्षित रहेंगे और किसी भी फ़ोन पर चलेंगे।","नमुना आवृत्ती: खाती फक्त याच ब्राउझरमध्ये ठेवली जातात, आणि कोणताही 6 अंकी OTP चालतो. खऱ्या सेतूमध्ये खाती सेतूच्या सर्व्हरवर सुरक्षित राहतील आणि कोणत्याही फोनवर चालतील."],
+lg_welcome:["Logged in. Welcome back.","लॉग इन हो गया। फिर से स्वागत है।","लॉग इन झाले. पुन्हा स्वागत आहे."], lg_created:["Account created. Now make your profile.","खाता बन गया। अब अपनी प्रोफ़ाइल बनाएँ।","खाते तयार झाले. आता तुमची प्रोफाइल तयार करा."],
+lg_sample:["Use the sample account (demo)","नमूना खाता इस्तेमाल करें (डेमो)","नमुना खाते वापरा (डेमो)"],
+lg_page:["Your account","आपका खाता","तुमचे खाते"], lg_as:["Logged in with {m}","{m} से लॉग इन","{m} ने लॉग इन"],
+lg_profiles:["Profiles on this account","इस खाते की प्रोफ़ाइलें","या खात्यातील प्रोफाइल"], lg_none:["No profile yet. Choose who you are to make one.","अभी कोई प्रोफ़ाइल नहीं। प्रोफ़ाइल बनाने के लिए चुनें कि आप कौन हैं।","अजून प्रोफाइल नाही. प्रोफाइल तयार करण्यासाठी तुम्ही कोण आहात ते निवडा."],
+lg_open:["Open","खोलें","उघडा"], lg_add:["Make another profile","एक और प्रोफ़ाइल बनाएँ","आणखी एक प्रोफाइल तयार करा"], lg_draft:["Not finished yet","अभी अधूरी है","अजून अपूर्ण"],
+lg_out:["Log out","लॉग आउट","लॉग आउट"], lg_out_q:["Log out on this phone? Your profiles stay saved to your account.","इस फ़ोन पर लॉग आउट करें? आपकी प्रोफ़ाइलें आपके खाते में सहेजी रहेंगी।","या फोनवर लॉग आउट करायचे? तुमच्या प्रोफाइल तुमच्या खात्यात जतन राहतील."],
+lg_out_yes:["Yes, log out","हाँ, लॉग आउट करें","हो, लॉग आउट करा"], lg_outdone:["Logged out. Log in with the same number to see your profiles again.","लॉग आउट हो गया। प्रोफ़ाइलें फिर देखने के लिए उसी नंबर से लॉग इन करें।","लॉग आउट झाले. प्रोफाइल पुन्हा पाहण्यासाठी त्याच नंबरने लॉग इन करा."],
+lg_consent_btn:["I am {p}, the parent, and I agree","मैं {p}, अभिभावक, सहमत हूँ","मी {p}, पालक, सहमत आहे"], lg_consent_note:["You logged in with the parent's mobile number, so no new OTP is needed.","आपने अभिभावक के मोबाइल नंबर से लॉग इन किया है, इसलिए नया OTP नहीं चाहिए।","तुम्ही पालकांच्या मोबाईल नंबरने लॉग इन केले आहे, त्यामुळे नवीन OTP लागणार नाही."],
+lg_mob_locked:["This is the number you logged in with.","यह वही नंबर है जिससे आपने लॉग इन किया।","हाच नंबर वापरून तुम्ही लॉग इन केले आहे."], lg_r_team:["Setu team","सेतु टीम","सेतू टीम"],
 w_s1:["Basics","बुनियादी जानकारी","मूलभूत माहिती"], w_s2:["Who can apply","कौन आवेदन कर सकता है","कोण अर्ज करू शकतो"], w_s3:["Question and payment","प्रश्न और भुगतान","प्रश्न आणि पैसे"], w_s4:["Check and publish","जाँचें और प्रकाशित करें","तपासा आणि प्रकाशित करा"],
 w_preview:["This is how students will see it.","छात्रों को यह ऐसा दिखेगा।","विद्यार्थ्यांना हे असे दिसेल."],
 w_payee:["Who receives the money?","राशि किसे मिलेगी?","पैसे कोणाला मिळतील?"], w_payee_family:["The parent's or student's bank account","अभिभावक या छात्र का बैंक खाता","पालक किंवा विद्यार्थ्याचे बँक खाते"], w_payee_school:["The school, as fees","स्कूल को, फ़ीस के रूप में","शाळेला, फी म्हणून"],
@@ -723,7 +756,14 @@ function shell(){
  document.getElementById("sizeBtn").setAttribute("aria-label",t(big?"size_bigger":"size_normal"));
  const tg=document.getElementById("tagline");tg.textContent=t("tagline");tg.hidden=true;
  document.documentElement.classList.remove("t2","t3"); if(S.size>1)document.documentElement.classList.add("t"+S.size);
+ updNav();
 }
+function updNav(){const nb=document.getElementById("navbar");if(!nb)return;nb.hidden=!S.langChosen;nb.setAttribute("aria-label",t("nv_label"));
+ document.getElementById("nvBackL").textContent=t("nv_back");document.getElementById("nvFwdL").textContent=t("nv_fwd");
+ document.getElementById("nvHomeL").textContent=t("nv_home");document.getElementById("nvAcctL").textContent=t(S.session?"nv_acct":"nv_login");
+ document.getElementById("nvBack").disabled=HIST.length<=1;document.getElementById("nvFwd").disabled=!FWD.length;
+ const cur=(location.hash.replace("#","")||"home").split("-")[0];
+ document.getElementById("nvHome").setAttribute("aria-current",cur==="home"?"page":"false");document.getElementById("nvAcct").setAttribute("aria-current",cur==="account"?"page":"false")}
 function helpBox(){return `<div class="help"><span class="i" aria-hidden="true"><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 11v6"/><path d="M12 7.2v.1"/></svg></span><div><p>${t("help_"+S.role)}</p><p class="tip">${t("tip")}</p></div></div>`}
 function foot(){return `<div class="row between foot"><span>${t("proto")}</span><button class="link" data-act="reset">${t("reset")}</button></div>`}
 function footHome(){return `<div class="foot stack" style="gap:6px"><div class="row" style="gap:4px 20px"><button class="link" data-role="reviewer">${t("ft_reviewer")}</button><button class="link" data-role="team">${t("ft_team")}</button></div><div class="row between"><span>${t("proto")}</span><button class="link" data-act="reset">${t("reset")}</button></div></div>`}
@@ -741,6 +781,9 @@ function render(){
  shell();ME_REVIEWER=(S.acct.reviewer&&S.acct.reviewer.name)||"Dr. Anjali Sinha";
  if(S.role==="home"){app.innerHTML=(S.langChosen?vLanding():vLangPick())+footHome();return}
  let h="",v="";
+ if(S.role==="account"){h=head(t("home"),"home",S.session?t("lg_page"):t("lg_title"),"");app.innerHTML=h+vAccount()+foot();return}
+ if(!S.session&&!S.assistMode){const door={student:"door_student",funder:"door_funder",teacher:"door_teacher",team:"door_team",reviewer:"door_reviewer"}[S.role];
+  app.innerHTML=head(t("home"),"home",t("lg_title"),t("lg_ctx"),door&&T[door]?`<p class="small muted">${t(door)}</p>`:"")+loginCard(S.role)+foot();return}
  const asHead=base=>{if(S.assistKid&&S.aview.startsWith("apply:")){const p=prog(S.aview.slice(6));return head(t("as_title"),base+"-assist",esc(p.name),`${esc(p.funder)} · ${fmt(p.amount)} ${t("s_perYear")}`)}return head(t(base==="teams"?"door_team":"door_teacher"),base,t("as_title"),S.assistKid?"":t("as_why"))};
  if(["funder","teacher","team","reviewer"].includes(S.role)&&needsBuilder(S.role)){
   const r=S.role;h=head(t("home"),"home",t("ac_title_"+r),S.ab[r]&&S.ab[r].edit?"":t("ac_why_"+r));v=acctBuilder(r);
@@ -957,12 +1000,13 @@ function vProfile(){
   ${field("pf-marks",t("pf_marks"),`<input type="number" id="pf-marks" inputmode="decimal" min="0" max="100" value="${esc(d.marks??"")}" style="max-width:10rem">`,t("pf_marks_hint"))}
   <fieldset><span class="legend">${t("pf_income")}</span>${radios("pf-inc",INC.map(v=>[v,incLabel(v)]),d.income)}</fieldset>
   ${field("pf-parent",t("pf_parent"),`<input type="text" id="pf-parent" value="${esc(d.parent||"")}">`)}
-  ${field("pf-mobile",t("pf_mobile"),`<input type="tel" id="pf-mobile" inputmode="numeric" maxlength="10" autocomplete="tel" value="${esc(d.mobile||"")}" style="max-width:14rem">`,t("pf_mobile_hint"))}`;
+  ${S.session&&!S.assistMode?field("pf-mobile",t("pf_mobile"),`<input type="tel" id="pf-mobile" inputmode="numeric" maxlength="10" value="${esc(S.session.mobile)}" style="max-width:14rem" readonly>`,t("lg_mob_locked")):field("pf-mobile",t("pf_mobile"),`<input type="tel" id="pf-mobile" inputmode="numeric" maxlength="10" autocomplete="tel" value="${esc(d.mobile||"")}" style="max-width:14rem">`,t("pf_mobile_hint"))}`;
  } else {
   const masked=(d.mobile||"").replace(/^(\d{2})\d{5}/,"$1•••••");
   body=`<h2>${t("pf_s3")}</h2>
   <div class="stack" style="gap:8px"><p>${t("pf_consent_why")}</p><div class="essay">${t("pf_consent_text")}</div>
   ${d.consent?`<div><span class="pill good">${CK}${t("pf_consented",{p:esc(d.parent)})}</span></div>`
+   :S.session&&!S.assistMode&&!S.adding&&d.mobile===S.session.mobile?`<p class="small muted">${t("lg_consent_note")}</p><div><button class="btn" type="button" data-act="pfsibconsent">${t("lg_consent_btn",{p:esc(d.parent||"")})}</button></div>`
    :S.adding?`<p class="small muted">${t("k_consent_note")}</p><div><button class="btn" type="button" data-act="pfsibconsent">${t("k_consent_btn",{p:esc(d.parent)})}</button></div>`
    :S.pf.otpSent?`${field("pf-otp",t("pf_otp"),`<input type="text" id="pf-otp" inputmode="numeric" maxlength="6" autocomplete="one-time-code" style="max-width:10rem" class="mono">`,t("pf_otp_demo"))}<div><button class="btn" type="button" data-act="pfverify">${t("pf_confirm")}</button></div>`
    :`<div><button class="btn" type="button" data-act="pfotp">${t("pf_sendotp",{m:masked})}</button></div>`}</div><hr>
@@ -971,7 +1015,7 @@ function vProfile(){
    :`<div><button class="btn ghost" type="button" data-act="pfdigi">${t("pf_digi")}</button></div>${fileBtn("pf-upload",t("pf_upload"),"image/*,application/pdf")}`}</div>`;
  }
  return `<form class="card stack" data-form="profile" novalidate style="max-width:42rem">
-  ${!S.me&&!S.adding&&!S.pfEdit&&!S.assistMode&&st===1?signinUI("student"):""}
+
   ${S.welcome&&!S.assistMode?`<p class="pill good" style="white-space:normal;align-self:flex-start">${t("pf_welcome",{n:st})}</p>`:""}
   <div class="stack" style="gap:6px"><span class="small muted">${t("pf_step",{n:st})}</span><div class="prog" aria-hidden="true">${[1,2,3].map(i=>`<span class="${i<=st?"on":""}"></span>`).join("")}</div></div>
   ${body}
@@ -984,9 +1028,9 @@ function vProfile(){
 const KEY="setu-student";
 function hasStored(){try{return localStorage.getItem(KEY)!==null}catch(_){return false}}
 function srvPutKids(){if(S.assistMode)return;const o=srvGet();o.students=o.students||{};const by={};
- S.kids.forEach(id=>{const k=D.students[id];if(k&&k.mobile)(by[k.mobile]=by[k.mobile]||[]).push({id,s:k,school:k.school.startsWith("new")?D.schools[k.school]:null})});
+ if(mobOf())by[mobOf()]=[];S.kids.forEach(id=>{const k=D.students[id];const km=mobOf()||(k&&k.mobile);if(k&&km)(by[km]=by[km]||[]).push({id,s:k,school:k.school.startsWith("new")?D.schools[k.school]:null})});
  Object.assign(o.students,by);srvSet(o)}
-function store(){if(S.assistMode)return;srvPutKids();try{const has=Object.keys(S.pf.data||{}).length;
+function store(){if(S.assistMode)return;srvPutKids();srvDraft();try{const has=Object.keys(S.pf.data||{}).length;
  const kids=S.kids.map(id=>{const k=D.students[id];return {id,s:k,school:k.school.startsWith("new")?D.schools[k.school]:null}});
  localStorage.setItem(KEY,JSON.stringify({v:2,pf:has?{step:S.pf.step,data:S.pf.data,adding:S.adding}:null,kids,active:S.me}))}catch(_){}}
 function restore(){try{const o=JSON.parse(localStorage.getItem(KEY)||"null");if(!o||o.v!==2)return;
@@ -1012,7 +1056,7 @@ function savePf(){const f=document.querySelector('form[data-form="profile"]');if
  set("state",r("pf-state"));
  set("district",v("pf-district"));if(d.state&&d.district&&!(DIST[d.state]||[]).includes(d.district))d.district="";set("schoolName",v("pf-schoolname"));set("udise",v("pf-udise"));if(d.schoolName!==undefined)d.school=matchSchool(d.schoolName,d.udise)||(d.schoolName.trim()?"new":"");
  set("marks",v("pf-marks"));const inc=r("pf-inc");if(inc)d.income=+inc;
- set("parent",v("pf-parent"));set("mobile",v("pf-mobile"));if(!S.pfEdit&&!S.assistMode)store();}
+ set("parent",v("pf-parent"));set("mobile",v("pf-mobile"));if(S.session&&!S.assistMode)d.mobile=S.session.mobile;if(!S.pfEdit&&!S.assistMode)store();}
 function helperName(){return S.role==="team"?((S.acct.team&&S.acct.team.name)||t("door_team")):meTeacher()}
 function asPrefill(){if(S.role!=="teacher")return {};const sc=D.schools[ME_SCHOOL];return {state:sc.state,district:sc.district,schoolName:sc.name,udise:sc.udise||"",school:ME_SCHOOL}}
 function vAssist(){
@@ -1095,6 +1139,42 @@ const SAMPLE={reviewer:{sample:1,name:"Dr. Anjali Sinha",mobile:"9431000777",ver
  funder:{sample:1,name:"Gaya Alumni Circle",ftype:"group",org:"Gaya Alumni Circle",city:"Gaya",mobile:"9835500011",verified:1,status:"active"},
  team:{sample:1,name:"Sample admin",arole:"admin",states:["Bihar","Maharashtra"],mobile:"9000000001",verified:1,status:"active"}};
 const needsBuilder=r=>!S.acct[r]||(S.ab[r]&&S.ab[r].edit);
+function mobOf(){return S.session&&S.session.mobile}
+function hasAccount(m){const o=srvGet();if(o.students&&o.students[m]&&o.students[m].length)return true;return ["teacher","funder","team","reviewer"].some(r=>(o.accts&&o.accts[r]&&o.accts[r][m])||(SAMPLE[r]&&SAMPLE[r].mobile===m))}
+function clearSession(){["teacher","funder","team","reviewer"].forEach(r=>{delete S.acct[r];delete S.ab[r];lsSet("setu-acct-"+r,null);lsSet("setu-draft-"+r,null)});
+ forget();S.kids=[];S.me=null;S.adding=false;S.pfEdit=false;S.welcome=false;S.pf={step:1,data:{}};S.confirmForget=false;S.confirmOut=null;S.session=null;lsSet("setu-session",null)}
+function loadAccount(m){clearSession();const o=srvGet();
+ (o.students&&o.students[m]||[]).forEach(k=>{D.students[k.id]=k.s;if(k.school)D.schools[k.s.school]=k.school;if(!S.kids.includes(k.id))S.kids.push(k.id)});
+ if(S.kids.length)S.me=S.kids[0];
+ ["teacher","funder","team","reviewer"].forEach(r=>{let a=o.accts&&o.accts[r]&&o.accts[r][m];if(!a&&SAMPLE[r]&&SAMPLE[r].mobile===m)a={...SAMPLE[r]};if(a){S.acct[r]=a;applyAcct(r);saveAcct(r)}});
+ const d=o.drafts&&o.drafts[m];if(d){if(d.pf&&!S.kids.length){S.pf={step:d.pf.step,data:d.pf.data};S.welcome=true}Object.entries(d.ab||{}).forEach(([r,x])=>{if(!S.acct[r])S.ab[r]={step:x.step,data:x.data}})}
+ S.session={mobile:m};lsSet("setu-session",S.session);store()}
+function srvDraft(){const m=mobOf();if(!m||S.assistMode)return;const o=srvGet();o.drafts=o.drafts||{};const ab={};
+ ["teacher","funder","team","reviewer"].forEach(r=>{const x=S.ab[r];if(x&&!x.edit&&!S.acct[r])ab[r]={step:x.step,data:x.data}});
+ const has=!S.me&&Object.keys(S.pf.data||{}).length;o.drafts[m]={pf:has?{step:S.pf.step,data:S.pf.data}:null,ab};srvSet(o)}
+function profilesOf(){const l=[];
+ S.kids.forEach(id=>{const k=D.students[id];if(k)l.push({r:"student",to:"students",name:k.name,sub:`${t("role_student")} · ${t("c_class")} ${k.cls}`,id})});
+ [["teacher","teachers"],["funder","funders"],["reviewer","reviewers"],["team","teams"]].forEach(([r,to])=>{const a=S.acct[r];
+  if(a)l.push({r,to,name:r==="funder"&&a.org?a.org:a.name,sub:t(r==="team"?"lg_r_team":"role_"+r)+(r==="teacher"&&a.schoolName?" · "+a.schoolName:"")+(a.status&&a.status!=="active"&&r!=="team"&&r!=="reviewer"?" · "+t("ac_st_pending"):"")});
+  else if(S.ab[r]&&Object.keys(S.ab[r].data||{}).length>2)l.push({r,to,name:S.ab[r].data.name||t(r==="team"?"lg_r_team":"role_"+r),sub:t("lg_draft"),draft:1})});
+ if(!S.kids.length&&Object.keys(S.pf.data||{}).length>1)l.push({r:"student",to:"students",name:S.pf.data.name||t("role_student"),sub:t("lg_draft"),draft:1});
+ return l}
+function loginCard(r){const st=S.lg||{stage:"mobile"};
+ return `<div class="card stack" style="max-width:42rem">
+ ${st.stage==="mobile"?`<div class="field"><label for="lg-mob">${t("lg_mob")}</label><input type="tel" id="lg-mob" inputmode="numeric" maxlength="10" autocomplete="tel" value="${esc(st.mobile||"")}" style="max-width:14rem">${r==="student"||!r?`<span class="hint">${t("lg_mob_s")}</span>`:""}</div>
+  <p class="err" id="lg-err" hidden></p><div><button class="btn" data-act="lgsend">${t("lg_send")}</button></div>`
+ :`<p><b>${t("lg_otp",{m:`<span class="mono">${esc(st.mobile)}</span>`})}</b></p><div class="field"><label for="lg-otp">${t("pf_otp")}</label><input type="text" id="lg-otp" inputmode="numeric" maxlength="6" autocomplete="one-time-code" class="mono" style="max-width:10rem"><span class="hint">${t("pf_otp_demo")}</span></div>
+  <p class="err" id="lg-err" hidden></p><div class="actions"><button class="btn" data-act="lggo">${t("lg_go")}</button><button class="btn quiet" data-act="lgchange">${t("lg_change")}</button></div>`}
+ <p class="small muted">${t("lg_why")}</p>
+ ${r&&SAMPLE[r]?`<div><button class="link small" data-act="lgsample" data-r="${r}">${t("lg_sample")}</button></div>`:""}
+ <p class="small muted" style="border-top:1px solid var(--line);padding-top:10px">${t("lg_demo")}</p></div>`}
+function vAccount(){if(!S.session)return loginCard(null);
+ const l=profilesOf(),have=new Set(l.map(x=>x.r));
+ const add=[["student","students"],["teacher","teachers"],["funder","funders"]].filter(([r])=>r==="student"?!S.kids.length&&!have.has("student"):!have.has(r));
+ return `<div class="card stack"><p>${t("lg_as",{m:`<b class="mono">${esc(S.session.mobile)}</b>`})}</p></div>
+ <section class="stack"><h2>${t("lg_profiles")}</h2>${l.length?l.map(x=>`<button class="pcard" data-act="lgopen" data-to="${x.to}" ${x.id?`data-id="${x.id}"`:""}><span class="pc"><b>${esc(x.name)}</b><span class="small muted">${esc(x.sub)}</span></span><span class="darrow">${ARROW}</span></button>`).join(""):`<p class="muted">${t("lg_none")}</p>`}</section>
+ ${add.length?`<section class="stack"><h2>${t("lg_add")}</h2><div class="actions">${add.map(([r,to])=>`<button class="btn quiet" data-act="nav" data-to="${to}">${t("role_"+r)}</button>`).join("")}</div></section>`:""}
+ <div class="stack" style="gap:8px;border-top:1px solid var(--line);padding-top:14px">${S.confirmOut==="all"?`<p><b>${t("lg_out_q")}</b></p><div class="actions"><button class="btn danger" data-act="lgoutyes">${t("lg_out_yes")}</button><button class="btn quiet" data-act="acoutno">${t("cancel")}</button></div>`:`<div><button class="btn quiet" data-act="lgout">${t("lg_out")}</button></div>`}</div>`}
 function lsSet(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(_){}}
 function saveAcct(r){lsSet("setu-acct-"+r,S.acct[r]||null);const a=S.acct[r];if(a&&a.mobile){const o=srvGet();o.accts=o.accts||{};o.accts[r]=o.accts[r]||{};o.accts[r][a.mobile]=a;srvSet(o)}}
 function signinUI(sc){const st=S.si[sc];
@@ -1103,7 +1183,7 @@ function signinUI(sc){const st=S.si[sc];
   ${st.stage==="mobile"?`<div class="field"><label for="si-mob">${t(sc==="student"?"si_mob_s":"si_mob")}</label><input type="tel" id="si-mob" inputmode="numeric" maxlength="10" autocomplete="tel" style="max-width:14rem"></div><div class="actions"><button class="btn" type="button" data-act="sisend" data-sc="${sc}">${t("si_send")}</button><button class="btn quiet" type="button" data-act="siclose" data-sc="${sc}">${t("cancel")}</button></div>`
   :`<div class="field"><label for="si-otp">${t("pf_otp")}</label><input type="text" id="si-otp" inputmode="numeric" maxlength="6" autocomplete="one-time-code" class="mono" style="max-width:10rem"><span class="hint">${t("pf_otp_demo")}</span></div><div class="actions"><button class="btn" type="button" data-act="sigo" data-sc="${sc}">${t("si_btn")}</button><button class="btn quiet" type="button" data-act="siclose" data-sc="${sc}">${t("cancel")}</button></div>`}
   <p class="err" id="si-err" hidden></p></div>`}
-function saveDraft2(r){const ab=S.ab[r];lsSet("setu-draft-"+r,ab&&!ab.edit?{step:ab.step,data:ab.data}:null)}
+function saveDraft2(r){const ab=S.ab[r];lsSet("setu-draft-"+r,ab&&!ab.edit?{step:ab.step,data:ab.data}:null);srvDraft()}
 function visF(r,st,d){return SPEC[r][st-1].f.filter(f=>!f.show||f.show(d))}
 function acField(r,f,d,ab){
  const id="ac-"+f.k,lab=t(f.label),hint=f.hint?`<span class="hint">${t(f.hint)}</span>`:"";
@@ -1118,12 +1198,14 @@ function acField(r,f,d,ab){
    :ab.otpSent?`${wrap(`<input type="text" id="ac-otpin" inputmode="numeric" maxlength="6" autocomplete="one-time-code" class="mono" style="max-width:10rem">`).replace(`for="${id}"`,'for="ac-otpin"').replace(lab,t("pf_otp"))}<p class="small muted">${t("pf_otp_demo")}</p><div><button class="btn" type="button" data-act="acverify" data-r="${r}">${t("pf_confirm")}</button></div>`
    :`<div><button class="btn" type="button" data-act="acotp" data-r="${r}">${t("pf_sendotp",{m:masked||"…"})}</button></div>`}
  const typ=f.type==="tel"?`type="tel" inputmode="numeric" maxlength="10" autocomplete="tel" style="max-width:14rem"`:f.type==="number"?`type="number" inputmode="numeric" min="0" step="1000" style="max-width:14rem"`:f.type==="email"?`type="email" autocomplete="email"`:f.num?`type="text" inputmode="numeric" maxlength="11" class="mono" style="max-width:14rem"`:`type="text"${f.ac?` autocomplete="${f.ac}"`:""}`;
- return wrap(`<input ${typ} id="${id}" value="${esc(d[f.k]??"")}">`);
+ const lock=f.k==="mobile"&&S.session&&mobOf()===d.mobile;
+ return lock?`<div class="field"><label for="${id}">${lab}</label><input ${typ} id="${id}" value="${esc(d[f.k]??"")}" readonly><span class="hint">${t("lg_mob_locked")}</span></div>`:wrap(`<input ${typ} id="${id}" value="${esc(d[f.k]??"")}">`);
 }
 function acMatch(d){const id=matchSchool(d.schoolName,d.udise);if(id)return `<span class="pill good" style="white-space:normal">${CK}${t("pf_found",{s:esc(D.schools[id].name)})}</span>`;return (d.schoolName||"").trim().length>=3?`<p class="hint small muted">${t("ac_school_new")}</p>`:""}
 function acctBuilder(r){
  const ab=S.ab[r]||(S.ab[r]={step:1,data:{}}),d=ab.data,st=ab.step,n=SPEC[r].length;
- return (st===1&&!ab.edit?signinUI(r):"")+`<form class="card stack" data-form="acct" data-r="${r}" novalidate style="max-width:42rem">
+ if(S.session&&!ab.edit){d.mobile=S.session.mobile;d.verified=1}
+ return `<form class="card stack" data-form="acct" data-r="${r}" novalidate style="max-width:42rem">
   <div class="stack" style="gap:6px"><span class="small muted">${t("ac_step",{n:st,m:n})}</span><div class="prog" style="grid-template-columns:repeat(${n},minmax(0,1fr))" aria-hidden="true">${Array.from({length:n},(_,i)=>`<span class="${i<st?"on":""}"></span>`).join("")}</div></div>
   <h2>${t(SPEC[r][st-1].h)}</h2>${visF(r,st,d).map(f=>acField(r,f,d,ab)).join("")}
   <p class="err" id="ac-err" hidden></p>
@@ -1159,7 +1241,7 @@ function acctPanel(r){const a=S.acct[r];if(!a)return "";
   <dl class="kv">${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
   ${r!=="team"&&r!=="reviewer"?`<div><span class="pill ${a.status==="active"?"good":"warn"}">${t(a.status==="active"?"ac_st_active":"ac_st_pending")}</span></div>`:""}
   <div class="actions"><button class="btn quiet" data-act="acedit" data-r="${r}">${t("pf_edit")}</button></div>
-  <div class="stack" style="gap:6px;border-top:1px solid var(--line);padding-top:10px">${S.confirmOut===r?`<p><b>${t("ac_signout_q")}</b></p><div class="actions"><button class="btn danger" data-act="acoutyes" data-r="${r}">${t("ac_signout_yes")}</button><button class="btn quiet" data-act="acoutno">${t("cancel")}</button></div>`:`<div><button class="link" data-act="acout" data-r="${r}">${t("ac_signout")}</button></div>`}</div></div></details>`}
+  <div class="stack" style="gap:6px;border-top:1px solid var(--line);padding-top:10px">${S.confirmOut===r?`<p><b>${t("lg_out_q")}</b></p><div class="actions"><button class="btn danger" data-act="acoutyes" data-r="${r}">${t("lg_out_yes")}</button><button class="btn quiet" data-act="acoutno">${t("cancel")}</button></div>`:`<div><button class="link" data-act="acout" data-r="${r}">${t("lg_out")}</button></div>`}</div></div></details>`}
 function pendingCard(r){return `<div class="card stack" style="border-color:var(--warn)"><h2>${t("ac_pending_t")}</h2><p>${t(r==="teacher"?"ac_pending_teacher":"ac_pending_funder")}</p><div><button class="link small" data-act="acapprove" data-r="${r}">${t("ac_approve_demo")}</button></div></div>`}
 function myProgs(){const a=S.acct.funder;return D.programmes.filter(p=>a&&!a.sample?p.owner==="me":!p.owner)}
 
@@ -1264,6 +1346,18 @@ document.addEventListener("click",e=>{
  switch(act){
   case"home":back("home");return;
   case"nav":nav(b.dataset.to);return;
+  case"navback":if(HIST.length>1)history.back();return;
+  case"navfwd":if(FWD.length)history.forward();return;
+  case"navhome":setHash("home");return;
+  case"navacct":setHash("account");return;
+  case"lgopen":if(b.dataset.id)S.me=b.dataset.id;store();nav(b.dataset.to);return;
+  case"lgsend":{const m=(document.getElementById("lg-mob").value||"").trim();if(!/^[6-9]\d{9}$/.test(m)){showE("lg-err",t("pf_err_mobile"));return}S.lg={stage:"otp",mobile:m};break}
+  case"lgchange":S.lg={stage:"mobile",mobile:(S.lg||{}).mobile};break;
+  case"lggo":{const o=(document.getElementById("lg-otp").value||"").trim();if(!/^\d{6}$/.test(o)){showE("lg-err",t("pf_err_otp"));return}
+   const m=S.lg.mobile,known=hasAccount(m);loadAccount(m);S.lg=null;toast(t(known?"lg_welcome":"lg_created"));window.scrollTo({top:0});updNav();break}
+  case"lgsample":{const r=b.dataset.r;loadAccount(SAMPLE[r].mobile);S.lg=null;toast(t("lg_welcome"));window.scrollTo({top:0});updNav();break}
+  case"lgout":S.confirmOut="all";break;
+  case"lgoutyes":clearSession();toast(t("lg_outdone"));updNav();setHash("home");return;
   case"speak":speak();return;
   case"asdone":S.assistKid=null;back(S.role==="team"?"teams":"teachers");return;
   case"asnext":S.assistKid=null;S.pf={step:1,data:asPrefill()};window.scrollTo({top:0});break;
@@ -1302,7 +1396,7 @@ document.addEventListener("click",e=>{
   case"pfsave":savePf();S.welcome=false;store();toast(t("pf_savedLater",{n:S.pf.step}));break;
   case"pfforget":S.confirmForget=true;break;
   case"pfforgetno":S.confirmForget=false;break;
-  case"pfforgetyes":forget();S.kids.forEach(id=>{const k=D.students[id];if(k&&k.school.startsWith("new"))delete D.schools[k.school];delete D.students[id]});D.apps=D.apps.filter(a=>!S.kids.includes(a.s));S.kids=[];S.adding=false;S.me=null;S.pfEdit=false;S.welcome=false;S.pf={step:1,data:{}};S.confirmForget=false;toast(t("pf_forgot"));break;
+  case"pfforgetyes":{const o=srvGet();if(mobOf()){if(o.students)delete o.students[mobOf()];if(o.drafts&&o.drafts[mobOf()])o.drafts[mobOf()].pf=null}srvSet(o)}forget();S.kids.forEach(id=>{const k=D.students[id];if(k&&k.school.startsWith("new"))delete D.schools[k.school];delete D.students[id]});D.apps=D.apps.filter(a=>!S.kids.includes(a.s));S.kids=[];S.adding=false;S.me=null;S.pfEdit=false;S.welcome=false;S.pf={step:1,data:{}};S.confirmForget=false;toast(t("pf_forgot"));break;
   case"pfotp":S.pf.otpSent=true;break;
   case"pfsibconsent":S.pf.data.consent=true;break;
   case"kidpick":S.me=id;S.sview="home";store();window.scrollTo({top:0});break;
@@ -1317,12 +1411,12 @@ document.addEventListener("click",e=>{
   case"acback":readAcct(b.dataset.r);S.ab[b.dataset.r].step--;window.scrollTo({top:0});break;
   case"acotp":readAcct(b.dataset.r);{const d=S.ab[b.dataset.r].data;if(!/^[6-9]\d{9}$/.test(d.mobile||"")){const er=document.getElementById("ac-err");er.textContent=t("pf_err_mobile");er.hidden=false;return}}S.ab[b.dataset.r].otpSent=true;break;
   case"acverify":{readAcct(b.dataset.r);const o=(document.getElementById("ac-otpin").value||"").trim();if(!/^\d{6}$/.test(o)){const er=document.getElementById("ac-err");er.textContent=t("pf_err_otp");er.hidden=false;return}S.ab[b.dataset.r].data.verified=1;saveDraft2(b.dataset.r);break}
-  case"acsample":{const r=b.dataset.r;S.acct[r]={...SAMPLE[r]};delete S.ab[r];saveDraft2(r);applyAcct(r);saveAcct(r);toast(t("ac_created"));window.scrollTo({top:0});break}
+  case"acsample":{const r=b.dataset.r;S.acct[r]={...SAMPLE[r],...(S.session?{mobile:S.session.mobile}:{})};delete S.ab[r];saveDraft2(r);applyAcct(r);saveAcct(r);toast(t("ac_created"));window.scrollTo({top:0});break}
   case"acedit":{const r=b.dataset.r;S.ab[r]={step:1,data:{...S.acct[r]},edit:true};window.scrollTo({top:0});break}
   case"accancel":delete S.ab[b.dataset.r];break;
   case"acout":S.confirmOut=b.dataset.r;break;
   case"acoutno":S.confirmOut=null;break;
-  case"acoutyes":{const r=b.dataset.r;delete S.acct[r];delete S.ab[r];saveAcct(r);saveDraft2(r);S.confirmOut=null;
+  case"acoutyes":{clearSession();toast(t("lg_outdone"));updNav();setHash("home");return;
    if(r==="teacher"){D.teacherReqs=D.teacherReqs.filter(x=>x.id!=="tme");if(D.schools.tsch&&D.schools.tsch.pending)delete D.schools.tsch}
    if(r==="funder")D.funderReqs=D.funderReqs.filter(x=>!x.me);toast(t("ac_signedout"));window.scrollTo({top:0});break}
   case"acapprove":approveAcct(b.dataset.r);toast(t("ac_approved_t"));break;
@@ -1332,7 +1426,7 @@ document.addEventListener("click",e=>{
   case"pfverify":{const o=(document.getElementById("pf-otp").value||"").trim();if(!/^\d{6}$/.test(o)){const er=document.getElementById("pf-err");er.textContent=t("pf_err_otp");er.hidden=false;return}S.pf.data.consent=true;break}
   case"pfdigi":S.pf.data.marksheet="digilocker";break;
   case"pfedit":{const m=stu(S.me);S.pf={step:1,data:{...m,schoolName:D.schools[m.school].name,udise:D.schools[m.school].udise||"",consent:true}};S.pfEdit=true;window.scrollTo({top:0});break}
-  case"reset":srvSet({});S.si={};S.assistMode=false;S.assistKid=null;S.tfilter="all";S.q="";S.ivOpen=S.ivRec=null;["teacher","funder","team","reviewer"].forEach(r=>{lsSet("setu-acct-"+r,null);lsSet("setu-draft-"+r,null)});S.acct={};S.ab={};S.confirmOut=null;forget();S.kids=[];S.adding=false;S.schoolOpen=null;S.welcome=false;S.confirmForget=false;seed();S.me=null;S.pfEdit=false;S.pf={step:1,data:{}};S.sview="home";S.wizard=false;S.payOpen=null;S.flagOpen=null;S.rvSel=null;break;
+  case"reset":srvSet({});S.session=null;lsSet("setu-session",null);S.lg=null;S.si={};S.assistMode=false;S.assistKid=null;S.tfilter="all";S.q="";S.ivOpen=S.ivRec=null;["teacher","funder","team","reviewer"].forEach(r=>{lsSet("setu-acct-"+r,null);lsSet("setu-draft-"+r,null)});S.acct={};S.ab={};S.confirmOut=null;forget();S.kids=[];S.adding=false;S.schoolOpen=null;S.welcome=false;S.confirmForget=false;seed();S.me=null;S.pfEdit=false;S.pf={step:1,data:{}};S.sview="home";S.wizard=false;S.payOpen=null;S.flagOpen=null;S.rvSel=null;break;
   case"fprog":nav("funders-"+id);return;
   case"wizard":nav("funders-new");return;
   case"wizcancel":back("funders");return;
@@ -1470,17 +1564,23 @@ document.addEventListener("submit",e=>{
   const ps=revProgs(),next=D.apps.find(x=>x.stage==="review"&&ps.includes(x.p)&&!x.scores.some(y=>y.by===ME_REVIEWER));toast(t("rv_done"));
   if(next){S.replacing=true;location.replace("#reviewers-"+next.id)}else back("reviewers");return}
 });
-const HIST=[];
-function nav(h){location.hash=h}
-function back(h){if(HIST.length>1&&HIST[HIST.length-2]===h)history.back();else if(location.hash.replace("#","")!==h)location.hash=h;else route()}
-function go(r){const h=r==="home"?"home":r+"s";if(location.hash==="#"+h)route();else location.hash=h}
+const HIST=[],FWD=[];
+try{const n=JSON.parse(sessionStorage.getItem("setu-nav")||"null");const cur=location.hash.replace("#","")||"home";if(n&&n.h&&n.h.length&&n.h[n.h.length-1]===cur){HIST.push(...n.h);FWD.push(...(n.f||[]))}}catch(_){}
+function saveNav(){try{sessionStorage.setItem("setu-nav",JSON.stringify({h:HIST.slice(-50),f:FWD.slice(-50)}))}catch(_){}}
+function setHash(h){if((location.hash.replace("#","")||"home")===h){route();return}S.navNew=true;location.hash=h}
+function nav(h){setHash(h)}
+function back(h){if(HIST.length>1&&HIST[HIST.length-2]===h)history.back();else setHash(h)}
+function go(r){const h=r==="home"?"home":r+"s";setHash(h)}
 function route(){const h=location.hash.replace("#","")||"home";
+ const isNew=S.navNew;S.navNew=false;
  if(S.replacing){HIST[HIST.length-1]=h;S.replacing=false}
- else if(HIST.length>1&&HIST[HIST.length-2]===h)HIST.pop();
- else if(HIST[HIST.length-1]!==h)HIST.push(h);
+ else if(!isNew&&HIST.length>1&&HIST[HIST.length-2]===h)FWD.push(HIST.pop());
+ else if(!isNew&&FWD.length&&FWD[FWD.length-1]===h)HIST.push(FWD.pop());
+ else if(HIST[HIST.length-1]!==h){HIST.push(h);FWD.length=0}
+ saveNav();
  if(S.speaking){try{speechSynthesis.cancel()}catch(_){}S.speaking=false}
  const parts=h.split("-"),base=parts[0],sub=parts.slice(1).join("-");
- const r={students:"student",funders:"funder",teachers:"teacher",reviewers:"reviewer",teams:"team"}[base]||"home";
+ const r={students:"student",funders:"funder",teachers:"teacher",reviewers:"reviewer",teams:"team",account:"account"}[base]||"home";
  S.role=r;S.wizard=false;S.sview="home";S.fview="list";S.payOpen=null;S.flagOpen=null;S.langMenu=false;S.ivOpen=S.ivRec=null;S.tview="";S.rview="";
  if(r==="teacher")ME_SCHOOL=(S.acct.teacher&&S.acct.teacher.school)||"s1";
  const wantAssist=(r==="teacher"||r==="team")&&sub.startsWith("assist");
@@ -1499,6 +1599,8 @@ try{const l=localStorage.getItem("setu-lang");if(l&&LI[l]!=null){S.lang=l;S.lang
 restore();
 ["teacher","funder","team","reviewer"].forEach(r=>{try{const a=JSON.parse(localStorage.getItem("setu-acct-"+r)||"null");if(a){S.acct[r]=a;applyAcct(r)}
  const dr=JSON.parse(localStorage.getItem("setu-draft-"+r)||"null");if(dr&&!a)S.ab[r]={step:dr.step,data:dr.data}}catch(_){}});
+try{S.session=JSON.parse(localStorage.getItem("setu-session")||"null")}catch(_){S.session=null}
+if(!S.session){const m=(S.me&&D.students[S.me]&&D.students[S.me].mobile)||["teacher","funder","team","reviewer"].map(r=>S.acct[r]&&S.acct[r].mobile).find(Boolean);if(m){S.session={mobile:m};lsSet("setu-session",S.session);store();["teacher","funder","team","reviewer"].forEach(r=>{if(S.acct[r])saveAcct(r)})}}
 route();
 </script>
 
